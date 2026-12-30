@@ -1,6 +1,6 @@
 # free-stealth-bench automated judge ranking
 
-Rubric `v1` · judge `opencode/nemotron-3.5-super-vl-free` · input mode `image` · updated 2026-12-30T11:04:54+00:00
+Rubric `v1` · judge `opencode/nemotron-3.5-super-vl-free` · input mode `image` · updated 2026-12-30T11:08:25+00:00
 
 Weights: output_quality=0.22, instruction_following=0.2, creativity=0.1, animation_fidelity=0.12, richness_detail=0.1, composition_aesthetics=0.11, technical_validity=0.15
 

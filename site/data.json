@@ -1,6 +1,6 @@
 {
  "benchmark": "free-stealth-bench",
- "generated_utc": "2026-12-30T11:04:54+00:00",
+ "generated_utc": "2026-12-30T11:08:26+00:00",
  "tasks": {
   "sloth-excavator": {
    "blurb": "Cartoon sloth in hard hat and hi-vis vest calmly operating a yellow tracked excavator, digging/filling a dirt pile, several animated elements."
@@ -4251,7 +4251,7 @@
    "composition_aesthetics",
    "technical_validity"
   ],
-  "updated_utc": "2026-12-30T11:04:54+00:00",
+  "updated_utc": "2026-12-30T11:08:25+00:00",
   "meta": {
    "probe": {
     "candidate": "opencode/nemotron-3.5-super-vl-free",
