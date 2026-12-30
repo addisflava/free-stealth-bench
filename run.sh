@@ -12,6 +12,8 @@
 #   ./run.sh --tasks sloth-excavator  # one task
 #   ./run.sh --models opencode/beam-free,opencode/glm-5.3-flash-free
 #   ./run.sh --models codex@openai/gpt-5.2-codex   # alternate agent harness
+#   ./run.sh --exclude-models opencode/muse-ember-1.1-free
+#   ./run.sh --no-unusable-filter      # ignore history-based unavailability skip
 #   ./run.sh --provider openrouter    # discovery limited to one provider
 #   ./run.sh --all-harnesses          # default + alternate harness per provider
 #   ./run.sh --effort high            # override the per-provider effort default
@@ -105,6 +107,8 @@ ATTEMPT_TIMEOUT="${BENCH_ATTEMPT_TIMEOUT:-0}"
 NO_PROGRESS_TIMEOUT="${BENCH_NO_PROGRESS_TIMEOUT:-420}"
 QUARANTINE_THRESHOLD="${DNF_QUARANTINE_THRESHOLD:-3}"
 ONLY_MODELS=""
+EXCLUDE_MODELS=""
+FILTER_UNAVAILABLE=1
 ONLY_TASKS=""
 PROMPT_TEXT=""
 ADHOC_ID=""
@@ -121,6 +125,8 @@ ADHOC_PROMPT_MARKER=""
 while [ "$#" -gt 0 ]; do
   case "$1" in
     --models|--targets) ONLY_MODELS="$2"; shift 2 ;;
+    --exclude-models) EXCLUDE_MODELS="$2"; shift 2 ;;
+    --no-unusable-filter) FILTER_UNAVAILABLE=0; shift ;;
     --tasks)   ONLY_TASKS="$2"; shift 2 ;;
     --provider) ONLY_PROVIDER="$2"; shift 2 ;;
     --all-harnesses) ALL_HARNESSES=1; shift ;;
@@ -200,6 +206,63 @@ else
   fi
 fi
 [ "${#MODELS[@]}" -gt 0 ] || { echo "no models discovered" >&2; exit 1; }
+
+# ── Unusable-model filter ────────────────────────────────────────────────────
+# Discovery lists every free id the provider advertises, including ids that
+# reject us with a permanent region/not-found error or never emit a single
+# token. Skip those from past runs before spending 900s per task and writing
+# more 0-score DNF rows. A later `ok` run clears the flag automatically.
+declare -A UNAVAILABLE_MAP=()
+declare -A EXCLUDED_MAP=()
+build_unusable_maps() {
+  UNAVAILABLE_MAP=()
+  EXCLUDED_MAP=()
+  if [ "$FILTER_UNAVAILABLE" -eq 1 ]; then
+    while IFS=$'\t' read -r target reason; do
+      [ -n "$target" ] && UNAVAILABLE_MAP["$target"]="$reason"
+    done < <(python3 "$ROOT/runner.py" unusable 2>/dev/null)
+  fi
+  if [ -n "$EXCLUDE_MODELS" ]; then
+    local t
+    IFS=',' read -ra EXCL <<<"$EXCLUDE_MODELS"
+    for t in "${EXCL[@]}"; do
+      t="$(printf '%s' "$t" | tr -d '[:space:]')"
+      [ -n "$t" ] && EXCLUDED_MAP["$t"]=1
+    done
+  fi
+}
+build_unusable_maps
+
+if [ -z "$ONLY_MODELS" ]; then
+  FILTERED_MODELS=()
+  for model in "${MODELS[@]}"; do
+    reason="${UNAVAILABLE_MAP[$model]:-}"
+    if [ -n "$reason" ]; then
+      printf 'SKIP  %-40s (unusable: %s; --no-unusable-filter to override)\n' "$model" "$reason"
+      continue
+    fi
+    if [ -n "${EXCLUDED_MAP[$model]:-}" ]; then
+      printf 'SKIP  %-40s (excluded by --exclude-models)\n' "$model"
+      continue
+    fi
+    FILTERED_MODELS+=("$model")
+  done
+  MODELS=("${FILTERED_MODELS[@]}")
+else
+  # Explicit --models bypasses history-based skipping, but still honors --exclude-models.
+  FILTERED_MODELS=()
+  for model in "${MODELS[@]}"; do
+    if [ -n "${EXCLUDED_MAP[$model]:-}" ]; then
+      printf 'SKIP  %-40s (excluded by --exclude-models)\n' "$model"
+    else
+      FILTERED_MODELS+=("$model")
+    fi
+  done
+  MODELS=("${FILTERED_MODELS[@]}")
+fi
+if [ "${#MODELS[@]}" -eq 0 ]; then
+  echo "  note: no usable models left to benchmark; continuing with judging/publish" >&2
+fi
 
 if [ -n "$PROMPT_TEXT" ]; then
   # ── Ad-hoc task: prompt passed on the command line ──
@@ -306,6 +369,11 @@ if [ -n "$PAIRS" ]; then
     p="$(printf '%s' "$p" | tr -d '[:space:]')"
     [ -z "$p" ] && continue
     if [[ "$p" != *\|* ]]; then continue; fi
+    pair_model="${p%%|*}"
+    if [ -n "${EXCLUDED_MAP[$pair_model]:-}" ]; then
+      printf 'SKIP  %-40s (excluded by --exclude-models)\n' "$pair_model"
+      continue
+    fi
     SEQ+=("${p##*|}|${p%%|*}")
   done
 else
@@ -512,6 +580,7 @@ for p in sorted(glob.glob(os.path.join(root, 'results', '*', '*__*.json'))):
         'elements_total': v.get('elements_total'),
         'animation_elements': v.get('animation_elements'),
         'well_formed_xml': v.get('well_formed_xml'),
+        'rendered': v.get('rendered'),
         'sha256': v.get('sha256'),
         'sidecar': os.path.relpath(p, root),
     })

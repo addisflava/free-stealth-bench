@@ -1,6 +1,6 @@
 {
  "benchmark": "free-stealth-bench",
- "generated_utc": "2026-11-25T07:19:25+00:00",
+ "generated_utc": "2026-12-30T11:04:54+00:00",
  "tasks": {
   "sloth-excavator": {
    "blurb": "Cartoon sloth in hard hat and hi-vis vest calmly operating a yellow tracked excavator, digging/filling a dirt pile, several animated elements."
@@ -11,22 +11,22 @@
  },
  "discovery": {
   "source": "provider discovery",
-  "snapshot_date": "2026-11-25",
-  "snapshot_file": "logs/models-snapshot-2026-11-25.txt",
+  "snapshot_date": "2026-12-30",
+  "snapshot_file": "logs/models-snapshot-2026-12-30.txt",
   "available": [
-   "opencode/beam-free",
    "opencode/big-pickle",
    "opencode/deepseek-v4.1-flash-free",
-   "opencode/flint-40b-free",
+   "opencode/flint-v1.1-free",
    "opencode/hy4-flash-free",
    "opencode/iceman-free",
    "opencode/mimo-v2.6-flash-free",
+   "opencode/muse-ember-1.1-free",
    "opencode/nemotron-3.5-lightning-free",
-   "opencode/nemotron-3.5-super-vl-free",
-   "opencode/tidepool-alpha-free"
+   "opencode/nemotron-3.5-super-vl-free"
   ],
   "new": [
-   "opencode/tidepool-alpha-free"
+   "opencode/flint-v1.1-free",
+   "opencode/muse-ember-1.1-free"
   ],
   "first_seen": {
    "opencode/beam-free": "2026-11-05",
@@ -56,7 +56,10 @@
    "openrouter/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": "2026-11-24",
    "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free": "2026-11-24",
    "openrouter/particle-ai/particle-1:free": "2026-11-24",
-   "openrouter/recursive/flint-v1.0:free": "2026-11-24"
+   "openrouter/recursive/flint-v1.0:free": "2026-11-24",
+   "opencode/seaglass-alpha-free": "2026-11-26",
+   "opencode/flint-v1.1-free": "2026-12-30",
+   "opencode/muse-ember-1.1-free": "2026-12-30"
   }
  },
  "runs": [
@@ -297,6 +300,42 @@
    "external_refs": 0,
    "script_blocks": 0,
    "viewBox": "0 0 1200 800",
+   "canvas_offcanvas": false,
+   "root_transform_note": null
+  },
+  {
+   "id": "horse-racing__opencode_flint-v1.1-free__default__2026-12-30",
+   "task": "horse-racing",
+   "model": "opencode/flint-v1.1-free",
+   "provider": "opencode",
+   "model_id": "flint-v1.1-free",
+   "harness": "opencode",
+   "target": "opencode/flint-v1.1-free",
+   "variant": null,
+   "effort": "default",
+   "effort_requested": "default",
+   "effort_fallback": true,
+   "timed_out": true,
+   "date_utc": "2026-12-30T10:32:49Z",
+   "opencode_version": "v2.0.26",
+   "agent_version": "v2.0.26",
+   "prompt_sha256": "2ee9fee034dae131e0245ecfb11fda734e7a3f188572e211d07ada2791143b2d",
+   "prompt_file": "prompts/horse-racing.txt",
+   "wall_seconds": 900,
+   "tokens": null,
+   "steps": null,
+   "collection_method": "missing",
+   "result_status": "timeout",
+   "error_type": null,
+   "error_message": null,
+   "svg_rel": null,
+   "size_bytes": null,
+   "elements_total": null,
+   "animation_elements": null,
+   "gradient_defs": null,
+   "external_refs": null,
+   "script_blocks": null,
+   "viewBox": null,
    "canvas_offcanvas": false,
    "root_transform_note": null
   },
@@ -775,6 +814,42 @@
    "root_transform_note": null
   },
   {
+   "id": "horse-racing__opencode_muse-ember-1.1-free__high__2026-12-30",
+   "task": "horse-racing",
+   "model": "opencode/muse-ember-1.1-free",
+   "provider": "opencode",
+   "model_id": "muse-ember-1.1-free",
+   "harness": "opencode",
+   "target": "opencode/muse-ember-1.1-free",
+   "variant": "high",
+   "effort": "high",
+   "effort_requested": "high",
+   "effort_fallback": false,
+   "timed_out": false,
+   "date_utc": "2026-12-30T10:32:52Z",
+   "opencode_version": "v2.0.26",
+   "agent_version": "v2.0.26",
+   "prompt_sha256": "2ee9fee034dae131e0245ecfb11fda734e7a3f188572e211d07ada2791143b2d",
+   "prompt_file": "prompts/horse-racing.txt",
+   "wall_seconds": 2,
+   "tokens": null,
+   "steps": null,
+   "collection_method": "missing",
+   "result_status": "no_output",
+   "error_type": "provider.auth",
+   "error_message": "This model is not available in your country",
+   "svg_rel": null,
+   "size_bytes": null,
+   "elements_total": null,
+   "animation_elements": null,
+   "gradient_defs": null,
+   "external_refs": null,
+   "script_blocks": null,
+   "viewBox": null,
+   "canvas_offcanvas": false,
+   "root_transform_note": null
+  },
+  {
    "id": "horse-racing__opencode_nemotron-3.5-lightning-free__default__2026-11-05",
    "task": "horse-racing",
    "model": "opencode/nemotron-3.5-lightning-free",
@@ -1015,6 +1090,48 @@
    "root_transform_note": null
   },
   {
+   "id": "horse-racing__opencode_seaglass-alpha-free__high__2026-11-26",
+   "task": "horse-racing",
+   "model": "opencode/seaglass-alpha-free",
+   "provider": "opencode",
+   "model_id": "seaglass-alpha-free",
+   "harness": "opencode",
+   "target": "opencode/seaglass-alpha-free",
+   "variant": "high",
+   "effort": "high",
+   "effort_requested": "high",
+   "effort_fallback": false,
+   "timed_out": false,
+   "date_utc": "2026-11-26T20:48:40Z",
+   "opencode_version": "v2.0.26",
+   "agent_version": "v2.0.26",
+   "prompt_sha256": "2ee9fee034dae131e0245ecfb11fda734e7a3f188572e211d07ada2791143b2d",
+   "prompt_file": "prompts/horse-racing.txt",
+   "wall_seconds": 650,
+   "tokens": {
+    "input": 20287,
+    "output": 27788,
+    "reasoning": 10412,
+    "cache_read": 364544,
+    "total": 48075
+   },
+   "steps": 8,
+   "collection_method": "output.svg",
+   "result_status": "ok",
+   "error_type": null,
+   "error_message": null,
+   "svg_rel": "../results/horse-racing/opencode_seaglass-alpha-free__high__2026-11-26.svg",
+   "size_bytes": 59282,
+   "elements_total": 749,
+   "animation_elements": 162,
+   "gradient_defs": 14,
+   "external_refs": 0,
+   "script_blocks": 0,
+   "viewBox": "0 0 1200 800",
+   "canvas_offcanvas": false,
+   "root_transform_note": null
+  },
+  {
    "id": "horse-racing__opencode_tidepool-alpha-free__high__2026-11-20",
    "task": "horse-racing",
    "model": "opencode/tidepool-alpha-free",
@@ -1165,6 +1282,48 @@
    "root_transform_note": null
   },
   {
+   "id": "horse-racing__openrouter_baidu_ernie-5.5-flash-preview_free__default__2026-11-25",
+   "task": "horse-racing",
+   "model": "openrouter/baidu/ernie-5.5-flash-preview:free",
+   "provider": "openrouter",
+   "model_id": "baidu/ernie-5.5-flash-preview:free",
+   "harness": "openai",
+   "target": "openrouter/baidu/ernie-5.5-flash-preview:free",
+   "variant": null,
+   "effort": "default",
+   "effort_requested": "default",
+   "effort_fallback": false,
+   "timed_out": false,
+   "date_utc": "2026-11-25T07:33:59Z",
+   "opencode_version": "v2.0.26",
+   "agent_version": "openai",
+   "prompt_sha256": "2ee9fee034dae131e0245ecfb11fda734e7a3f188572e211d07ada2791143b2d",
+   "prompt_file": "prompts/horse-racing.txt",
+   "wall_seconds": 228,
+   "tokens": {
+    "input": 501,
+    "output": 63105,
+    "reasoning": 0,
+    "cache_read": 0,
+    "total": 63606
+   },
+   "steps": 1,
+   "collection_method": "extracted",
+   "result_status": "ok",
+   "error_type": null,
+   "error_message": null,
+   "svg_rel": "../results/horse-racing/openrouter_baidu_ernie-5.5-flash-preview_free__default__2026-11-25.svg",
+   "size_bytes": 55442,
+   "elements_total": 626,
+   "animation_elements": 105,
+   "gradient_defs": 13,
+   "external_refs": 0,
+   "script_blocks": 0,
+   "viewBox": "0 0 1200 800",
+   "canvas_offcanvas": false,
+   "root_transform_note": null
+  },
+  {
    "id": "horse-racing__openrouter_dots-studio_dots-3-note-preview_free__default__2026-11-24",
    "task": "horse-racing",
    "model": "openrouter/dots-studio/dots-3-note-preview:free",
@@ -1189,6 +1348,42 @@
    "result_status": "no_output",
    "error_type": "http",
    "error_message": "<urlopen error [Errno -3] Temporary failure in name resolution>",
+   "svg_rel": null,
+   "size_bytes": null,
+   "elements_total": null,
+   "animation_elements": null,
+   "gradient_defs": null,
+   "external_refs": null,
+   "script_blocks": null,
+   "viewBox": null,
+   "canvas_offcanvas": false,
+   "root_transform_note": null
+  },
+  {
+   "id": "horse-racing__openrouter_dots-studio_dots-3-note-preview_free__default__2026-11-25",
+   "task": "horse-racing",
+   "model": "openrouter/dots-studio/dots-3-note-preview:free",
+   "provider": "openrouter",
+   "model_id": "dots-studio/dots-3-note-preview:free",
+   "harness": "openai",
+   "target": "openrouter/dots-studio/dots-3-note-preview:free",
+   "variant": null,
+   "effort": "default",
+   "effort_requested": "default",
+   "effort_fallback": false,
+   "timed_out": false,
+   "date_utc": "2026-11-25T07:34:59Z",
+   "opencode_version": "v2.0.26",
+   "agent_version": "openai",
+   "prompt_sha256": "2ee9fee034dae131e0245ecfb11fda734e7a3f188572e211d07ada2791143b2d",
+   "prompt_file": "prompts/horse-racing.txt",
+   "wall_seconds": 34,
+   "tokens": null,
+   "steps": null,
+   "collection_method": "missing",
+   "result_status": "no_output",
+   "error_type": "http",
+   "error_message": "HTTP 404: {\"error\":{\"message\":\"dots-studio/dots-3-note-preview:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\":\"user_2fm9rHSOnMDmYyIkrOg0EdAVIT8\"}",
    "svg_rel": null,
    "size_bytes": null,
    "elements_total": null,
@@ -1237,6 +1432,42 @@
    "root_transform_note": null
   },
   {
+   "id": "horse-racing__openrouter_google_gemma-4-26b-a4b-it_free__default__2026-11-25",
+   "task": "horse-racing",
+   "model": "openrouter/google/gemma-4-26b-a4b-it:free",
+   "provider": "openrouter",
+   "model_id": "google/gemma-4-26b-a4b-it:free",
+   "harness": "openai",
+   "target": "openrouter/google/gemma-4-26b-a4b-it:free",
+   "variant": null,
+   "effort": "default",
+   "effort_requested": "default",
+   "effort_fallback": false,
+   "timed_out": false,
+   "date_utc": "2026-11-25T07:36:37Z",
+   "opencode_version": "v2.0.26",
+   "agent_version": "openai",
+   "prompt_sha256": "2ee9fee034dae131e0245ecfb11fda734e7a3f188572e211d07ada2791143b2d",
+   "prompt_file": "prompts/horse-racing.txt",
+   "wall_seconds": 39,
+   "tokens": null,
+   "steps": null,
+   "collection_method": "missing",
+   "result_status": "no_output",
+   "error_type": "http",
+   "error_message": "HTTP 429: {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"google/gemma-4-26b-a4b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok\",\"provider_name\":\"Google AI Studio",
+   "svg_rel": null,
+   "size_bytes": null,
+   "elements_total": null,
+   "animation_elements": null,
+   "gradient_defs": null,
+   "external_refs": null,
+   "script_blocks": null,
+   "viewBox": null,
+   "canvas_offcanvas": false,
+   "root_transform_note": null
+  },
+  {
    "id": "horse-racing__openrouter_google_gemma-4-31b-it_free__default__2026-11-24",
    "task": "horse-racing",
    "model": "openrouter/google/gemma-4-31b-it:free",
@@ -1261,6 +1492,42 @@
    "result_status": "no_output",
    "error_type": "http",
    "error_message": "<urlopen error [Errno -3] Temporary failure in name resolution>",
+   "svg_rel": null,
+   "size_bytes": null,
+   "elements_total": null,
+   "animation_elements": null,
+   "gradient_defs": null,
+   "external_refs": null,
+   "script_blocks": null,
+   "viewBox": null,
+   "canvas_offcanvas": false,
+   "root_transform_note": null
+  },
+  {
+   "id": "horse-racing__openrouter_google_gemma-4-31b-it_free__default__2026-11-25",
+   "task": "horse-racing",
+   "model": "openrouter/google/gemma-4-31b-it:free",
+   "provider": "openrouter",
+   "model_id": "google/gemma-4-31b-it:free",
+   "harness": "openai",
+   "target": "openrouter/google/gemma-4-31b-it:free",
+   "variant": null,
+   "effort": "default",
+   "effort_requested": "default",
+   "effort_fallback": false,
+   "timed_out": false,
+   "date_utc": "2026-11-25T07:37:33Z",
+   "opencode_version": "v2.0.26",
+   "agent_version": "openai",
+   "prompt_sha256": "2ee9fee034dae131e0245ecfb11fda734e7a3f188572e211d07ada2791143b2d",
+   "prompt_file": "prompts/horse-racing.txt",
+   "wall_seconds": 31,
+   "tokens": null,
+   "steps": null,
+   "collection_method": "missing",
+   "result_status": "no_output",
+   "error_type": "http",
+   "error_message": "HTTP 429: {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"google/gemma-4-31b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok\",\"provider_name\":\"Google AI Studio\",\"i",
    "svg_rel": null,
    "size_bytes": null,
    "elements_total": null,
@@ -1309,6 +1576,42 @@
    "root_transform_note": null
   },
   {
+   "id": "horse-racing__openrouter_inclusionai_ling-3.2-flash_free__default__2026-11-25",
+   "task": "horse-racing",
+   "model": "openrouter/inclusionai/ling-3.2-flash:free",
+   "provider": "openrouter",
+   "model_id": "inclusionai/ling-3.2-flash:free",
+   "harness": "openai",
+   "target": "openrouter/inclusionai/ling-3.2-flash:free",
+   "variant": null,
+   "effort": "default",
+   "effort_requested": "default",
+   "effort_fallback": false,
+   "timed_out": false,
+   "date_utc": "2026-11-25T07:38:33Z",
+   "opencode_version": "v2.0.26",
+   "agent_version": "openai",
+   "prompt_sha256": "2ee9fee034dae131e0245ecfb11fda734e7a3f188572e211d07ada2791143b2d",
+   "prompt_file": "prompts/horse-racing.txt",
+   "wall_seconds": 32,
+   "tokens": null,
+   "steps": null,
+   "collection_method": "missing",
+   "result_status": "no_output",
+   "error_type": "http",
+   "error_message": "HTTP 429: {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"inclusionai/ling-3.2-flash:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok\",\"provider_name\":\"Ant Digital\",\"i",
+   "svg_rel": null,
+   "size_bytes": null,
+   "elements_total": null,
+   "animation_elements": null,
+   "gradient_defs": null,
+   "external_refs": null,
+   "script_blocks": null,
+   "viewBox": null,
+   "canvas_offcanvas": false,
+   "root_transform_note": null
+  },
+  {
    "id": "horse-racing__openrouter_liquid_lfm-3-1.7b_free__default__2026-11-24",
    "task": "horse-racing",
    "model": "openrouter/liquid/lfm-3-1.7b:free",
@@ -1333,6 +1636,48 @@
    "result_status": "no_output",
    "error_type": "http",
    "error_message": "<urlopen error [Errno -3] Temporary failure in name resolution>",
+   "svg_rel": null,
+   "size_bytes": null,
+   "elements_total": null,
+   "animation_elements": null,
+   "gradient_defs": null,
+   "external_refs": null,
+   "script_blocks": null,
+   "viewBox": null,
+   "canvas_offcanvas": false,
+   "root_transform_note": null
+  },
+  {
+   "id": "horse-racing__openrouter_liquid_lfm-3-1.7b_free__default__2026-11-25",
+   "task": "horse-racing",
+   "model": "openrouter/liquid/lfm-3-1.7b:free",
+   "provider": "openrouter",
+   "model_id": "liquid/lfm-3-1.7b:free",
+   "harness": "openai",
+   "target": "openrouter/liquid/lfm-3-1.7b:free",
+   "variant": null,
+   "effort": "default",
+   "effort_requested": "default",
+   "effort_fallback": false,
+   "timed_out": false,
+   "date_utc": "2026-11-25T08:40:07Z",
+   "opencode_version": "v2.0.26",
+   "agent_version": "openai",
+   "prompt_sha256": "2ee9fee034dae131e0245ecfb11fda734e7a3f188572e211d07ada2791143b2d",
+   "prompt_file": "prompts/horse-racing.txt",
+   "wall_seconds": 46,
+   "tokens": {
+    "input": 508,
+    "output": 8192,
+    "reasoning": 0,
+    "cache_read": 0,
+    "total": 8700
+   },
+   "steps": 1,
+   "collection_method": "missing",
+   "result_status": "no_output",
+   "error_type": "no_text",
+   "error_message": "empty completion: \n         \n\n         \n\n         \n\n         \n\n         \n\n         \n\n         \n\n         \n\n         \n\n         \n\n         \n\n         \n\n         \n\n         \n\n         \n\n         \n{\"id\":\"gen-1795595961-HJKSAyzSG7jByat6MwiE\",\"object\":\"chat.completion\",\"created\":1795595961,\"model\":\"liquid/lfm-3-1.7b:free\"",
    "svg_rel": null,
    "size_bytes": null,
    "elements_total": null,
@@ -1381,6 +1726,48 @@
    "root_transform_note": null
   },
   {
+   "id": "horse-racing__openrouter_nvidia_nemotron-3-nano-omni-30b-a3b-reasoning_free__default__2026-11-25",
+   "task": "horse-racing",
+   "model": "openrouter/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+   "provider": "openrouter",
+   "model_id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+   "harness": "openai",
+   "target": "openrouter/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+   "variant": null,
+   "effort": "default",
+   "effort_requested": "default",
+   "effort_fallback": false,
+   "timed_out": false,
+   "date_utc": "2026-11-25T07:43:58Z",
+   "opencode_version": "v2.0.26",
+   "agent_version": "openai",
+   "prompt_sha256": "2ee9fee034dae131e0245ecfb11fda734e7a3f188572e211d07ada2791143b2d",
+   "prompt_file": "prompts/horse-racing.txt",
+   "wall_seconds": 183,
+   "tokens": {
+    "input": 503,
+    "output": 19870,
+    "reasoning": 0,
+    "cache_read": 0,
+    "total": 20373
+   },
+   "steps": 1,
+   "collection_method": "extracted",
+   "result_status": "ok",
+   "error_type": null,
+   "error_message": null,
+   "svg_rel": "../results/horse-racing/openrouter_nvidia_nemotron-3-nano-omni-30b-a3b-reasoning_free__default__2026-11-25.svg",
+   "size_bytes": 14156,
+   "elements_total": 156,
+   "animation_elements": 58,
+   "gradient_defs": 0,
+   "external_refs": 0,
+   "script_blocks": 0,
+   "viewBox": "0 0 1200 800",
+   "canvas_offcanvas": false,
+   "root_transform_note": null
+  },
+  {
    "id": "horse-racing__openrouter_nvidia_nemotron-3-ultra-550b-a55b_free__default__2026-11-24",
    "task": "horse-racing",
    "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1413,6 +1800,48 @@
    "external_refs": null,
    "script_blocks": null,
    "viewBox": null,
+   "canvas_offcanvas": false,
+   "root_transform_note": null
+  },
+  {
+   "id": "horse-racing__openrouter_nvidia_nemotron-3-ultra-550b-a55b_free__default__2026-11-25",
+   "task": "horse-racing",
+   "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+   "provider": "openrouter",
+   "model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "harness": "openai",
+   "target": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+   "variant": null,
+   "effort": "default",
+   "effort_requested": "default",
+   "effort_fallback": false,
+   "timed_out": false,
+   "date_utc": "2026-11-25T08:46:08Z",
+   "opencode_version": "v2.0.26",
+   "agent_version": "openai",
+   "prompt_sha256": "2ee9fee034dae131e0245ecfb11fda734e7a3f188572e211d07ada2791143b2d",
+   "prompt_file": "prompts/horse-racing.txt",
+   "wall_seconds": 288,
+   "tokens": {
+    "input": 503,
+    "output": 13761,
+    "reasoning": 0,
+    "cache_read": 0,
+    "total": 14264
+   },
+   "steps": 1,
+   "collection_method": "extracted",
+   "result_status": "ok",
+   "error_type": null,
+   "error_message": null,
+   "svg_rel": "../results/horse-racing/openrouter_nvidia_nemotron-3-ultra-550b-a55b_free__default__2026-11-25.svg",
+   "size_bytes": 30699,
+   "elements_total": 322,
+   "animation_elements": 108,
+   "gradient_defs": 10,
+   "external_refs": 0,
+   "script_blocks": 0,
+   "viewBox": "0 0 1200 800",
    "canvas_offcanvas": false,
    "root_transform_note": null
   },
@@ -1453,6 +1882,48 @@
    "root_transform_note": null
   },
   {
+   "id": "horse-racing__openrouter_nvidia_nemotron-3.5-lightning_free__default__2026-11-25",
+   "task": "horse-racing",
+   "model": "openrouter/nvidia/nemotron-3.5-lightning:free",
+   "provider": "openrouter",
+   "model_id": "nvidia/nemotron-3.5-lightning:free",
+   "harness": "openai",
+   "target": "openrouter/nvidia/nemotron-3.5-lightning:free",
+   "variant": null,
+   "effort": "default",
+   "effort_requested": "default",
+   "effort_fallback": false,
+   "timed_out": false,
+   "date_utc": "2026-11-25T08:55:09Z",
+   "opencode_version": "v2.0.26",
+   "agent_version": "openai",
+   "prompt_sha256": "2ee9fee034dae131e0245ecfb11fda734e7a3f188572e211d07ada2791143b2d",
+   "prompt_file": "prompts/horse-racing.txt",
+   "wall_seconds": 66,
+   "tokens": {
+    "input": 503,
+    "output": 12160,
+    "reasoning": 0,
+    "cache_read": 0,
+    "total": 12663
+   },
+   "steps": 1,
+   "collection_method": "extracted",
+   "result_status": "invalid_svg",
+   "error_type": null,
+   "error_message": null,
+   "svg_rel": "../results/horse-racing/openrouter_nvidia_nemotron-3.5-lightning_free__default__2026-11-25.svg",
+   "size_bytes": 19347,
+   "elements_total": 0,
+   "animation_elements": 0,
+   "gradient_defs": 0,
+   "external_refs": 0,
+   "script_blocks": 0,
+   "viewBox": null,
+   "canvas_offcanvas": false,
+   "root_transform_note": null
+  },
+  {
    "id": "horse-racing__openrouter_nvidia_nemotron-3.5-super-vl_free__default__2026-11-24",
    "task": "horse-racing",
    "model": "openrouter/nvidia/nemotron-3.5-super-vl:free",
@@ -1477,6 +1948,42 @@
    "result_status": "no_output",
    "error_type": "http",
    "error_message": "<urlopen error [Errno -3] Temporary failure in name resolution>",
+   "svg_rel": null,
+   "size_bytes": null,
+   "elements_total": null,
+   "animation_elements": null,
+   "gradient_defs": null,
+   "external_refs": null,
+   "script_blocks": null,
+   "viewBox": null,
+   "canvas_offcanvas": false,
+   "root_transform_note": null
+  },
+  {
+   "id": "horse-racing__openrouter_nvidia_nemotron-3.5-super-vl_free__default__2026-11-25",
+   "task": "horse-racing",
+   "model": "openrouter/nvidia/nemotron-3.5-super-vl:free",
+   "provider": "openrouter",
+   "model_id": "nvidia/nemotron-3.5-super-vl:free",
+   "harness": "openrouter",
+   "target": "openrouter@openrouter/nvidia/nemotron-3.5-super-vl:free",
+   "variant": null,
+   "effort": "default",
+   "effort_requested": "default",
+   "effort_fallback": false,
+   "timed_out": true,
+   "date_utc": "2026-11-25T07:57:38Z",
+   "opencode_version": "v2.0.26",
+   "agent_version": "v2.0.26",
+   "prompt_sha256": "2ee9fee034dae131e0245ecfb11fda734e7a3f188572e211d07ada2791143b2d",
+   "prompt_file": "prompts/horse-racing.txt",
+   "wall_seconds": 250,
+   "tokens": null,
+   "steps": null,
+   "collection_method": "missing",
+   "result_status": "timeout",
+   "error_type": null,
+   "error_message": null,
    "svg_rel": null,
    "size_bytes": null,
    "elements_total": null,
@@ -1525,6 +2032,42 @@
    "root_transform_note": null
   },
   {
+   "id": "horse-racing__openrouter_particle-ai_particle-1_free__default__2026-11-25",
+   "task": "horse-racing",
+   "model": "openrouter/particle-ai/particle-1:free",
+   "provider": "openrouter",
+   "model_id": "particle-ai/particle-1:free",
+   "harness": "openrouter",
+   "target": "openrouter@openrouter/particle-ai/particle-1:free",
+   "variant": null,
+   "effort": "default",
+   "effort_requested": "default",
+   "effort_fallback": false,
+   "timed_out": true,
+   "date_utc": "2026-11-25T08:02:13Z",
+   "opencode_version": "v2.0.26",
+   "agent_version": "v2.0.26",
+   "prompt_sha256": "2ee9fee034dae131e0245ecfb11fda734e7a3f188572e211d07ada2791143b2d",
+   "prompt_file": "prompts/horse-racing.txt",
+   "wall_seconds": 250,
+   "tokens": null,
+   "steps": null,
+   "collection_method": "missing",
+   "result_status": "timeout",
+   "error_type": null,
+   "error_message": null,
+   "svg_rel": null,
+   "size_bytes": null,
+   "elements_total": null,
+   "animation_elements": null,
+   "gradient_defs": null,
+   "external_refs": null,
+   "script_blocks": null,
+   "viewBox": null,
+   "canvas_offcanvas": false,
+   "root_transform_note": null
+  },
+  {
    "id": "horse-racing__openrouter_recursive_flint-v1.0_free__default__2026-11-24",
    "task": "horse-racing",
    "model": "openrouter/recursive/flint-v1.0:free",
@@ -1557,6 +2100,48 @@
    "external_refs": null,
    "script_blocks": null,
    "viewBox": null,
+   "canvas_offcanvas": false,
+   "root_transform_note": null
+  },
+  {
+   "id": "horse-racing__openrouter_recursive_flint-v1.0_free__default__2026-11-25",
+   "task": "horse-racing",
+   "model": "openrouter/recursive/flint-v1.0:free",
+   "provider": "openrouter",
+   "model_id": "recursive/flint-v1.0:free",
+   "harness": "openai",
+   "target": "openrouter/recursive/flint-v1.0:free",
+   "variant": null,
+   "effort": "default",
+   "effort_requested": "default",
+   "effort_fallback": false,
+   "timed_out": false,
+   "date_utc": "2026-11-25T09:05:24Z",
+   "opencode_version": "v2.0.26",
+   "agent_version": "openai",
+   "prompt_sha256": "2ee9fee034dae131e0245ecfb11fda734e7a3f188572e211d07ada2791143b2d",
+   "prompt_file": "prompts/horse-racing.txt",
+   "wall_seconds": 411,
+   "tokens": {
+    "input": 466,
+    "output": 23374,
+    "reasoning": 0,
+    "cache_read": 0,
+    "total": 23840
+   },
+   "steps": 1,
+   "collection_method": "extracted",
+   "result_status": "ok",
+   "error_type": null,
+   "error_message": null,
+   "svg_rel": "../results/horse-racing/openrouter_recursive_flint-v1.0_free__default__2026-11-25.svg",
+   "size_bytes": 14291,
+   "elements_total": 209,
+   "animation_elements": 28,
+   "gradient_defs": 4,
+   "external_refs": 0,
+   "script_blocks": 0,
+   "viewBox": "0 0 1200 800",
    "canvas_offcanvas": false,
    "root_transform_note": null
   },
@@ -1839,6 +2424,42 @@
    "external_refs": 0,
    "script_blocks": 0,
    "viewBox": "0 0 1200 800",
+   "canvas_offcanvas": false,
+   "root_transform_note": null
+  },
+  {
+   "id": "sloth-excavator__opencode_flint-v1.1-free__default__2026-12-30",
+   "task": "sloth-excavator",
+   "model": "opencode/flint-v1.1-free",
+   "provider": "opencode",
+   "model_id": "flint-v1.1-free",
+   "harness": "opencode",
+   "target": "opencode/flint-v1.1-free",
+   "variant": null,
+   "effort": "default",
+   "effort_requested": "default",
+   "effort_fallback": true,
+   "timed_out": true,
+   "date_utc": "2026-12-30T10:17:45Z",
+   "opencode_version": "v2.0.26",
+   "agent_version": "v2.0.26",
+   "prompt_sha256": "daf295e19993e4e92f181671b1cbf353ac88a5b66659ca41b6a048f1ee560a41",
+   "prompt_file": "prompts/sloth-excavator.txt",
+   "wall_seconds": 900,
+   "tokens": null,
+   "steps": null,
+   "collection_method": "missing",
+   "result_status": "timeout",
+   "error_type": null,
+   "error_message": null,
+   "svg_rel": null,
+   "size_bytes": null,
+   "elements_total": null,
+   "animation_elements": null,
+   "gradient_defs": null,
+   "external_refs": null,
+   "script_blocks": null,
+   "viewBox": null,
    "canvas_offcanvas": false,
    "root_transform_note": null
   },
@@ -2389,6 +3010,42 @@
    "root_transform_note": null
   },
   {
+   "id": "sloth-excavator__opencode_muse-ember-1.1-free__high__2026-12-30",
+   "task": "sloth-excavator",
+   "model": "opencode/muse-ember-1.1-free",
+   "provider": "opencode",
+   "model_id": "muse-ember-1.1-free",
+   "harness": "opencode",
+   "target": "opencode/muse-ember-1.1-free",
+   "variant": "high",
+   "effort": "high",
+   "effort_requested": "high",
+   "effort_fallback": false,
+   "timed_out": false,
+   "date_utc": "2026-12-30T10:17:48Z",
+   "opencode_version": "v2.0.26",
+   "agent_version": "v2.0.26",
+   "prompt_sha256": "daf295e19993e4e92f181671b1cbf353ac88a5b66659ca41b6a048f1ee560a41",
+   "prompt_file": "prompts/sloth-excavator.txt",
+   "wall_seconds": 2,
+   "tokens": null,
+   "steps": null,
+   "collection_method": "missing",
+   "result_status": "no_output",
+   "error_type": "provider.auth",
+   "error_message": "This model is not available in your country",
+   "svg_rel": null,
+   "size_bytes": null,
+   "elements_total": null,
+   "animation_elements": null,
+   "gradient_defs": null,
+   "external_refs": null,
+   "script_blocks": null,
+   "viewBox": null,
+   "canvas_offcanvas": false,
+   "root_transform_note": null
+  },
+  {
    "id": "sloth-excavator__opencode_nemotron-3.5-lightning-free__default__2026-11-05",
    "task": "sloth-excavator",
    "model": "opencode/nemotron-3.5-lightning-free",
@@ -2557,6 +3214,48 @@
    "root_transform_note": null
   },
   {
+   "id": "sloth-excavator__opencode_seaglass-alpha-free__high__2026-11-26",
+   "task": "sloth-excavator",
+   "model": "opencode/seaglass-alpha-free",
+   "provider": "opencode",
+   "model_id": "seaglass-alpha-free",
+   "harness": "opencode",
+   "target": "opencode/seaglass-alpha-free",
+   "variant": "high",
+   "effort": "high",
+   "effort_requested": "high",
+   "effort_fallback": false,
+   "timed_out": true,
+   "date_utc": "2026-11-26T20:37:48Z",
+   "opencode_version": "v2.0.26",
+   "agent_version": "v2.0.26",
+   "prompt_sha256": "daf295e19993e4e92f181671b1cbf353ac88a5b66659ca41b6a048f1ee560a41",
+   "prompt_file": "prompts/sloth-excavator.txt",
+   "wall_seconds": 900,
+   "tokens": {
+    "input": 69765,
+    "output": 25125,
+    "reasoning": 28344,
+    "cache_read": 1455104,
+    "total": 94890
+   },
+   "steps": 22,
+   "collection_method": "output.svg",
+   "result_status": "ok",
+   "error_type": "provider.transport",
+   "error_message": "Connection lost while reading the response: ECONNRESET: The socket connection was closed unexpectedly. For more information, pass `verbose: true` in the second argument to fetch()",
+   "svg_rel": "../results/sloth-excavator/opencode_seaglass-alpha-free__high__2026-11-26.svg",
+   "size_bytes": 46010,
+   "elements_total": 579,
+   "animation_elements": 43,
+   "gradient_defs": 24,
+   "external_refs": 0,
+   "script_blocks": 0,
+   "viewBox": "0 0 1200 800",
+   "canvas_offcanvas": false,
+   "root_transform_note": null
+  },
+  {
    "id": "sloth-excavator__opencode_tidepool-alpha-free__high__2026-11-20",
    "task": "sloth-excavator",
    "model": "opencode/tidepool-alpha-free",
@@ -2707,6 +3406,48 @@
    "root_transform_note": null
   },
   {
+   "id": "sloth-excavator__openrouter_baidu_ernie-5.5-flash-preview_free__default__2026-11-25",
+   "task": "sloth-excavator",
+   "model": "openrouter/baidu/ernie-5.5-flash-preview:free",
+   "provider": "openrouter",
+   "model_id": "baidu/ernie-5.5-flash-preview:free",
+   "harness": "openai",
+   "target": "openrouter/baidu/ernie-5.5-flash-preview:free",
+   "variant": null,
+   "effort": "default",
+   "effort_requested": "default",
+   "effort_fallback": false,
+   "timed_out": false,
+   "date_utc": "2026-11-25T08:10:08Z",
+   "opencode_version": "v2.0.26",
+   "agent_version": "openai",
+   "prompt_sha256": "daf295e19993e4e92f181671b1cbf353ac88a5b66659ca41b6a048f1ee560a41",
+   "prompt_file": "prompts/sloth-excavator.txt",
+   "wall_seconds": 180,
+   "tokens": {
+    "input": 401,
+    "output": 47977,
+    "reasoning": 0,
+    "cache_read": 0,
+    "total": 48378
+   },
+   "steps": 1,
+   "collection_method": "extracted",
+   "result_status": "ok",
+   "error_type": null,
+   "error_message": null,
+   "svg_rel": "../results/sloth-excavator/openrouter_baidu_ernie-5.5-flash-preview_free__default__2026-11-25.svg",
+   "size_bytes": 30734,
+   "elements_total": 392,
+   "animation_elements": 34,
+   "gradient_defs": 15,
+   "external_refs": 0,
+   "script_blocks": 0,
+   "viewBox": "0 0 1200 800",
+   "canvas_offcanvas": false,
+   "root_transform_note": null
+  },
+  {
    "id": "sloth-excavator__openrouter_dots-studio_dots-3-note-preview_free__default__2026-11-24",
    "task": "sloth-excavator",
    "model": "openrouter/dots-studio/dots-3-note-preview:free",
@@ -2785,6 +3526,42 @@
    "root_transform_note": null
   },
   {
+   "id": "sloth-excavator__openrouter_google_gemma-4-26b-a4b-it_free__default__2026-11-25",
+   "task": "sloth-excavator",
+   "model": "openrouter/google/gemma-4-26b-a4b-it:free",
+   "provider": "openrouter",
+   "model_id": "google/gemma-4-26b-a4b-it:free",
+   "harness": "openai",
+   "target": "openrouter/google/gemma-4-26b-a4b-it:free",
+   "variant": null,
+   "effort": "default",
+   "effort_requested": "default",
+   "effort_fallback": false,
+   "timed_out": false,
+   "date_utc": "2026-11-25T08:11:05Z",
+   "opencode_version": "v2.0.26",
+   "agent_version": "openai",
+   "prompt_sha256": "daf295e19993e4e92f181671b1cbf353ac88a5b66659ca41b6a048f1ee560a41",
+   "prompt_file": "prompts/sloth-excavator.txt",
+   "wall_seconds": 32,
+   "tokens": null,
+   "steps": null,
+   "collection_method": "missing",
+   "result_status": "no_output",
+   "error_type": "http",
+   "error_message": "HTTP 429: {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"google/gemma-4-26b-a4b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok\",\"provider_name\":\"Google AI Studio",
+   "svg_rel": null,
+   "size_bytes": null,
+   "elements_total": null,
+   "animation_elements": null,
+   "gradient_defs": null,
+   "external_refs": null,
+   "script_blocks": null,
+   "viewBox": null,
+   "canvas_offcanvas": false,
+   "root_transform_note": null
+  },
+  {
    "id": "sloth-excavator__openrouter_google_gemma-4-31b-it_free__default__2026-11-24",
    "task": "sloth-excavator",
    "model": "openrouter/google/gemma-4-31b-it:free",
@@ -2803,6 +3580,42 @@
    "prompt_sha256": "daf295e19993e4e92f181671b1cbf353ac88a5b66659ca41b6a048f1ee560a41",
    "prompt_file": "prompts/sloth-excavator.txt",
    "wall_seconds": 0,
+   "tokens": null,
+   "steps": null,
+   "collection_method": "missing",
+   "result_status": "no_output",
+   "error_type": "http",
+   "error_message": "HTTP 429: {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"google/gemma-4-31b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok\",\"provider_name\":\"Google AI Studio\",\"i",
+   "svg_rel": null,
+   "size_bytes": null,
+   "elements_total": null,
+   "animation_elements": null,
+   "gradient_defs": null,
+   "external_refs": null,
+   "script_blocks": null,
+   "viewBox": null,
+   "canvas_offcanvas": false,
+   "root_transform_note": null
+  },
+  {
+   "id": "sloth-excavator__openrouter_google_gemma-4-31b-it_free__default__2026-11-25",
+   "task": "sloth-excavator",
+   "model": "openrouter/google/gemma-4-31b-it:free",
+   "provider": "openrouter",
+   "model_id": "google/gemma-4-31b-it:free",
+   "harness": "openai",
+   "target": "openrouter/google/gemma-4-31b-it:free",
+   "variant": null,
+   "effort": "default",
+   "effort_requested": "default",
+   "effort_fallback": false,
+   "timed_out": false,
+   "date_utc": "2026-11-25T08:12:00Z",
+   "opencode_version": "v2.0.26",
+   "agent_version": "openai",
+   "prompt_sha256": "daf295e19993e4e92f181671b1cbf353ac88a5b66659ca41b6a048f1ee560a41",
+   "prompt_file": "prompts/sloth-excavator.txt",
+   "wall_seconds": 31,
    "tokens": null,
    "steps": null,
    "collection_method": "missing",
@@ -2857,6 +3670,42 @@
    "root_transform_note": null
   },
   {
+   "id": "sloth-excavator__openrouter_inclusionai_ling-3.2-flash_free__default__2026-11-25",
+   "task": "sloth-excavator",
+   "model": "openrouter/inclusionai/ling-3.2-flash:free",
+   "provider": "openrouter",
+   "model_id": "inclusionai/ling-3.2-flash:free",
+   "harness": "openrouter",
+   "target": "openrouter@openrouter/inclusionai/ling-3.2-flash:free",
+   "variant": null,
+   "effort": "default",
+   "effort_requested": "default",
+   "effort_fallback": false,
+   "timed_out": true,
+   "date_utc": "2026-11-25T08:16:34Z",
+   "opencode_version": "v2.0.26",
+   "agent_version": "v2.0.26",
+   "prompt_sha256": "daf295e19993e4e92f181671b1cbf353ac88a5b66659ca41b6a048f1ee560a41",
+   "prompt_file": "prompts/sloth-excavator.txt",
+   "wall_seconds": 250,
+   "tokens": null,
+   "steps": null,
+   "collection_method": "missing",
+   "result_status": "timeout",
+   "error_type": null,
+   "error_message": null,
+   "svg_rel": null,
+   "size_bytes": null,
+   "elements_total": null,
+   "animation_elements": null,
+   "gradient_defs": null,
+   "external_refs": null,
+   "script_blocks": null,
+   "viewBox": null,
+   "canvas_offcanvas": false,
+   "root_transform_note": null
+  },
+  {
    "id": "sloth-excavator__openrouter_liquid_lfm-3-1.7b_free__default__2026-11-24",
    "task": "sloth-excavator",
    "model": "openrouter/liquid/lfm-3-1.7b:free",
@@ -2887,6 +3736,48 @@
    "result_status": "no_output",
    "error_type": "no_text",
    "error_message": "empty completion: \n         \n\n         \n\n         \n\n         \n\n         \n\n         \n\n         \n\n         \n\n         \n\n         \n{\"id\":\"gen-1795526349-ujVoCgYz74jWXejJUsEL\",\"object\":\"chat.completion\",\"created\":1795526349,\"model\":\"liquid/lfm-3-1.7b:free\",\"provider\":\"Liquid\",\"system_fingerprint\":null,\"service_tier\":null",
+   "svg_rel": null,
+   "size_bytes": null,
+   "elements_total": null,
+   "animation_elements": null,
+   "gradient_defs": null,
+   "external_refs": null,
+   "script_blocks": null,
+   "viewBox": null,
+   "canvas_offcanvas": false,
+   "root_transform_note": null
+  },
+  {
+   "id": "sloth-excavator__openrouter_liquid_lfm-3-1.7b_free__default__2026-11-25",
+   "task": "sloth-excavator",
+   "model": "openrouter/liquid/lfm-3-1.7b:free",
+   "provider": "openrouter",
+   "model_id": "liquid/lfm-3-1.7b:free",
+   "harness": "openai",
+   "target": "openrouter/liquid/lfm-3-1.7b:free",
+   "variant": null,
+   "effort": "default",
+   "effort_requested": "default",
+   "effort_fallback": false,
+   "timed_out": false,
+   "date_utc": "2026-11-25T08:41:01Z",
+   "opencode_version": "v2.0.26",
+   "agent_version": "openai",
+   "prompt_sha256": "daf295e19993e4e92f181671b1cbf353ac88a5b66659ca41b6a048f1ee560a41",
+   "prompt_file": "prompts/sloth-excavator.txt",
+   "wall_seconds": 36,
+   "tokens": {
+    "input": 404,
+    "output": 8192,
+    "reasoning": 0,
+    "cache_read": 0,
+    "total": 8596
+   },
+   "steps": 1,
+   "collection_method": "missing",
+   "result_status": "no_output",
+   "error_type": "no_text",
+   "error_message": "empty completion: \n         \n\n         \n\n         \n\n         \n\n         \n\n         \n\n         \n\n         \n\n         \n\n         \n\n         \n\n         \n{\"id\":\"gen-1795596025-nAOHqS2iPE8YKjbuRCTj\",\"object\":\"chat.completion\",\"created\":1795596025,\"model\":\"liquid/lfm-3-1.7b:free\",\"provider\":\"Liquid\",\"system_fingerprint\":nu",
    "svg_rel": null,
    "size_bytes": null,
    "elements_total": null,
@@ -2977,6 +3868,42 @@
    "root_transform_note": null
   },
   {
+   "id": "sloth-excavator__openrouter_nvidia_nemotron-3-ultra-550b-a55b_free__default__2026-11-25",
+   "task": "sloth-excavator",
+   "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+   "provider": "openrouter",
+   "model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "harness": "openrouter",
+   "target": "openrouter@openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+   "variant": null,
+   "effort": "default",
+   "effort_requested": "default",
+   "effort_fallback": false,
+   "timed_out": true,
+   "date_utc": "2026-11-25T08:53:37Z",
+   "opencode_version": "v2.0.26",
+   "agent_version": "v2.0.26",
+   "prompt_sha256": "daf295e19993e4e92f181671b1cbf353ac88a5b66659ca41b6a048f1ee560a41",
+   "prompt_file": "prompts/sloth-excavator.txt",
+   "wall_seconds": 430,
+   "tokens": null,
+   "steps": null,
+   "collection_method": "missing",
+   "result_status": "timeout",
+   "error_type": null,
+   "error_message": null,
+   "svg_rel": null,
+   "size_bytes": null,
+   "elements_total": null,
+   "animation_elements": null,
+   "gradient_defs": null,
+   "external_refs": null,
+   "script_blocks": null,
+   "viewBox": null,
+   "canvas_offcanvas": false,
+   "root_transform_note": null
+  },
+  {
    "id": "sloth-excavator__openrouter_nvidia_nemotron-3.5-lightning_free__default__2026-11-24",
    "task": "sloth-excavator",
    "model": "openrouter/nvidia/nemotron-3.5-lightning:free",
@@ -3013,6 +3940,48 @@
    "root_transform_note": null
   },
   {
+   "id": "sloth-excavator__openrouter_nvidia_nemotron-3.5-lightning_free__default__2026-11-25",
+   "task": "sloth-excavator",
+   "model": "openrouter/nvidia/nemotron-3.5-lightning:free",
+   "provider": "openrouter",
+   "model_id": "nvidia/nemotron-3.5-lightning:free",
+   "harness": "openai",
+   "target": "openrouter/nvidia/nemotron-3.5-lightning:free",
+   "variant": null,
+   "effort": "default",
+   "effort_requested": "default",
+   "effort_fallback": false,
+   "timed_out": false,
+   "date_utc": "2026-11-25T08:58:15Z",
+   "opencode_version": "v2.0.26",
+   "agent_version": "openai",
+   "prompt_sha256": "daf295e19993e4e92f181671b1cbf353ac88a5b66659ca41b6a048f1ee560a41",
+   "prompt_file": "prompts/sloth-excavator.txt",
+   "wall_seconds": 168,
+   "tokens": {
+    "input": 406,
+    "output": 16258,
+    "reasoning": 0,
+    "cache_read": 0,
+    "total": 16664
+   },
+   "steps": 1,
+   "collection_method": "extracted",
+   "result_status": "ok",
+   "error_type": null,
+   "error_message": null,
+   "svg_rel": "../results/sloth-excavator/openrouter_nvidia_nemotron-3.5-lightning_free__default__2026-11-25.svg",
+   "size_bytes": 9339,
+   "elements_total": 117,
+   "animation_elements": 16,
+   "gradient_defs": 7,
+   "external_refs": 0,
+   "script_blocks": 0,
+   "viewBox": "0 0 1200 800",
+   "canvas_offcanvas": false,
+   "root_transform_note": null
+  },
+  {
    "id": "sloth-excavator__openrouter_nvidia_nemotron-3.5-super-vl_free__default__2026-11-24",
    "task": "sloth-excavator",
    "model": "openrouter/nvidia/nemotron-3.5-super-vl:free",
@@ -3045,6 +4014,48 @@
    "external_refs": null,
    "script_blocks": null,
    "viewBox": null,
+   "canvas_offcanvas": false,
+   "root_transform_note": null
+  },
+  {
+   "id": "sloth-excavator__openrouter_nvidia_nemotron-3.5-super-vl_free__default__2026-11-25",
+   "task": "sloth-excavator",
+   "model": "openrouter/nvidia/nemotron-3.5-super-vl:free",
+   "provider": "openrouter",
+   "model_id": "nvidia/nemotron-3.5-super-vl:free",
+   "harness": "openai",
+   "target": "openrouter/nvidia/nemotron-3.5-super-vl:free",
+   "variant": null,
+   "effort": "default",
+   "effort_requested": "default",
+   "effort_fallback": false,
+   "timed_out": false,
+   "date_utc": "2026-11-25T08:29:03Z",
+   "opencode_version": "v2.0.26",
+   "agent_version": "openai",
+   "prompt_sha256": "daf295e19993e4e92f181671b1cbf353ac88a5b66659ca41b6a048f1ee560a41",
+   "prompt_file": "prompts/sloth-excavator.txt",
+   "wall_seconds": 190,
+   "tokens": {
+    "input": 406,
+    "output": 23442,
+    "reasoning": 0,
+    "cache_read": 0,
+    "total": 23848
+   },
+   "steps": 1,
+   "collection_method": "extracted",
+   "result_status": "ok",
+   "error_type": null,
+   "error_message": null,
+   "svg_rel": "../results/sloth-excavator/openrouter_nvidia_nemotron-3.5-super-vl_free__default__2026-11-25.svg",
+   "size_bytes": 10584,
+   "elements_total": 147,
+   "animation_elements": 23,
+   "gradient_defs": 7,
+   "external_refs": 0,
+   "script_blocks": 0,
+   "viewBox": "0 0 1200 800",
    "canvas_offcanvas": false,
    "root_transform_note": null
   },
@@ -3127,6 +4138,42 @@
    "root_transform_note": null
   },
   {
+   "id": "sloth-excavator__openrouter_recursive_flint-v1.0_free__default__2026-11-25",
+   "task": "sloth-excavator",
+   "model": "openrouter/recursive/flint-v1.0:free",
+   "provider": "openrouter",
+   "model_id": "recursive/flint-v1.0:free",
+   "harness": "openrouter",
+   "target": "openrouter@openrouter/recursive/flint-v1.0:free",
+   "variant": null,
+   "effort": "default",
+   "effort_requested": "default",
+   "effort_fallback": false,
+   "timed_out": true,
+   "date_utc": "2026-11-25T09:12:52Z",
+   "opencode_version": "v2.0.26",
+   "agent_version": "v2.0.26",
+   "prompt_sha256": "daf295e19993e4e92f181671b1cbf353ac88a5b66659ca41b6a048f1ee560a41",
+   "prompt_file": "prompts/sloth-excavator.txt",
+   "wall_seconds": 430,
+   "tokens": null,
+   "steps": null,
+   "collection_method": "missing",
+   "result_status": "timeout",
+   "error_type": null,
+   "error_message": null,
+   "svg_rel": null,
+   "size_bytes": null,
+   "elements_total": null,
+   "animation_elements": null,
+   "gradient_defs": null,
+   "external_refs": null,
+   "script_blocks": null,
+   "viewBox": null,
+   "canvas_offcanvas": false,
+   "root_transform_note": null
+  },
+  {
    "id": "sloth-excavator__openrouter_stealth_crouton-alpha__high__2026-11-05",
    "task": "sloth-excavator",
    "model": "openrouter/stealth/crouton-alpha",
@@ -3171,16 +4218,16 @@
  ],
  "reviews": [],
  "summary": {
-  "runs": 80,
-  "ok": 34,
-  "failed": 46,
-  "models": 32,
+  "runs": 107,
+  "ok": 43,
+  "failed": 64,
+  "models": 38,
   "tasks": [
    "horse-racing",
    "sloth-excavator"
   ],
   "reviews": 0,
-  "judged": 80
+  "judged": 107
  },
  "seed_ratings": null,
  "judge": {
@@ -3204,7 +4251,7 @@
    "composition_aesthetics",
    "technical_validity"
   ],
-  "updated_utc": "2026-11-25T07:19:25+00:00",
+  "updated_utc": "2026-12-30T11:04:54+00:00",
   "meta": {
    "probe": {
     "candidate": "opencode/nemotron-3.5-super-vl-free",
@@ -3212,8 +4259,8 @@
     "mode": "image",
     "detail": "identified the attached red probe image"
    },
-   "n_judged": 80,
-   "n_dnf": 46,
+   "n_judged": 107,
+   "n_dnf": 64,
    "blind_note": "The judge sees only an anonymous \"Submission A\": task prompt, SVG source, objective source facts, and rendered frames. No model name, run id, date, path or sidecar identity is provided.",
    "judge_is_contestant_note": "The free judge model is also a contestant in this benchmark. Blind presentation mitigates but does not eliminate self-preference bias; the judge model is recorded per run and can be changed with --judge-model."
   },
@@ -5707,6 +6754,834 @@
     "parse_note": "",
     "frames": null,
     "render_ok": null
+   },
+   "horse-racing__openrouter_baidu_ernie-5.5-flash-preview_free__default__2026-11-25": {
+    "composite": 91.4,
+    "scores": {
+     "output_quality": 4,
+     "instruction_following": 5,
+     "creativity": 4,
+     "animation_fidelity": 5,
+     "richness_detail": 5,
+     "composition_aesthetics": 4,
+     "technical_validity": 5
+    },
+    "reasons": {
+     "output_quality": "Competent, appealing cartoon-style race scene with recognizable horses, jockeys, grandstand and tote board. Gradient shading on coats and a layered background give depth; nothing is blank or broken, though the gallop gait is stylized rather than anatomically precise.",
+     "instruction_following": "Meets every hard requirement: one self-contained SVG, valid XML, 1200x800 viewBox, no external assets or JavaScript, sky with sun and clouds, turf track with rails and a checkered finish line, four distinct horse coats with numbered, differently-silkied jockeys, grandstand with crowd and flags, tote",
+     "creativity": "Inventive touches include a changing tote board, rotating sun rays, waving flags, a checkered finish post and per-horse number/silk palettes. The composition follows the brief closely rather than subverting it, so originality is solid but not groundbreaking.",
+     "animation_fidelity": "Motion genuinely works: all four horses translate horizontally across the track at different speeds toward the finish line across the loop, legs cycle through gallop poses, and extra elements (tote board odds, sun rays, clouds) animate continuously instead of bobbing in place.",
+     "richness_detail": "Dense scene: 626 elements, 13 gradients, four repeat patterns (crowd, checkers, rail posts, turf texture), a layered grandstand, shaded coats, flowing manes/tails and dust effects create clear depth and complexity.",
+     "composition_aesthetics": "Elevated side-angle framing balances the grandstand background against the foreground track, with the finish post anchoring the right side. Colors harmonize and the scene reads clearly, though the foreground track dominates the lower half somewhat."
+    },
+    "technical_validity": 5,
+    "technical_checks": {
+     "valid_xml": true,
+     "declared_svg": true,
+     "self_contained": true,
+     "rendered": true
+    },
+    "dnf": false,
+    "input_mode": "image",
+    "judge_model": "opencode/nemotron-3.5-super-vl-free",
+    "parse_ok": true,
+    "parse_note": "",
+    "frames": 3,
+    "render_ok": true
+   },
+   "horse-racing__openrouter_dots-studio_dots-3-note-preview_free__default__2026-11-25": {
+    "composite": 0.0,
+    "scores": {
+     "output_quality": 0,
+     "instruction_following": 0,
+     "creativity": 0,
+     "animation_fidelity": 0,
+     "richness_detail": 0,
+     "composition_aesthetics": 0,
+     "technical_validity": 0
+    },
+    "reasons": {
+     "output_quality": "",
+     "instruction_following": "",
+     "creativity": "",
+     "animation_fidelity": "",
+     "richness_detail": "",
+     "composition_aesthetics": ""
+    },
+    "technical_validity": 0,
+    "technical_checks": {},
+    "dnf": true,
+    "input_mode": "none",
+    "judge_model": null,
+    "parse_ok": true,
+    "parse_note": "",
+    "frames": null,
+    "render_ok": null
+   },
+   "horse-racing__openrouter_google_gemma-4-26b-a4b-it_free__default__2026-11-25": {
+    "composite": 0.0,
+    "scores": {
+     "output_quality": 0,
+     "instruction_following": 0,
+     "creativity": 0,
+     "animation_fidelity": 0,
+     "richness_detail": 0,
+     "composition_aesthetics": 0,
+     "technical_validity": 0
+    },
+    "reasons": {
+     "output_quality": "",
+     "instruction_following": "",
+     "creativity": "",
+     "animation_fidelity": "",
+     "richness_detail": "",
+     "composition_aesthetics": ""
+    },
+    "technical_validity": 0,
+    "technical_checks": {},
+    "dnf": true,
+    "input_mode": "none",
+    "judge_model": null,
+    "parse_ok": true,
+    "parse_note": "",
+    "frames": null,
+    "render_ok": null
+   },
+   "horse-racing__openrouter_google_gemma-4-31b-it_free__default__2026-11-25": {
+    "composite": 0.0,
+    "scores": {
+     "output_quality": 0,
+     "instruction_following": 0,
+     "creativity": 0,
+     "animation_fidelity": 0,
+     "richness_detail": 0,
+     "composition_aesthetics": 0,
+     "technical_validity": 0
+    },
+    "reasons": {
+     "output_quality": "",
+     "instruction_following": "",
+     "creativity": "",
+     "animation_fidelity": "",
+     "richness_detail": "",
+     "composition_aesthetics": ""
+    },
+    "technical_validity": 0,
+    "technical_checks": {},
+    "dnf": true,
+    "input_mode": "none",
+    "judge_model": null,
+    "parse_ok": true,
+    "parse_note": "",
+    "frames": null,
+    "render_ok": null
+   },
+   "horse-racing__openrouter_inclusionai_ling-3.2-flash_free__default__2026-11-25": {
+    "composite": 0.0,
+    "scores": {
+     "output_quality": 0,
+     "instruction_following": 0,
+     "creativity": 0,
+     "animation_fidelity": 0,
+     "richness_detail": 0,
+     "composition_aesthetics": 0,
+     "technical_validity": 0
+    },
+    "reasons": {
+     "output_quality": "",
+     "instruction_following": "",
+     "creativity": "",
+     "animation_fidelity": "",
+     "richness_detail": "",
+     "composition_aesthetics": ""
+    },
+    "technical_validity": 0,
+    "technical_checks": {},
+    "dnf": true,
+    "input_mode": "none",
+    "judge_model": null,
+    "parse_ok": true,
+    "parse_note": "",
+    "frames": null,
+    "render_ok": null
+   },
+   "horse-racing__openrouter_liquid_lfm-3-1.7b_free__default__2026-11-25": {
+    "composite": 0.0,
+    "scores": {
+     "output_quality": 0,
+     "instruction_following": 0,
+     "creativity": 0,
+     "animation_fidelity": 0,
+     "richness_detail": 0,
+     "composition_aesthetics": 0,
+     "technical_validity": 0
+    },
+    "reasons": {
+     "output_quality": "",
+     "instruction_following": "",
+     "creativity": "",
+     "animation_fidelity": "",
+     "richness_detail": "",
+     "composition_aesthetics": ""
+    },
+    "technical_validity": 0,
+    "technical_checks": {},
+    "dnf": true,
+    "input_mode": "none",
+    "judge_model": null,
+    "parse_ok": true,
+    "parse_note": "",
+    "frames": null,
+    "render_ok": null
+   },
+   "horse-racing__openrouter_nvidia_nemotron-3-nano-omni-30b-a3b-reasoning_free__default__2026-11-25": {
+    "composite": 72.4,
+    "scores": {
+     "output_quality": 3,
+     "instruction_following": 4,
+     "creativity": 3,
+     "animation_fidelity": 4,
+     "richness_detail": 3,
+     "composition_aesthetics": 3,
+     "technical_validity": 5
+    },
+    "reasons": {
+     "output_quality": "The scene is recognizable: sky, sun, clouds, lime track, grandstand, tote board, finish line and small horses are all present. But shapes are crude stick-like figures, colors are flat with no gradients or shading, and the #7CFC00 track is visually harsh, making it competent but unpolished.",
+     "instruction_following": "Meets every hard requirement: one standalone 1200x800 SVG, no external assets or scripts, valid XML. Sky/sun/clouds, track with rails and red finish line, grass, grandstand with roof/crowd/flags, tote board, photo-finish flash, and four-plus horses that genuinely translate toward the finish at diffe",
+     "creativity": "A conventional race-day scene with a few pleasant touches: staggered waving crowd dots, a resizing tote board, a flashing photo-finish beam, and dust puffs behind hooves. The composition and details are largely predictable rather than inventive.",
+     "animation_fidelity": "Motion genuinely works: horses translate horizontally across the track (confirmed across the three screenshots), legs cycle through gallop poses, dust puffs pop, clouds drift, crowd dots wave, flags wave, the tote board pulses and the finish flash pops. Nothing is merely bobbing in place.",
+     "richness_detail": "There are many small layered elements (crowd dots, dust puffs, rail posts, tote text, finish beam), but gradient_defs is zero, so everything is flat fill with no shading or depth. The scene is busy but visually thin.",
+     "composition_aesthetics": "Layout fills the landscape canvas with grandstand left, tote right, horses along the track. However the neon track clashes with the sky, details are tiny and cluttered, and there is little atmospheric depth or color harmony, giving a cramped, unrefined look."
+    },
+    "technical_validity": 5,
+    "technical_checks": {
+     "valid_xml": true,
+     "declared_svg": true,
+     "self_contained": true,
+     "rendered": true
+    },
+    "dnf": false,
+    "input_mode": "image",
+    "judge_model": "opencode/nemotron-3.5-super-vl-free",
+    "parse_ok": true,
+    "parse_note": "",
+    "frames": 3,
+    "render_ok": true
+   },
+   "horse-racing__openrouter_nvidia_nemotron-3-ultra-550b-a55b_free__default__2026-11-25": {
+    "composite": 91.4,
+    "scores": {
+     "output_quality": 4,
+     "instruction_following": 5,
+     "creativity": 4,
+     "animation_fidelity": 5,
+     "richness_detail": 5,
+     "composition_aesthetics": 4,
+     "technical_validity": 5
+    },
+    "reasons": {
+     "output_quality": "Competent, recognizable horse-race illustration: four coat-coloured horses, jockeys, grandstand, tote board, sun, clouds, rails and track markings all clearly rendered. Stylized but appealing; nothing blank or malformed, though detail is modest rather than exquisite.",
+     "instruction_following": "Satisfies every hard requirement: standalone 1200x800 viewBox SVG, valid XML, no external assets or scripts, sky/sun/clouds, turf track with rails/finish line, grass, four distinct horse coats and jockey silks, saddles/numbers, galloping poses, grandstand with crowd/roof/flags, tote board, and horse",
+     "creativity": "Familiar race-day theme with charming, fitting touches: per-flag wave rates, changing tote-board times, a popping photo-finish flash, drifting clouds, and colourful silks. Solid and inventive within the brief, though not groundbreaking.",
+     "animation_fidelity": "Motion genuinely works: the three frames show horses translating left-to-right at different speeds toward the finish, legs cycling through gallop poses, dust puffing, manes/tails flowing, flags waving at varied rates, tote board updating, and a flash popping.",
+     "richness_detail": "Richly layered: ten gradients, a blur filter, crowd dots, grandstand structure and roof, tote board with numbers, rails, track markings, four horse gradients, silks, dust puffs, and a sun gradient. Dense but coherent depth.",
+     "composition_aesthetics": "Balanced landscape framing: grandstand and tote board anchor the right and top-left, sun top-right, action reads left-to-right along the track. Colours harmonize and the scene stays legible despite many elements."
+    },
+    "technical_validity": 5,
+    "technical_checks": {
+     "valid_xml": true,
+     "declared_svg": true,
+     "self_contained": true,
+     "rendered": true
+    },
+    "dnf": false,
+    "input_mode": "image",
+    "judge_model": "opencode/nemotron-3.5-super-vl-free",
+    "parse_ok": true,
+    "parse_note": "",
+    "frames": 3,
+    "render_ok": true
+   },
+   "horse-racing__openrouter_nvidia_nemotron-3.5-lightning_free__default__2026-11-25": {
+    "composite": 0.0,
+    "scores": {
+     "output_quality": 0,
+     "instruction_following": 0,
+     "creativity": 0,
+     "animation_fidelity": 0,
+     "richness_detail": 0,
+     "composition_aesthetics": 0,
+     "technical_validity": 0
+    },
+    "reasons": {
+     "output_quality": "",
+     "instruction_following": "",
+     "creativity": "",
+     "animation_fidelity": "",
+     "richness_detail": "",
+     "composition_aesthetics": ""
+    },
+    "technical_validity": 0,
+    "technical_checks": {},
+    "dnf": true,
+    "input_mode": "none",
+    "judge_model": null,
+    "parse_ok": true,
+    "parse_note": "",
+    "frames": null,
+    "render_ok": null
+   },
+   "horse-racing__openrouter_nvidia_nemotron-3.5-super-vl_free__default__2026-11-25": {
+    "composite": 0.0,
+    "scores": {
+     "output_quality": 0,
+     "instruction_following": 0,
+     "creativity": 0,
+     "animation_fidelity": 0,
+     "richness_detail": 0,
+     "composition_aesthetics": 0,
+     "technical_validity": 0
+    },
+    "reasons": {
+     "output_quality": "",
+     "instruction_following": "",
+     "creativity": "",
+     "animation_fidelity": "",
+     "richness_detail": "",
+     "composition_aesthetics": ""
+    },
+    "technical_validity": 0,
+    "technical_checks": {},
+    "dnf": true,
+    "input_mode": "none",
+    "judge_model": null,
+    "parse_ok": true,
+    "parse_note": "",
+    "frames": null,
+    "render_ok": null
+   },
+   "horse-racing__openrouter_particle-ai_particle-1_free__default__2026-11-25": {
+    "composite": 0.0,
+    "scores": {
+     "output_quality": 0,
+     "instruction_following": 0,
+     "creativity": 0,
+     "animation_fidelity": 0,
+     "richness_detail": 0,
+     "composition_aesthetics": 0,
+     "technical_validity": 0
+    },
+    "reasons": {
+     "output_quality": "",
+     "instruction_following": "",
+     "creativity": "",
+     "animation_fidelity": "",
+     "richness_detail": "",
+     "composition_aesthetics": ""
+    },
+    "technical_validity": 0,
+    "technical_checks": {},
+    "dnf": true,
+    "input_mode": "none",
+    "judge_model": null,
+    "parse_ok": true,
+    "parse_note": "",
+    "frames": null,
+    "render_ok": null
+   },
+   "horse-racing__openrouter_recursive_flint-v1.0_free__default__2026-11-25": {
+    "composite": 55.2,
+    "scores": {
+     "output_quality": 2,
+     "instruction_following": 2,
+     "creativity": 3,
+     "animation_fidelity": 2,
+     "richness_detail": 3,
+     "composition_aesthetics": 3,
+     "technical_validity": 5
+    },
+    "reasons": {
+     "output_quality": "Renders a clean top-down track with sky, sun, drifting clouds, grandstand and tote board, but it is not the requested elevated side-view horse race; horses are tiny/absent and the galloping subject is missing.",
+     "instruction_following": "Canvas, no external assets, sky/track/grandstand/tote board/finish beam all present. Fails hard requirements: needs four+ distinct side-view galloping horses translating across the track with leg cycles, dust, flowing manes/tails \u2014 not delivered.",
+     "creativity": "Charming details like the \"102 WINNER\" tote board, pulsing photo-finish beam and drifting clouds show imagination, but the scene remains a schematic track diagram rather than an inventive race illustration.",
+     "animation_fidelity": "Clouds drift and the finish beam pulses correctly, but the mandatory motion \u2014 horses translating across a side-view track at different speeds with galloping leg cycles \u2014 is effectively absent.",
+     "richness_detail": "Gradients, layered crowd dots, multiple clouds and a patterned finish line add depth, but the track is mostly empty and lacks the detailed horses, jockeys, silks and dust required.",
+     "composition_aesthetics": "Balanced oval track layout with harmonious green/brown/blue colors, but the wrong viewpoint and missing subject leave the composition empty and off-brief."
+    },
+    "technical_validity": 5,
+    "technical_checks": {
+     "valid_xml": true,
+     "declared_svg": true,
+     "self_contained": true,
+     "rendered": true
+    },
+    "dnf": false,
+    "input_mode": "image",
+    "judge_model": "opencode/nemotron-3.5-super-vl-free",
+    "parse_ok": true,
+    "parse_note": "",
+    "frames": 3,
+    "render_ok": true
+   },
+   "sloth-excavator__openrouter_baidu_ernie-5.5-flash-preview_free__default__2026-11-25": {
+    "composite": 89.0,
+    "scores": {
+     "output_quality": 4,
+     "instruction_following": 5,
+     "creativity": 4,
+     "animation_fidelity": 4,
+     "richness_detail": 5,
+     "composition_aesthetics": 4,
+     "technical_validity": 5
+    },
+    "reasons": {
+     "output_quality": "Charming, fully recognizable cartoon scene: sleepy sloth in hard hat and hi-vis vest in the cab, yellow tracked excavator with toothed bucket, dirt pile, cones, rocks, and caution stripe. Shapes are competent and appealing, if simple in style.",
+     "instruction_following": "One self-contained 1200x800 SVG, valid XML, no external assets or scripts, 34 animation elements (13 animate, 21 animateTransform). Every required item present: sky/sun/clouds, ground/dirt pile, construction details, excavator with tracks/rollers/cab/arm/bucket, sloth with mask, eye patches, half-cl",
+     "creativity": "Cute concept executed with charming touches: floating \"Zzz\" above the dozing sloth, exhaust puffs from the pipe, and a bird crossing the sky. The sleeping-operator gimmick is original, though the overall cartoon style is conventional.",
+     "animation_fidelity": "Motion genuinely works across the three frames: clouds drift, exhaust puffs appear and dissipate, the \"Zzz\" floats upward, and a bird crosses the sky in the final frame. The digging cycle is subtle; no static or vanishing elements.",
+     "richness_detail": "Richly layered scene with 15 gradient definitions, drop-shadow filter, radial sun glow, detailed tracks with rollers, shaded dirt pile with rocks, and dozens of paths/circles. Depth and detail are abundant throughout.",
+     "composition_aesthetics": "Well-balanced layout: excavator centered, sky above, ground below, caution stripe and cones left, dirt pile right. Harmonious yellow/orange/blue/brown palette; legible, framed, and visually polished without clutter."
+    },
+    "technical_validity": 5,
+    "technical_checks": {
+     "valid_xml": true,
+     "declared_svg": true,
+     "self_contained": true,
+     "rendered": true
+    },
+    "dnf": false,
+    "input_mode": "image",
+    "judge_model": "opencode/nemotron-3.5-super-vl-free",
+    "parse_ok": true,
+    "parse_note": "",
+    "frames": 3,
+    "render_ok": true
+   },
+   "sloth-excavator__openrouter_google_gemma-4-26b-a4b-it_free__default__2026-11-25": {
+    "composite": 0.0,
+    "scores": {
+     "output_quality": 0,
+     "instruction_following": 0,
+     "creativity": 0,
+     "animation_fidelity": 0,
+     "richness_detail": 0,
+     "composition_aesthetics": 0,
+     "technical_validity": 0
+    },
+    "reasons": {
+     "output_quality": "",
+     "instruction_following": "",
+     "creativity": "",
+     "animation_fidelity": "",
+     "richness_detail": "",
+     "composition_aesthetics": ""
+    },
+    "technical_validity": 0,
+    "technical_checks": {},
+    "dnf": true,
+    "input_mode": "none",
+    "judge_model": null,
+    "parse_ok": true,
+    "parse_note": "",
+    "frames": null,
+    "render_ok": null
+   },
+   "sloth-excavator__openrouter_google_gemma-4-31b-it_free__default__2026-11-25": {
+    "composite": 0.0,
+    "scores": {
+     "output_quality": 0,
+     "instruction_following": 0,
+     "creativity": 0,
+     "animation_fidelity": 0,
+     "richness_detail": 0,
+     "composition_aesthetics": 0,
+     "technical_validity": 0
+    },
+    "reasons": {
+     "output_quality": "",
+     "instruction_following": "",
+     "creativity": "",
+     "animation_fidelity": "",
+     "richness_detail": "",
+     "composition_aesthetics": ""
+    },
+    "technical_validity": 0,
+    "technical_checks": {},
+    "dnf": true,
+    "input_mode": "none",
+    "judge_model": null,
+    "parse_ok": true,
+    "parse_note": "",
+    "frames": null,
+    "render_ok": null
+   },
+   "sloth-excavator__openrouter_inclusionai_ling-3.2-flash_free__default__2026-11-25": {
+    "composite": 0.0,
+    "scores": {
+     "output_quality": 0,
+     "instruction_following": 0,
+     "creativity": 0,
+     "animation_fidelity": 0,
+     "richness_detail": 0,
+     "composition_aesthetics": 0,
+     "technical_validity": 0
+    },
+    "reasons": {
+     "output_quality": "",
+     "instruction_following": "",
+     "creativity": "",
+     "animation_fidelity": "",
+     "richness_detail": "",
+     "composition_aesthetics": ""
+    },
+    "technical_validity": 0,
+    "technical_checks": {},
+    "dnf": true,
+    "input_mode": "none",
+    "judge_model": null,
+    "parse_ok": true,
+    "parse_note": "",
+    "frames": null,
+    "render_ok": null
+   },
+   "sloth-excavator__openrouter_liquid_lfm-3-1.7b_free__default__2026-11-25": {
+    "composite": 0.0,
+    "scores": {
+     "output_quality": 0,
+     "instruction_following": 0,
+     "creativity": 0,
+     "animation_fidelity": 0,
+     "richness_detail": 0,
+     "composition_aesthetics": 0,
+     "technical_validity": 0
+    },
+    "reasons": {
+     "output_quality": "",
+     "instruction_following": "",
+     "creativity": "",
+     "animation_fidelity": "",
+     "richness_detail": "",
+     "composition_aesthetics": ""
+    },
+    "technical_validity": 0,
+    "technical_checks": {},
+    "dnf": true,
+    "input_mode": "none",
+    "judge_model": null,
+    "parse_ok": true,
+    "parse_note": "",
+    "frames": null,
+    "render_ok": null
+   },
+   "sloth-excavator__openrouter_nvidia_nemotron-3-ultra-550b-a55b_free__default__2026-11-25": {
+    "composite": 0.0,
+    "scores": {
+     "output_quality": 0,
+     "instruction_following": 0,
+     "creativity": 0,
+     "animation_fidelity": 0,
+     "richness_detail": 0,
+     "composition_aesthetics": 0,
+     "technical_validity": 0
+    },
+    "reasons": {
+     "output_quality": "",
+     "instruction_following": "",
+     "creativity": "",
+     "animation_fidelity": "",
+     "richness_detail": "",
+     "composition_aesthetics": ""
+    },
+    "technical_validity": 0,
+    "technical_checks": {},
+    "dnf": true,
+    "input_mode": "none",
+    "judge_model": null,
+    "parse_ok": true,
+    "parse_note": "",
+    "frames": null,
+    "render_ok": null
+   },
+   "sloth-excavator__openrouter_nvidia_nemotron-3.5-lightning_free__default__2026-11-25": {
+    "composite": 83.0,
+    "scores": {
+     "output_quality": 4,
+     "instruction_following": 4,
+     "creativity": 4,
+     "animation_fidelity": 4,
+     "richness_detail": 4,
+     "composition_aesthetics": 4,
+     "technical_validity": 5
+    },
+    "reasons": {
+     "output_quality": "Competent, appealing cartoon: sloth in hard hat, excavator cab/window/steering wheel, two-part arm with toothed bucket, tracks with rollers all recognizable. Flaws: excavator is brown/tan, not yellow; sloth and vest are pink rather than natural/high-vis.",
+     "instruction_following": "Single valid standalone SVG, 1200x800 viewBox, no external assets, 16 animation elements (>=4), all required subject elements present. Deviates on specified colors: excavator should be yellow (is brown), vest should be high-visibility (is pink).",
+     "creativity": "Charming concept--a sleepy sloth operating an excavator--with inventive touches: floating/fading \"Zzz\", bird crossing the sky, pulsing sun, drifting clouds, half-closed sleepy eyes and claws on the steering wheel.",
+     "animation_fidelity": "Motion genuinely works across the loop: digging cycle cycles between frames, Zzz floats upward and fades, bird crosses the sky, clouds drift, sun pulses. Bird snaps back on repeat (typical SMIL); steering-wheel rotation is not independently verifiable from the frames.",
+     "richness_detail": "Seven gradients plus layered ground, dirt pile, cones, rocks, and caution stripe; multi-part excavator (tracks, rollers, cab, window, steering wheel, boom, stick, toothed bucket) and a detailed sloth face. Solid depth, not extraordinary.",
+     "composition_aesthetics": "Balanced landscape framing with sky, ground and excavator well placed; legible and coherent. Minor disharmony from the pink sloth/vest and brown excavator, but overall polished."
+    },
+    "technical_validity": 5,
+    "technical_checks": {
+     "valid_xml": true,
+     "declared_svg": true,
+     "self_contained": true,
+     "rendered": true
+    },
+    "dnf": false,
+    "input_mode": "image",
+    "judge_model": "opencode/nemotron-3.5-super-vl-free",
+    "parse_ok": true,
+    "parse_note": "",
+    "frames": 3,
+    "render_ok": true
+   },
+   "sloth-excavator__openrouter_nvidia_nemotron-3.5-super-vl_free__default__2026-11-25": {
+    "composite": 87.0,
+    "scores": {
+     "output_quality": 4,
+     "instruction_following": 5,
+     "creativity": 4,
+     "animation_fidelity": 4,
+     "richness_detail": 4,
+     "composition_aesthetics": 4,
+     "technical_validity": 5
+    },
+    "reasons": {
+     "output_quality": "Competent, charming cartoon of the requested subject: sloth in hard hat and vest operating a yellow excavator on a construction site. Shapes are recognizable \u2014 tracks, boom, bucket, dirt pile, cones, rocks, caution stripe, clouds, sun. Gradients give gentle depth; nothing blank or clipped.",
+     "instruction_following": "Meets every hard requirement: standalone SVG 1200x800, no external assets or scripts, valid XML. Includes sky/sun/clouds, warm ground, dirt pile, cones/rocks/caution stripe, tracked excavator with rollers, rotating body, cab/window/steering wheel, boom+stick, toothed bucket, sloth with mask/eye patc",
+     "creativity": "An unexpected and charming subject (sleepy sloth as excavator operator) with inventive touches: floating \"Zzz\", exhaust puffs, bird crossing the sky, rotating rollers, and a digging arm cycle. Fits the brief while feeling playful rather than generic.",
+     "animation_fidelity": "Motion genuinely works across the three frames: the bird translates across the sky, the boom/stick/bucket digs into and lifts from the dirt pile, the Zzz drifts upward while fading, rollers rotate, and the steering wheel turns. Elements animate in place rather than vanishing off-screen.",
+     "richness_detail": "Rich scene: seven gradients (sky, sun, ground, pile, yellow, vest, hard hat), layered dirt pile texture lines, multiple cloud/sun layers, construction props, cab window with steering wheel, exhaust puffs, and Zzz text. Well-layered with foreground/midground/sky depth.",
+     "composition_aesthetics": "Balanced layout: excavator right-of-center, dirt pile center-left, sun upper right, clouds distributed. Harmonious warm palette (yellows, oranges, browns against blue sky) with good legibility and polished cartoon framing."
+    },
+    "technical_validity": 5,
+    "technical_checks": {
+     "valid_xml": true,
+     "declared_svg": true,
+     "self_contained": true,
+     "rendered": true
+    },
+    "dnf": false,
+    "input_mode": "image",
+    "judge_model": "opencode/nemotron-3.5-super-vl-free",
+    "parse_ok": true,
+    "parse_note": "",
+    "frames": 3,
+    "render_ok": true
+   },
+   "sloth-excavator__openrouter_recursive_flint-v1.0_free__default__2026-11-25": {
+    "composite": 0.0,
+    "scores": {
+     "output_quality": 0,
+     "instruction_following": 0,
+     "creativity": 0,
+     "animation_fidelity": 0,
+     "richness_detail": 0,
+     "composition_aesthetics": 0,
+     "technical_validity": 0
+    },
+    "reasons": {
+     "output_quality": "",
+     "instruction_following": "",
+     "creativity": "",
+     "animation_fidelity": "",
+     "richness_detail": "",
+     "composition_aesthetics": ""
+    },
+    "technical_validity": 0,
+    "technical_checks": {},
+    "dnf": true,
+    "input_mode": "none",
+    "judge_model": null,
+    "parse_ok": true,
+    "parse_note": "",
+    "frames": null,
+    "render_ok": null
+   },
+   "horse-racing__opencode_seaglass-alpha-free__high__2026-11-26": {
+    "composite": 91.4,
+    "scores": {
+     "output_quality": 4,
+     "instruction_following": 5,
+     "creativity": 4,
+     "animation_fidelity": 5,
+     "richness_detail": 5,
+     "composition_aesthetics": 4,
+     "technical_validity": 5
+    },
+    "reasons": {
+     "output_quality": "Recognizable, appealing race scene: four distinct horses with jockeys, grandstand, tote board, sun and clouds are clearly rendered. Stylized shapes and flat crowd dots keep it from being polished, but nothing is blank, clipped or visually confusing.",
+     "instruction_following": "Meets every hard requirement: standalone 1200x800 SVG, no external assets or scripts, sky/sun/clouds, turf track with rails, markings and finish line, grass beyond rail, four horses in distinct coats and silks with saddles/numbers and galloping poses, grandstand with crowd dots, roof and flags, tote",
+     "creativity": "Inventive touches: changing tote-board odds, photo-finish camera beam, rotating sun rays, parallax drifting clouds, hooves kicking dust, and a vignette. Treated literally but with lively, charming detail.",
+     "animation_fidelity": "Motion genuinely works: horses translate left to right across the track at different speeds toward the finish, legs cycle through gallop poses, dust puffs behind hooves, tote numbers change, clouds drift and sun rays rotate across the frames.",
+     "richness_detail": "Densely layered scene with 14 gradients (sky, sun, grass, track, coats, shadow, stand, roof), checkered finish pattern, grandstand crowd dots, flags, tote board, sun rays and dust \u2014 strong foreground, midground and background depth.",
+     "composition_aesthetics": "Elevated side angle reads clearly; grandstand anchors the left, finish line focuses the right, sun balances top-right. Colours harmonize (red roof, green grass, tan track, blue sky); balanced though slightly busy near the stand."
+    },
+    "technical_validity": 5,
+    "technical_checks": {
+     "valid_xml": true,
+     "declared_svg": true,
+     "self_contained": true,
+     "rendered": true
+    },
+    "dnf": false,
+    "input_mode": "image",
+    "judge_model": "opencode/nemotron-3.5-super-vl-free",
+    "parse_ok": true,
+    "parse_note": "",
+    "frames": 3,
+    "render_ok": true
+   },
+   "sloth-excavator__opencode_seaglass-alpha-free__high__2026-11-26": {
+    "composite": 89.4,
+    "scores": {
+     "output_quality": 4,
+     "instruction_following": 5,
+     "creativity": 4,
+     "animation_fidelity": 5,
+     "richness_detail": 4,
+     "composition_aesthetics": 4,
+     "technical_validity": 5
+    },
+    "reasons": {
+     "output_quality": "Clean, charming cartoon rendering; the sloth, excavator, sun, clouds, dirt pile, cones and caution stripe are all recognizable and well drawn. Layered shading and gradients give depth, with no blank, clipped or malformed areas.",
+     "instruction_following": "Every hard requirement is met: one self-contained standalone SVG with a 1200x800 viewBox, no external assets or JavaScript, valid XML, the full subject (sleepy sloth in hard hat and vest operating a tracked excavator on a construction site), and well over four continuously animated elements via SMIL",
+     "creativity": "Inventive charming touches: a sleepy sloth with floating \"Zzz\"s, a smiling sun, a bird crossing the sky, rising exhaust puffs, and a drifting-to-sleep progression. It fits the brief with personality rather than feeling generic.",
+     "animation_fidelity": "Motion genuinely works across the loop: the boom/stick/bucket digs and lifts into the dirt mound, clouds translate across the sky, Zzz float upward and fade, exhaust puffs rise, and the sloth grows sleepier\u2014verified across all three frames.",
+     "richness_detail": "Layered scene with two hill ranges, ground and sky gradients, sun glow, dirt pile, rocks, cones, caution stripe, shaded excavator (tracks, rollers, glass cab) and detailed sloth; 24 gradients and many layered shapes give real depth.",
+     "composition_aesthetics": "Balanced landscape layout with sky/ground/hills layering and the excavator centered for clear focus. The warm yellow/blue palette harmonizes, the sloth is legible in the cab, and the bottom vignette adds polish without clutter."
+    },
+    "technical_validity": 5,
+    "technical_checks": {
+     "valid_xml": true,
+     "declared_svg": true,
+     "self_contained": true,
+     "rendered": true
+    },
+    "dnf": false,
+    "input_mode": "image",
+    "judge_model": "opencode/nemotron-3.5-super-vl-free",
+    "parse_ok": true,
+    "parse_note": "",
+    "frames": 3,
+    "render_ok": true
+   },
+   "horse-racing__opencode_flint-v1.1-free__default__2026-12-30": {
+    "composite": 0.0,
+    "scores": {
+     "output_quality": 0,
+     "instruction_following": 0,
+     "creativity": 0,
+     "animation_fidelity": 0,
+     "richness_detail": 0,
+     "composition_aesthetics": 0,
+     "technical_validity": 0
+    },
+    "reasons": {
+     "output_quality": "",
+     "instruction_following": "",
+     "creativity": "",
+     "animation_fidelity": "",
+     "richness_detail": "",
+     "composition_aesthetics": ""
+    },
+    "technical_validity": 0,
+    "technical_checks": {},
+    "dnf": true,
+    "input_mode": "none",
+    "judge_model": null,
+    "parse_ok": true,
+    "parse_note": "",
+    "frames": null,
+    "render_ok": null
+   },
+   "horse-racing__opencode_muse-ember-1.1-free__high__2026-12-30": {
+    "composite": 0.0,
+    "scores": {
+     "output_quality": 0,
+     "instruction_following": 0,
+     "creativity": 0,
+     "animation_fidelity": 0,
+     "richness_detail": 0,
+     "composition_aesthetics": 0,
+     "technical_validity": 0
+    },
+    "reasons": {
+     "output_quality": "",
+     "instruction_following": "",
+     "creativity": "",
+     "animation_fidelity": "",
+     "richness_detail": "",
+     "composition_aesthetics": ""
+    },
+    "technical_validity": 0,
+    "technical_checks": {},
+    "dnf": true,
+    "input_mode": "none",
+    "judge_model": null,
+    "parse_ok": true,
+    "parse_note": "",
+    "frames": null,
+    "render_ok": null
+   },
+   "sloth-excavator__opencode_flint-v1.1-free__default__2026-12-30": {
+    "composite": 0.0,
+    "scores": {
+     "output_quality": 0,
+     "instruction_following": 0,
+     "creativity": 0,
+     "animation_fidelity": 0,
+     "richness_detail": 0,
+     "composition_aesthetics": 0,
+     "technical_validity": 0
+    },
+    "reasons": {
+     "output_quality": "",
+     "instruction_following": "",
+     "creativity": "",
+     "animation_fidelity": "",
+     "richness_detail": "",
+     "composition_aesthetics": ""
+    },
+    "technical_validity": 0,
+    "technical_checks": {},
+    "dnf": true,
+    "input_mode": "none",
+    "judge_model": null,
+    "parse_ok": true,
+    "parse_note": "",
+    "frames": null,
+    "render_ok": null
+   },
+   "sloth-excavator__opencode_muse-ember-1.1-free__high__2026-12-30": {
+    "composite": 0.0,
+    "scores": {
+     "output_quality": 0,
+     "instruction_following": 0,
+     "creativity": 0,
+     "animation_fidelity": 0,
+     "richness_detail": 0,
+     "composition_aesthetics": 0,
+     "technical_validity": 0
+    },
+    "reasons": {
+     "output_quality": "",
+     "instruction_following": "",
+     "creativity": "",
+     "animation_fidelity": "",
+     "richness_detail": "",
+     "composition_aesthetics": ""
+    },
+    "technical_validity": 0,
+    "technical_checks": {},
+    "dnf": true,
+    "input_mode": "none",
+    "judge_model": null,
+    "parse_ok": true,
+    "parse_note": "",
+    "frames": null,
+    "render_ok": null
    }
   },
   "ranking": [
@@ -5853,6 +7728,87 @@
    },
    {
     "rank": 4,
+    "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+    "provider": "openrouter",
+    "harness": "openai",
+    "target": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+    "mean_composite": 91.4,
+    "n_runs": 1,
+    "dnf": 0,
+    "dimensions": {
+     "output_quality": 4.0,
+     "instruction_following": 5.0,
+     "creativity": 4.0,
+     "animation_fidelity": 5.0,
+     "richness_detail": 5.0,
+     "composition_aesthetics": 4.0,
+     "technical_validity": 5.0
+    },
+    "per_task": {
+     "horse-racing": {
+      "composite": 91.4,
+      "scores": {
+       "output_quality": 4,
+       "instruction_following": 5,
+       "creativity": 4,
+       "animation_fidelity": 5,
+       "richness_detail": 5,
+       "composition_aesthetics": 4,
+       "technical_validity": 5
+      },
+      "dnf": false
+     }
+    }
+   },
+   {
+    "rank": 5,
+    "model": "opencode/seaglass-alpha-free",
+    "provider": "opencode",
+    "harness": "opencode",
+    "target": "opencode/seaglass-alpha-free",
+    "mean_composite": 90.4,
+    "n_runs": 2,
+    "dnf": 0,
+    "dimensions": {
+     "output_quality": 4.0,
+     "instruction_following": 5.0,
+     "creativity": 4.0,
+     "animation_fidelity": 5.0,
+     "richness_detail": 4.5,
+     "composition_aesthetics": 4.0,
+     "technical_validity": 5.0
+    },
+    "per_task": {
+     "horse-racing": {
+      "composite": 91.4,
+      "scores": {
+       "output_quality": 4,
+       "instruction_following": 5,
+       "creativity": 4,
+       "animation_fidelity": 5,
+       "richness_detail": 5,
+       "composition_aesthetics": 4,
+       "technical_validity": 5
+      },
+      "dnf": false
+     },
+     "sloth-excavator": {
+      "composite": 89.4,
+      "scores": {
+       "output_quality": 4,
+       "instruction_following": 5,
+       "creativity": 4,
+       "animation_fidelity": 5,
+       "richness_detail": 4,
+       "composition_aesthetics": 4,
+       "technical_validity": 5
+      },
+      "dnf": false
+     }
+    }
+   },
+   {
+    "rank": 6,
     "model": "opencode/inkling-2-small-free",
     "provider": "opencode",
     "harness": "opencode",
@@ -5899,7 +7855,54 @@
     }
    },
    {
-    "rank": 5,
+    "rank": 7,
+    "model": "openrouter/baidu/ernie-5.5-flash-preview:free",
+    "provider": "openrouter",
+    "harness": "openai",
+    "target": "openrouter/baidu/ernie-5.5-flash-preview:free",
+    "mean_composite": 90.2,
+    "n_runs": 2,
+    "dnf": 0,
+    "dimensions": {
+     "output_quality": 4.0,
+     "instruction_following": 5.0,
+     "creativity": 4.0,
+     "animation_fidelity": 4.5,
+     "richness_detail": 5.0,
+     "composition_aesthetics": 4.0,
+     "technical_validity": 5.0
+    },
+    "per_task": {
+     "horse-racing": {
+      "composite": 91.4,
+      "scores": {
+       "output_quality": 4,
+       "instruction_following": 5,
+       "creativity": 4,
+       "animation_fidelity": 5,
+       "richness_detail": 5,
+       "composition_aesthetics": 4,
+       "technical_validity": 5
+      },
+      "dnf": false
+     },
+     "sloth-excavator": {
+      "composite": 89.0,
+      "scores": {
+       "output_quality": 4,
+       "instruction_following": 5,
+       "creativity": 4,
+       "animation_fidelity": 4,
+       "richness_detail": 5,
+       "composition_aesthetics": 4,
+       "technical_validity": 5
+      },
+      "dnf": false
+     }
+    }
+   },
+   {
+    "rank": 8,
     "model": "openrouter/stealth/crouton-alpha",
     "provider": "openrouter",
     "harness": "openai",
@@ -5946,7 +7949,7 @@
     }
    },
    {
-    "rank": 6,
+    "rank": 9,
     "model": "opencode/nemotron-3.5-super-vl-free",
     "provider": "opencode",
     "harness": "opencode",
@@ -5993,7 +7996,7 @@
     }
    },
    {
-    "rank": 7,
+    "rank": 10,
     "model": "opencode/hy4-flash-free",
     "provider": "opencode",
     "harness": "opencode",
@@ -6040,7 +8043,7 @@
     }
    },
    {
-    "rank": 8,
+    "rank": 11,
     "model": "opencode/beam-free",
     "provider": "opencode",
     "harness": "opencode",
@@ -6087,7 +8090,7 @@
     }
    },
    {
-    "rank": 9,
+    "rank": 12,
     "model": "opencode/minimax-m3.1-flash-free",
     "provider": "opencode",
     "harness": "opencode",
@@ -6134,7 +8137,7 @@
     }
    },
    {
-    "rank": 10,
+    "rank": 13,
     "model": "opencode/iceman-free",
     "provider": "opencode",
     "harness": "opencode",
@@ -6181,7 +8184,7 @@
     }
    },
    {
-    "rank": 11,
+    "rank": 14,
     "model": "opencode/tidepool-alpha-free",
     "provider": "opencode",
     "harness": "opencode",
@@ -6228,7 +8231,7 @@
     }
    },
    {
-    "rank": 12,
+    "rank": 15,
     "model": "opencode/flint-40b-free",
     "provider": "opencode",
     "harness": "opencode",
@@ -6275,7 +8278,54 @@
     }
    },
    {
-    "rank": 13,
+    "rank": 16,
+    "model": "openrouter/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+    "provider": "openrouter",
+    "harness": "openai",
+    "target": "openrouter/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+    "mean_composite": 65.8,
+    "n_runs": 2,
+    "dnf": 0,
+    "dimensions": {
+     "output_quality": 2.5,
+     "instruction_following": 3.5,
+     "creativity": 3.0,
+     "animation_fidelity": 3.0,
+     "richness_detail": 3.0,
+     "composition_aesthetics": 3.0,
+     "technical_validity": 5.0
+    },
+    "per_task": {
+     "horse-racing": {
+      "composite": 72.4,
+      "scores": {
+       "output_quality": 3,
+       "instruction_following": 4,
+       "creativity": 3,
+       "animation_fidelity": 4,
+       "richness_detail": 3,
+       "composition_aesthetics": 3,
+       "technical_validity": 5
+      },
+      "dnf": false
+     },
+     "sloth-excavator": {
+      "composite": 59.2,
+      "scores": {
+       "output_quality": 2,
+       "instruction_following": 3,
+       "creativity": 3,
+       "animation_fidelity": 2,
+       "richness_detail": 3,
+       "composition_aesthetics": 3,
+       "technical_validity": 5
+      },
+      "dnf": false
+     }
+    }
+   },
+   {
+    "rank": 17,
     "model": "opencode/nemotron-3.5-lightning-free",
     "provider": "opencode",
     "harness": "opencode",
@@ -6322,7 +8372,7 @@
     }
    },
    {
-    "rank": 14,
+    "rank": 18,
     "model": "opencode/mimo-v2.6-flash-free",
     "provider": "opencode",
     "harness": "opencode",
@@ -6369,7 +8419,7 @@
     }
    },
    {
-    "rank": 15,
+    "rank": 19,
     "model": "opencode/longcat-2.5-free",
     "provider": "opencode",
     "harness": "opencode",
@@ -6416,7 +8466,7 @@
     }
    },
    {
-    "rank": 16,
+    "rank": 20,
     "model": "openrouter/particle-ai/particle-1:free",
     "provider": "openrouter",
     "harness": "openai",
@@ -6463,7 +8513,7 @@
     }
    },
    {
-    "rank": 17,
+    "rank": 21,
     "model": "opencode/pulse-alpha-free",
     "provider": "opencode",
     "harness": "opencode",
@@ -6510,7 +8560,101 @@
     }
    },
    {
-    "rank": 18,
+    "rank": 22,
+    "model": "openrouter/nvidia/nemotron-3.5-super-vl:free",
+    "provider": "openrouter",
+    "harness": "openai",
+    "target": "openrouter/nvidia/nemotron-3.5-super-vl:free",
+    "mean_composite": 43.5,
+    "n_runs": 2,
+    "dnf": 1,
+    "dimensions": {
+     "output_quality": 2.0,
+     "instruction_following": 2.5,
+     "creativity": 2.0,
+     "animation_fidelity": 2.0,
+     "richness_detail": 2.0,
+     "composition_aesthetics": 2.0,
+     "technical_validity": 2.5
+    },
+    "per_task": {
+     "horse-racing": {
+      "composite": 0.0,
+      "scores": {
+       "output_quality": 0,
+       "instruction_following": 0,
+       "creativity": 0,
+       "animation_fidelity": 0,
+       "richness_detail": 0,
+       "composition_aesthetics": 0,
+       "technical_validity": 0
+      },
+      "dnf": true
+     },
+     "sloth-excavator": {
+      "composite": 87.0,
+      "scores": {
+       "output_quality": 4,
+       "instruction_following": 5,
+       "creativity": 4,
+       "animation_fidelity": 4,
+       "richness_detail": 4,
+       "composition_aesthetics": 4,
+       "technical_validity": 5
+      },
+      "dnf": false
+     }
+    }
+   },
+   {
+    "rank": 23,
+    "model": "openrouter/nvidia/nemotron-3.5-lightning:free",
+    "provider": "openrouter",
+    "harness": "openai",
+    "target": "openrouter/nvidia/nemotron-3.5-lightning:free",
+    "mean_composite": 41.5,
+    "n_runs": 2,
+    "dnf": 1,
+    "dimensions": {
+     "output_quality": 2.0,
+     "instruction_following": 2.0,
+     "creativity": 2.0,
+     "animation_fidelity": 2.0,
+     "richness_detail": 2.0,
+     "composition_aesthetics": 2.0,
+     "technical_validity": 2.5
+    },
+    "per_task": {
+     "horse-racing": {
+      "composite": 0.0,
+      "scores": {
+       "output_quality": 0,
+       "instruction_following": 0,
+       "creativity": 0,
+       "animation_fidelity": 0,
+       "richness_detail": 0,
+       "composition_aesthetics": 0,
+       "technical_validity": 0
+      },
+      "dnf": true
+     },
+     "sloth-excavator": {
+      "composite": 83.0,
+      "scores": {
+       "output_quality": 4,
+       "instruction_following": 4,
+       "creativity": 4,
+       "animation_fidelity": 4,
+       "richness_detail": 4,
+       "composition_aesthetics": 4,
+       "technical_validity": 5
+      },
+      "dnf": false
+     }
+    }
+   },
+   {
+    "rank": 24,
     "model": "openrouter/dots-studio/dots-3-note-preview:free",
     "provider": "openrouter",
     "harness": "openai",
@@ -6557,17 +8701,17 @@
     }
    },
    {
-    "rank": 19,
-    "model": "openrouter/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+    "rank": 25,
+    "model": "openrouter/recursive/flint-v1.0:free",
     "provider": "openrouter",
     "harness": "openai",
-    "target": "openrouter/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
-    "mean_composite": 29.6,
+    "target": "openrouter/recursive/flint-v1.0:free",
+    "mean_composite": 27.6,
     "n_runs": 2,
     "dnf": 1,
     "dimensions": {
      "output_quality": 1.0,
-     "instruction_following": 1.5,
+     "instruction_following": 1.0,
      "creativity": 1.5,
      "animation_fidelity": 1.0,
      "richness_detail": 1.5,
@@ -6576,6 +8720,19 @@
     },
     "per_task": {
      "horse-racing": {
+      "composite": 55.2,
+      "scores": {
+       "output_quality": 2,
+       "instruction_following": 2,
+       "creativity": 3,
+       "animation_fidelity": 2,
+       "richness_detail": 3,
+       "composition_aesthetics": 3,
+       "technical_validity": 5
+      },
+      "dnf": false
+     },
+     "sloth-excavator": {
       "composite": 0.0,
       "scores": {
        "output_quality": 0,
@@ -6587,24 +8744,11 @@
        "technical_validity": 0
       },
       "dnf": true
-     },
-     "sloth-excavator": {
-      "composite": 59.2,
-      "scores": {
-       "output_quality": 2,
-       "instruction_following": 3,
-       "creativity": 3,
-       "animation_fidelity": 2,
-       "richness_detail": 3,
-       "composition_aesthetics": 3,
-       "technical_validity": 5
-      },
-      "dnf": false
      }
     }
    },
    {
-    "rank": 20,
+    "rank": 26,
     "model": "opencode/crouton-alpha-free",
     "provider": "opencode",
     "harness": "opencode",
@@ -6651,11 +8795,11 @@
     }
    },
    {
-    "rank": 21,
-    "model": "openrouter/baidu/ernie-5.5-flash-preview:free",
-    "provider": "openrouter",
-    "harness": "openai",
-    "target": "openrouter/baidu/ernie-5.5-flash-preview:free",
+    "rank": 27,
+    "model": "opencode/flint-v1.1-free",
+    "provider": "opencode",
+    "harness": "opencode",
+    "target": "opencode/flint-v1.1-free",
     "mean_composite": 0.0,
     "n_runs": 2,
     "dnf": 2,
@@ -6698,7 +8842,54 @@
     }
    },
    {
-    "rank": 22,
+    "rank": 28,
+    "model": "opencode/muse-ember-1.1-free",
+    "provider": "opencode",
+    "harness": "opencode",
+    "target": "opencode/muse-ember-1.1-free",
+    "mean_composite": 0.0,
+    "n_runs": 2,
+    "dnf": 2,
+    "dimensions": {
+     "output_quality": 0.0,
+     "instruction_following": 0.0,
+     "creativity": 0.0,
+     "animation_fidelity": 0.0,
+     "richness_detail": 0.0,
+     "composition_aesthetics": 0.0,
+     "technical_validity": 0.0
+    },
+    "per_task": {
+     "horse-racing": {
+      "composite": 0.0,
+      "scores": {
+       "output_quality": 0,
+       "instruction_following": 0,
+       "creativity": 0,
+       "animation_fidelity": 0,
+       "richness_detail": 0,
+       "composition_aesthetics": 0,
+       "technical_validity": 0
+      },
+      "dnf": true
+     },
+     "sloth-excavator": {
+      "composite": 0.0,
+      "scores": {
+       "output_quality": 0,
+       "instruction_following": 0,
+       "creativity": 0,
+       "animation_fidelity": 0,
+       "richness_detail": 0,
+       "composition_aesthetics": 0,
+       "technical_validity": 0
+      },
+      "dnf": true
+     }
+    }
+   },
+   {
+    "rank": 29,
     "model": "openrouter/google/gemma-4-26b-a4b-it:free",
     "provider": "openrouter",
     "harness": "openai",
@@ -6745,7 +8936,7 @@
     }
    },
    {
-    "rank": 23,
+    "rank": 30,
     "model": "openrouter/google/gemma-4-31b-it:free",
     "provider": "openrouter",
     "harness": "openai",
@@ -6792,7 +8983,7 @@
     }
    },
    {
-    "rank": 24,
+    "rank": 31,
     "model": "openrouter/inclusionai/ling-3.2-flash:free",
     "provider": "openrouter",
     "harness": "openai",
@@ -6839,7 +9030,41 @@
     }
    },
    {
-    "rank": 25,
+    "rank": 32,
+    "model": "openrouter/inclusionai/ling-3.2-flash:free",
+    "provider": "openrouter",
+    "harness": "openrouter",
+    "target": "openrouter@openrouter/inclusionai/ling-3.2-flash:free",
+    "mean_composite": 0.0,
+    "n_runs": 1,
+    "dnf": 1,
+    "dimensions": {
+     "output_quality": 0.0,
+     "instruction_following": 0.0,
+     "creativity": 0.0,
+     "animation_fidelity": 0.0,
+     "richness_detail": 0.0,
+     "composition_aesthetics": 0.0,
+     "technical_validity": 0.0
+    },
+    "per_task": {
+     "sloth-excavator": {
+      "composite": 0.0,
+      "scores": {
+       "output_quality": 0,
+       "instruction_following": 0,
+       "creativity": 0,
+       "animation_fidelity": 0,
+       "richness_detail": 0,
+       "composition_aesthetics": 0,
+       "technical_validity": 0
+      },
+      "dnf": true
+     }
+    }
+   },
+   {
+    "rank": 33,
     "model": "openrouter/liquid/lfm-3-1.7b:free",
     "provider": "openrouter",
     "harness": "openai",
@@ -6886,41 +9111,7 @@
     }
    },
    {
-    "rank": 26,
-    "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
-    "provider": "openrouter",
-    "harness": "openai",
-    "target": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
-    "mean_composite": 0.0,
-    "n_runs": 1,
-    "dnf": 1,
-    "dimensions": {
-     "output_quality": 0.0,
-     "instruction_following": 0.0,
-     "creativity": 0.0,
-     "animation_fidelity": 0.0,
-     "richness_detail": 0.0,
-     "composition_aesthetics": 0.0,
-     "technical_validity": 0.0
-    },
-    "per_task": {
-     "horse-racing": {
-      "composite": 0.0,
-      "scores": {
-       "output_quality": 0,
-       "instruction_following": 0,
-       "creativity": 0,
-       "animation_fidelity": 0,
-       "richness_detail": 0,
-       "composition_aesthetics": 0,
-       "technical_validity": 0
-      },
-      "dnf": true
-     }
-    }
-   },
-   {
-    "rank": 27,
+    "rank": 34,
     "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
     "provider": "openrouter",
     "harness": "openrouter",
@@ -6954,41 +9145,7 @@
     }
    },
    {
-    "rank": 28,
-    "model": "openrouter/nvidia/nemotron-3.5-lightning:free",
-    "provider": "openrouter",
-    "harness": "openai",
-    "target": "openrouter/nvidia/nemotron-3.5-lightning:free",
-    "mean_composite": 0.0,
-    "n_runs": 1,
-    "dnf": 1,
-    "dimensions": {
-     "output_quality": 0.0,
-     "instruction_following": 0.0,
-     "creativity": 0.0,
-     "animation_fidelity": 0.0,
-     "richness_detail": 0.0,
-     "composition_aesthetics": 0.0,
-     "technical_validity": 0.0
-    },
-    "per_task": {
-     "horse-racing": {
-      "composite": 0.0,
-      "scores": {
-       "output_quality": 0,
-       "instruction_following": 0,
-       "creativity": 0,
-       "animation_fidelity": 0,
-       "richness_detail": 0,
-       "composition_aesthetics": 0,
-       "technical_validity": 0
-      },
-      "dnf": true
-     }
-    }
-   },
-   {
-    "rank": 29,
+    "rank": 35,
     "model": "openrouter/nvidia/nemotron-3.5-lightning:free",
     "provider": "openrouter",
     "harness": "openrouter",
@@ -7022,48 +9179,14 @@
     }
    },
    {
-    "rank": 30,
-    "model": "openrouter/nvidia/nemotron-3.5-super-vl:free",
-    "provider": "openrouter",
-    "harness": "openai",
-    "target": "openrouter/nvidia/nemotron-3.5-super-vl:free",
-    "mean_composite": 0.0,
-    "n_runs": 1,
-    "dnf": 1,
-    "dimensions": {
-     "output_quality": 0.0,
-     "instruction_following": 0.0,
-     "creativity": 0.0,
-     "animation_fidelity": 0.0,
-     "richness_detail": 0.0,
-     "composition_aesthetics": 0.0,
-     "technical_validity": 0.0
-    },
-    "per_task": {
-     "horse-racing": {
-      "composite": 0.0,
-      "scores": {
-       "output_quality": 0,
-       "instruction_following": 0,
-       "creativity": 0,
-       "animation_fidelity": 0,
-       "richness_detail": 0,
-       "composition_aesthetics": 0,
-       "technical_validity": 0
-      },
-      "dnf": true
-     }
-    }
-   },
-   {
-    "rank": 31,
+    "rank": 36,
     "model": "openrouter/nvidia/nemotron-3.5-super-vl:free",
     "provider": "openrouter",
     "harness": "openrouter",
     "target": "openrouter@openrouter/nvidia/nemotron-3.5-super-vl:free",
     "mean_composite": 0.0,
-    "n_runs": 1,
-    "dnf": 1,
+    "n_runs": 2,
+    "dnf": 2,
     "dimensions": {
      "output_quality": 0.0,
      "instruction_following": 0.0,
@@ -7086,18 +9209,31 @@
        "technical_validity": 0
       },
       "dnf": true
+     },
+     "horse-racing": {
+      "composite": 0.0,
+      "scores": {
+       "output_quality": 0,
+       "instruction_following": 0,
+       "creativity": 0,
+       "animation_fidelity": 0,
+       "richness_detail": 0,
+       "composition_aesthetics": 0,
+       "technical_validity": 0
+      },
+      "dnf": true
      }
     }
    },
    {
-    "rank": 32,
-    "model": "openrouter/recursive/flint-v1.0:free",
+    "rank": 37,
+    "model": "openrouter/particle-ai/particle-1:free",
     "provider": "openrouter",
-    "harness": "openai",
-    "target": "openrouter/recursive/flint-v1.0:free",
+    "harness": "openrouter",
+    "target": "openrouter@openrouter/particle-ai/particle-1:free",
     "mean_composite": 0.0,
-    "n_runs": 2,
-    "dnf": 2,
+    "n_runs": 1,
+    "dnf": 1,
     "dimensions": {
      "output_quality": 0.0,
      "instruction_following": 0.0,
@@ -7120,7 +9256,28 @@
        "technical_validity": 0
       },
       "dnf": true
-     },
+     }
+    }
+   },
+   {
+    "rank": 38,
+    "model": "openrouter/recursive/flint-v1.0:free",
+    "provider": "openrouter",
+    "harness": "openrouter",
+    "target": "openrouter@openrouter/recursive/flint-v1.0:free",
+    "mean_composite": 0.0,
+    "n_runs": 1,
+    "dnf": 1,
+    "dimensions": {
+     "output_quality": 0.0,
+     "instruction_following": 0.0,
+     "creativity": 0.0,
+     "animation_fidelity": 0.0,
+     "richness_detail": 0.0,
+     "composition_aesthetics": 0.0,
+     "technical_validity": 0.0
+    },
+    "per_task": {
      "sloth-excavator": {
       "composite": 0.0,
       "scores": {

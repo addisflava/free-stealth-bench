@@ -52,7 +52,8 @@ def main():
         v = validate_bytes(raw)
         old = json.dumps(rec.get('validation'), sort_keys=True)
         rec['validation'] = v
-        ok = bool(v.get('exists')) and bool(v.get('well_formed_xml')) and bool(v.get('root_is_svg'))
+        ok = (bool(v.get('exists')) and bool(v.get('well_formed_xml'))
+              and bool(v.get('root_is_svg')) and v.get('rendered') is not False)
         if ok and v.get('canvas_offcanvas'):
             rec['result_status'] = 'off_canvas'
         else:

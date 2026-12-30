@@ -1,0 +1,903 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Sleepy sloth operating a yellow tracked excavator on a sunny construction site</title>
+  <desc id="desc">A calm cartoon sloth in a hard hat and high-visibility vest drives a large yellow tracked excavator. The excavator gently digs and fills a dirt pile. Tracks roll, the arm cycles, the steering wheel turns, the sloth blinks, floating Zzzs rise, exhaust puffs emit, clouds drift, and a bird crosses the sunny sky.</desc>
+
+  <defs>
+    <!-- Sky -->
+    <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4FA3E3"/>
+      <stop offset="0.45" stop-color="#9AD3F2"/>
+      <stop offset="0.78" stop-color="#D8F0FA"/>
+      <stop offset="1" stop-color="#F6E7C8"/>
+    </linearGradient>
+
+    <!-- Sun -->
+    <radialGradient id="sunGrad" cx="50%" cy="45%" r="60%">
+      <stop offset="0" stop-color="#FFFDF2"/>
+      <stop offset="0.55" stop-color="#FFE488"/>
+      <stop offset="0.85" stop-color="#FFC93C"/>
+      <stop offset="1" stop-color="#FFAE2B"/>
+    </radialGradient>
+    <radialGradient id="sunGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#FFE9A8" stop-opacity="0.9"/>
+      <stop offset="0.6" stop-color="#FFE9A8" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#FFE9A8" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Ground -->
+    <linearGradient id="groundGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E0BE93"/>
+      <stop offset="0.18" stop-color="#D2A574"/>
+      <stop offset="0.55" stop-color="#B98454"/>
+      <stop offset="1" stop-color="#9C6B3F"/>
+    </linearGradient>
+    <linearGradient id="grassGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9FD17A"/>
+      <stop offset="1" stop-color="#6FAE4E"/>
+    </linearGradient>
+
+    <!-- Dirt pile -->
+    <radialGradient id="dirtGrad" cx="50%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#C8925C"/>
+      <stop offset="0.55" stop-color="#A8703F"/>
+      <stop offset="1" stop-color="#7C4F2C"/>
+    </radialGradient>
+    <linearGradient id="dirtTopGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#D7A873"/>
+      <stop offset="1" stop-color="#B57C45"/>
+    </linearGradient>
+
+    <!-- Hills -->
+    <linearGradient id="hillBack" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9CC3A0"/>
+      <stop offset="1" stop-color="#7AA884"/>
+    </linearGradient>
+    <linearGradient id="hillFront" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#86B578"/>
+      <stop offset="1" stop-color="#5E8E52"/>
+    </linearGradient>
+
+    <!-- Excavator yellow -->
+    <linearGradient id="excYellow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFE07A"/>
+      <stop offset="0.45" stop-color="#FFC93C"/>
+      <stop offset="1" stop-color="#E8A41B"/>
+    </linearGradient>
+    <linearGradient id="excYellowDark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E8B33E"/>
+      <stop offset="1" stop-color="#C98A1C"/>
+    </linearGradient>
+    <linearGradient id="excShade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.28"/>
+    </linearGradient>
+
+    <!-- Cab glass -->
+    <linearGradient id="glassGrad" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0" stop-color="#EAF6FF" stop-opacity="0.85"/>
+      <stop offset="0.5" stop-color="#C7E6F7" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#9FCFE8" stop-opacity="0.55"/>
+    </linearGradient>
+
+    <!-- Tracks / metal -->
+    <linearGradient id="trackGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4A4A4A"/>
+      <stop offset="0.5" stop-color="#2E2E2E"/>
+      <stop offset="1" stop-color="#1B1B1B"/>
+    </linearGradient>
+    <radialGradient id="rollerGrad" cx="50%" cy="42%" r="60%">
+      <stop offset="0" stop-color="#B9BEC4"/>
+      <stop offset="0.55" stop-color="#7C828A"/>
+      <stop offset="1" stop-color="#4A4F55"/>
+    </radialGradient>
+    <linearGradient id="steelGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E2E6EA"/>
+      <stop offset="0.5" stop-color="#AEB4BB"/>
+      <stop offset="1" stop-color="#7A818A"/>
+    </linearGradient>
+    <linearGradient id="bucketSteel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#C7CCD2"/>
+      <stop offset="0.5" stop-color="#9098A1"/>
+      <stop offset="1" stop-color="#5B626B"/>
+    </linearGradient>
+    <linearGradient id="armSteel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F0C64E"/>
+      <stop offset="1" stop-color="#D89C24"/>
+    </linearGradient>
+
+    <!-- Sloth -->
+    <linearGradient id="furGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#C7C0B6"/>
+      <stop offset="0.6" stop-color="#AFA89D"/>
+      <stop offset="1" stop-color="#8F887E"/>
+    </linearGradient>
+    <radialGradient id="maskGrad" cx="50%" cy="42%" r="60%">
+      <stop offset="0" stop-color="#F4F0E8"/>
+      <stop offset="0.7" stop-color="#E3DDD2"/>
+      <stop offset="1" stop-color="#CFC8BC"/>
+    </radialGradient>
+
+    <!-- Hard hat -->
+    <linearGradient id="hatGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFB54A"/>
+      <stop offset="0.5" stop-color="#FF8A2B"/>
+      <stop offset="1" stop-color="#E06E17"/>
+    </linearGradient>
+
+    <!-- High-vis vest -->
+    <linearGradient id="vestGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E0FF5C"/>
+      <stop offset="0.55" stop-color="#C4F02E"/>
+      <stop offset="1" stop-color="#A3D81F"/>
+    </linearGradient>
+
+    <!-- Caution stripes -->
+    <pattern id="caution" width="18" height="18" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="18" height="18" fill="#1A1A1A"/>
+      <rect width="9" height="18" fill="#FFC400"/>
+    </pattern>
+
+    <!-- Traffic cone -->
+    <linearGradient id="coneGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FF8A3D"/>
+      <stop offset="1" stop-color="#E2521B"/>
+    </linearGradient>
+
+    <!-- Clip scrolling treads to the track belt -->
+    <clipPath id="trackClip">
+      <rect x="0" y="0" width="300" height="100" rx="50"/>
+    </clipPath>
+
+    <!-- Sky clouds are plain shapes; no filters needed. -->
+  </defs>
+
+  <!-- ===================== SKY ===================== -->
+  <rect x="0" y="0" width="1200" height="800" fill="url(#skyGrad)"/>
+
+  <!-- Sun -->
+  <g id="sun" transform="translate(1040 150)">
+    <circle r="120" fill="url(#sunGlow)"/>
+    <!-- rotating rays -->
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="60s" repeatCount="indefinite"/>
+      <g stroke="#FFD66B" stroke-width="6" stroke-linecap="round" opacity="0.9">
+        <!-- 12 rays -->
+        <line x1="0" y1="-86" x2="0" y2="-112"/>
+        <line x1="0" y1="86" x2="0" y2="112"/>
+        <line x1="-86" y1="0" x2="-112" y2="0"/>
+        <line x1="86" y1="0" x2="112" y2="0"/>
+        <line x1="60.8" y1="-60.8" x2="79.2" y2="-79.2"/>
+        <line x1="-60.8" y1="-60.8" x2="-79.2" y2="-79.2"/>
+        <line x1="60.8" y1="60.8" x2="79.2" y2="79.2"/>
+        <line x1="-60.8" y1="60.8" x2="-79.2" y2="79.2"/>
+        <line x1="86" y1="0" x2="112" y2="0" transform="rotate(90)"/>
+      </g>
+    </g>
+    <circle r="66" fill="url(#sunGrad)"/>
+    <circle r="66" fill="none" stroke="#FFC04D" stroke-width="3" opacity="0.7"/>
+    <!-- subtle face on sun -->
+    <ellipse cx="-22" cy="-6" rx="5" ry="7" fill="#FFB23E" opacity="0.7"/>
+    <ellipse cx="22" cy="-6" rx="5" ry="7" fill="#FFB23E" opacity="0.7"/>
+    <path d="M -18 18 Q 0 30 18 18" fill="none" stroke="#FFB23E" stroke-width="3.5" stroke-linecap="round" opacity="0.7"/>
+  </g>
+
+  <!-- Clouds (drifting) -->
+  <g id="clouds" fill="#FFFFFF" opacity="0.95">
+    <!-- cloud 1 -->
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;55 0;0 0" keyTimes="0;0.5;1" dur="38s" repeatCount="indefinite"/>
+      <g transform="translate(150 120)">
+        <ellipse cx="0" cy="0" rx="46" ry="30"/>
+        <ellipse cx="42" cy="6" rx="38" ry="26"/>
+        <ellipse cx="-40" cy="8" rx="34" ry="24"/>
+        <ellipse cx="12" cy="-18" rx="32" ry="24"/>
+        <ellipse cx="-14" cy="-14" rx="28" ry="22"/>
+        <rect x="-44" y="2" width="92" height="26" rx="13"/>
+        <ellipse cx="0" cy="6" rx="50" ry="22" fill="#F2F8FD"/>
+      </g>
+    </g>
+    <!-- cloud 2 -->
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;-45 0;0 0" keyTimes="0;0.5;1" dur="46s" repeatCount="indefinite"/>
+      <g transform="translate(470 95)" opacity="0.9">
+        <ellipse cx="0" cy="0" rx="38" ry="24"/>
+        <ellipse cx="34" cy="5" rx="30" ry="20"/>
+        <ellipse cx="-32" cy="6" rx="28" ry="19"/>
+        <ellipse cx="8" cy="-14" rx="24" ry="18"/>
+        <rect x="-36" y="2" width="74" height="20" rx="10"/>
+      </g>
+    </g>
+    <!-- cloud 3 -->
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;40 0;0 0" keyTimes="0;0.5;1" dur="52s" repeatCount="indefinite"/>
+      <g transform="translate(760 175)" opacity="0.85">
+        <ellipse cx="0" cy="0" rx="44" ry="28"/>
+        <ellipse cx="40" cy="5" rx="34" ry="23"/>
+        <ellipse cx="-38" cy="7" rx="32" ry="22"/>
+        <ellipse cx="10" cy="-16" rx="28" ry="21"/>
+        <rect x="-42" y="3" width="86" height="24" rx="12"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- Bird crossing the sky (with wing flap) -->
+  <g id="bird">
+    <animateTransform attributeName="transform" type="translate" from="-80 150" to="1280 110" dur="16s" repeatCount="indefinite"/>
+    <!-- left wing -->
+    <g>
+      <animateTransform attributeName="transform" type="rotate" values="0;-22;0" keyTimes="0;0.5;1" dur="0.5s" repeatCount="indefinite"/>
+      <path d="M 0 0 Q -16 -14 -30 -3" fill="none" stroke="#3A4A5A" stroke-width="3.5" stroke-linecap="round"/>
+    </g>
+    <!-- right wing -->
+    <g>
+      <animateTransform attributeName="transform" type="rotate" values="0;22;0" keyTimes="0;0.5;1" dur="0.5s" repeatCount="indefinite"/>
+      <path d="M 0 0 Q 16 -14 30 -3" fill="none" stroke="#3A4A5A" stroke-width="3.5" stroke-linecap="round"/>
+    </g>
+    <path d="M -3 1 L 3 1 L 0 -3 Z" fill="#3A4A5A"/>
+  </g>
+
+  <!-- ===================== BACKGROUND HILLS ===================== -->
+  <path d="M0 470 L0 380 Q 150 300 320 350 Q 520 300 700 360 Q 900 300 1080 355 Q 1180 330 1200 360 L1200 470 Z" fill="url(#hillBack)"/>
+  <path d="M0 470 L0 410 Q 200 350 420 400 Q 650 345 880 405 Q 1050 370 1200 415 L1200 470 Z" fill="url(#hillFront)"/>
+
+  <!-- ===================== GROUND ===================== -->
+  <rect x="0" y="470" width="1200" height="330" fill="url(#groundGrad)"/>
+  <!-- grass lip at horizon -->
+  <rect x="0" y="462" width="1200" height="22" rx="8" fill="url(#grassGrad)"/>
+  <path d="M0 470 Q 300 458 600 470 Q 900 482 1200 470 L1200 484 L0 484 Z" fill="#6FAE4E" opacity="0.6"/>
+
+  <!-- subtle ground tone bands -->
+  <ellipse cx="600" cy="640" rx="560" ry="120" fill="#A8754A" opacity="0.25"/>
+  <ellipse cx="640" cy="780" rx="520" ry="90" fill="#8B5E36" opacity="0.25"/>
+
+  <!-- scattered pebbles -->
+  <g fill="#8A6240" opacity="0.7">
+    <ellipse cx="240" cy="560" rx="9" ry="5"/>
+    <ellipse cx="300" cy="620" rx="7" ry="4"/>
+    <ellipse cx="200" cy="700" rx="11" ry="6"/>
+    <ellipse cx="1120" cy="580" rx="9" ry="5"/>
+    <ellipse cx="1080" cy="700" rx="10" ry="5"/>
+    <ellipse cx="420" cy="780" rx="8" ry="4"/>
+    <ellipse cx="980" cy="600" rx="7" ry="4"/>
+  </g>
+
+  <!-- faint tire tracks on dirt -->
+  <g stroke="#9A6E45" stroke-width="6" fill="none" opacity="0.4" stroke-linecap="round">
+    <path d="M120 560 Q 300 540 480 575"/>
+    <path d="M120 610 Q 300 590 480 625"/>
+    <path d="M720 800 Q 760 760 800 800"/>
+  </g>
+
+  <!-- ===================== CAUTION STRIPE BARRIER (left) ===================== -->
+  <g id="caution-barrier" transform="translate(300 742)">
+    <!-- barrier base -->
+    <rect x="0" y="18" width="180" height="14" rx="4" fill="#3A3A3A"/>
+    <rect x="14" y="22" width="10" height="18" fill="#2A2A2A"/>
+    <rect x="156" y="22" width="10" height="18" fill="#2A2A2A"/>
+    <!-- striped panel -->
+    <rect x="0" y="0" width="180" height="24" rx="4" fill="url(#caution)"/>
+    <rect x="0" y="0" width="180" height="24" rx="4" fill="none" stroke="#1A1A1A" stroke-width="2"/>
+    <rect x="0" y="20" width="180" height="4" fill="#1A1A1A" opacity="0.5"/>
+  </g>
+
+  <!-- painted caution stripe on ground -->
+  <g transform="translate(120 790)">
+    <rect x="0" y="0" width="150" height="14" fill="url(#caution)" opacity="0.85"/>
+  </g>
+
+  <!-- ===================== TRAFFIC CONES ===================== -->
+  <!-- cone shape reusable via groups (no defs trickery; inline copies) -->
+  <!-- cone A -->
+  <g transform="translate(392 792)">
+    <ellipse cx="0" cy="0" rx="22" ry="6" fill="#C2461A"/>
+    <path d="M -16 0 L 16 0 L 7 -44 L -7 -44 Z" fill="url(#coneGrad)"/>
+    <rect x="-11" y="-30" width="22" height="7" fill="#FFFFFF"/>
+    <rect x="-13" y="-14" width="26" height="7" fill="#FFFFFF"/>
+    <ellipse cx="0" cy="-44" rx="7" ry="3" fill="#FF9A55"/>
+  </g>
+  <!-- cone B -->
+  <g transform="translate(470 800)">
+    <ellipse cx="0" cy="0" rx="20" ry="6" fill="#C2461A"/>
+    <path d="M -15 0 L 15 0 L 6 -40 L -6 -40 Z" fill="url(#coneGrad)"/>
+    <rect x="-10" y="-28" width="20" height="6" fill="#FFFFFF"/>
+    <rect x="-12" y="-13" width="24" height="6" fill="#FFFFFF"/>
+    <ellipse cx="0" cy="-40" rx="6" ry="3" fill="#FF9A55"/>
+  </g>
+  <!-- cone C -->
+  <g transform="translate(1130 798)">
+    <ellipse cx="0" cy="0" rx="22" ry="6" fill="#C2461A"/>
+    <path d="M -16 0 L 16 0 L 7 -46 L -7 -46 Z" fill="url(#coneGrad)"/>
+    <rect x="-11" y="-32" width="22" height="7" fill="#FFFFFF"/>
+    <rect x="-13" y="-15" width="26" height="7" fill="#FFFFFF"/>
+    <ellipse cx="0" cy="-46" rx="7" ry="3" fill="#FF9A55"/>
+  </g>
+
+  <!-- ===================== ROCKS ===================== -->
+  <!-- big rock -->
+  <g transform="translate(250 792)">
+    <path d="M -26 0 Q -30 -18 -14 -24 Q 6 -30 22 -18 Q 32 -8 26 0 Z" fill="#9A8C7C"/>
+    <path d="M -14 -24 Q -2 -20 4 -8 L -8 0 L -26 0 Q -30 -18 -14 -24 Z" fill="#B6A896"/>
+    <path d="M 22 -18 Q 32 -8 26 0 L 4 -8 Z" fill="#7C6E60"/>
+  </g>
+  <!-- small rocks -->
+  <g fill="#9A8C7C">
+    <path d="M0 0 Q -8 -10 2 -12 Q 12 -10 10 0 Z" transform="translate(1180 795)"/>
+    <path d="M0 0 Q -7 -9 2 -11 Q 11 -9 9 0 Z" transform="translate(60 805)"/>
+    <path d="M0 0 Q -6 -8 2 -9 Q 10 -8 8 0 Z" transform="translate(990 815)"/>
+  </g>
+
+  <!-- ===================== DIRT PILE ===================== -->
+  <g id="dirt-pile" transform="translate(830 800)">
+    <!-- shadow -->
+    <ellipse cx="120" cy="4" rx="150" ry="16" fill="#7C4F2C" opacity="0.45"/>
+    <!-- main mound -->
+    <path d="M -10 0 Q 20 -90 120 -98 Q 230 -90 250 0 Q 240 6 -10 6 Z" fill="url(#dirtGrad)"/>
+    <!-- lighter top edge -->
+    <path d="M 8 -10 Q 60 -78 120 -96 Q 190 -78 242 -10 Q 200 -30 120 -34 Q 60 -30 8 -10 Z" fill="url(#dirtTopGrad)" opacity="0.85"/>
+    <!-- texture clods on mound -->
+    <g fill="#9A6A3E" opacity="0.55">
+      <ellipse cx="60" cy="-20" rx="12" ry="7"/>
+      <ellipse cx="150" cy="-26" rx="13" ry="8"/>
+      <ellipse cx="110" cy="-48" rx="11" ry="6"/>
+      <ellipse cx="195" cy="-14" rx="10" ry="5"/>
+      <ellipse cx="35" cy="-8" rx="9" ry="5"/>
+    </g>
+    <!-- light specks -->
+    <g fill="#D7A873" opacity="0.5">
+      <circle cx="90" cy="-14" r="3"/>
+      <circle cx="170" cy="-10" r="3"/>
+      <circle cx="130" cy="-62" r="3"/>
+      <circle cx="55" cy="-36" r="2.5"/>
+    </g>
+    <!-- subtle breathing of the pile -->
+    <animateTransform attributeName="transform" type="scale" values="1 1;1.012 1;1 1" keyTimes="0;0.5;1" dur="6s" repeatCount="indefinite" additive="sum"/>
+  </g>
+
+  <!-- falling clods into the pile -->
+  <g id="clods">
+    <circle cx="955" cy="690" r="4" fill="#9A6A3E">
+      <animate attributeName="cy" values="690;712;690" keyTimes="0;0.6;1" dur="1.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;0;1" keyTimes="0;0.3;0.6;1" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="985" cy="680" r="3" fill="#B57C45">
+      <animate attributeName="cy" values="680;704;680" keyTimes="0;0.6;1" dur="2.1s" repeatCount="indefinite" begin="0.5s"/>
+      <animate attributeName="opacity" values="0;1;0;1" keyTimes="0;0.3;0.6;1" dur="2.1s" repeatCount="indefinite" begin="0.5s"/>
+    </circle>
+  </g>
+
+  <!-- ===================== EXCAVATOR ===================== -->
+  <!-- Tracks (fixed; do not swivel) -->
+  <g id="tracks" transform="translate(500 700)">
+    <!-- undercarriage frame -->
+    <rect x="-6" y="-14" width="312" height="120" rx="22" fill="url(#trackGrad)"/>
+    <rect x="4" y="-8" width="292" height="104" rx="18" fill="#232323"/>
+    <!-- track belt -->
+    <rect x="0" y="0" width="300" height="100" rx="50" fill="url(#trackGrad)"/>
+    <rect x="10" y="8" width="280" height="84" rx="42" fill="#262626"/>
+
+    <!-- scrolling treads: bottom run -->
+    <g clip-path="url(#trackClip)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0 0;-24 0" dur="0.55s" repeatCount="indefinite"/>
+        <g fill="#151515">
+          <!-- extra-width run of cleats -->
+          <rect x="0" y="78" width="14" height="16" rx="2"/>
+          <rect x="24" y="78" width="14" height="16" rx="2"/>
+          <rect x="48" y="78" width="14" height="16" rx="2"/>
+          <rect x="72" y="78" width="14" height="16" rx="2"/>
+          <rect x="96" y="78" width="14" height="16" rx="2"/>
+          <rect x="120" y="78" width="14" height="16" rx="2"/>
+          <rect x="144" y="78" width="14" height="16" rx="2"/>
+          <rect x="168" y="78" width="14" height="16" rx="2"/>
+          <rect x="192" y="78" width="14" height="16" rx="2"/>
+          <rect x="216" y="78" width="14" height="16" rx="2"/>
+          <rect x="240" y="78" width="14" height="16" rx="2"/>
+          <rect x="264" y="78" width="14" height="16" rx="2"/>
+          <rect x="288" y="78" width="14" height="16" rx="2"/>
+          <rect x="312" y="78" width="14" height="16" rx="2"/>
+          <rect x="336" y="78" width="14" height="16" rx="2"/>
+        </g>
+      </g>
+    </g>
+    <!-- scrolling treads: top run -->
+    <g clip-path="url(#trackClip)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0 0;24 0" dur="0.55s" repeatCount="indefinite"/>
+        <g fill="#1A1A1A" opacity="0.85">
+          <rect x="-24" y="6" width="14" height="14" rx="2"/>
+          <rect x="0" y="6" width="14" height="14" rx="2"/>
+          <rect x="24" y="6" width="14" height="14" rx="2"/>
+          <rect x="48" y="6" width="14" height="14" rx="2"/>
+          <rect x="72" y="6" width="14" height="14" rx="2"/>
+          <rect x="96" y="6" width="14" height="14" rx="2"/>
+          <rect x="120" y="6" width="14" height="14" rx="2"/>
+          <rect x="144" y="6" width="14" height="14" rx="2"/>
+          <rect x="168" y="6" width="14" height="14" rx="2"/>
+          <rect x="192" y="6" width="14" height="14" rx="2"/>
+          <rect x="216" y="6" width="14" height="14" rx="2"/>
+          <rect x="240" y="6" width="14" height="14" rx="2"/>
+          <rect x="264" y="6" width="14" height="14" rx="2"/>
+          <rect x="288" y="6" width="14" height="14" rx="2"/>
+          <rect x="312" y="6" width="14" height="14" rx="2"/>
+        </g>
+      </g>
+    </g>
+
+    <!-- front sprocket (rotates) -->
+    <g transform="translate(292 50)">
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="0.7s" repeatCount="indefinite"/>
+        <circle r="30" fill="url(#rollerGrad)"/>
+        <circle r="30" fill="none" stroke="#2A2A2A" stroke-width="3"/>
+        <!-- teeth -->
+        <g fill="#2A2A2A">
+          <rect x="-3" y="-32" width="6" height="10"/>
+          <rect x="-3" y="22" width="6" height="10"/>
+          <rect x="-32" y="-3" width="10" height="6"/>
+          <rect x="22" y="-3" width="10" height="6"/>
+        </g>
+        <!-- spokes -->
+        <g stroke="#3A3F45" stroke-width="4">
+          <line x1="-20" y1="0" x2="20" y2="0"/>
+          <line x1="0" y1="-20" x2="0" y2="20"/>
+          <line x1="-14" y1="-14" x2="14" y2="14"/>
+          <line x1="-14" y1="14" x2="14" y2="-14"/>
+        </g>
+        <circle r="8" fill="#222"/>
+        <circle r="3" fill="#9098A1"/>
+      </g>
+    </g>
+
+    <!-- rear idler (rotates) -->
+    <g transform="translate(8 50)">
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="-360" dur="0.7s" repeatCount="indefinite"/>
+        <circle r="28" fill="url(#rollerGrad)"/>
+        <circle r="28" fill="none" stroke="#2A2A2A" stroke-width="3"/>
+        <g stroke="#3A3F45" stroke-width="4">
+          <line x1="-18" y1="0" x2="18" y2="0"/>
+          <line x1="0" y1="-18" x2="0" y2="18"/>
+          <line x1="-13" y1="-13" x2="13" y2="13"/>
+          <line x1="-13" y1="13" x2="13" y2="-13"/>
+        </g>
+        <circle r="8" fill="#222"/>
+        <circle r="3" fill="#9098A1"/>
+      </g>
+    </g>
+
+    <!-- bottom rollers (rotate) -->
+    <g fill="#5A6068">
+      <!-- roller 1 -->
+      <g transform="translate(60 72)"><g><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="0.5s" repeatCount="indefinite"/><circle r="14" fill="url(#rollerGrad)"/><circle r="14" fill="none" stroke="#2A2A2A" stroke-width="2"/><line x1="-9" y1="0" x2="9" y2="0" stroke="#2A2A2A" stroke-width="3"/><line x1="0" y1="-9" x2="0" y2="9" stroke="#2A2A2A" stroke-width="3"/><circle r="3" fill="#222"/></g></g>
+      <!-- roller 2 -->
+      <g transform="translate(110 72)"><g><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="0.5s" repeatCount="indefinite"/><circle r="14" fill="url(#rollerGrad)"/><circle r="14" fill="none" stroke="#2A2A2A" stroke-width="2"/><line x1="-9" y1="0" x2="9" y2="0" stroke="#2A2A2A" stroke-width="3"/><line x1="0" y1="-9" x2="0" y2="9" stroke="#2A2A2A" stroke-width="3"/><circle r="3" fill="#222"/></g></g>
+      <!-- roller 3 -->
+      <g transform="translate(160 72)"><g><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="0.5s" repeatCount="indefinite"/><circle r="14" fill="url(#rollerGrad)"/><circle r="14" fill="none" stroke="#2A2A2A" stroke-width="2"/><line x1="-9" y1="0" x2="9" y2="0" stroke="#2A2A2A" stroke-width="3"/><line x1="0" y1="-9" x2="0" y2="9" stroke="#2A2A2A" stroke-width="3"/><circle r="3" fill="#222"/></g></g>
+      <!-- roller 4 -->
+      <g transform="translate(210 72)"><g><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="0.5s" repeatCount="indefinite"/><circle r="14" fill="url(#rollerGrad)"/><circle r="14" fill="none" stroke="#2A2A2A" stroke-width="2"/><line x1="-9" y1="0" x2="9" y2="0" stroke="#2A2A2A" stroke-width="3"/><line x1="0" y1="-9" x2="0" y2="9" stroke="#2A2A2A" stroke-width="3"/><circle r="3" fill="#222"/></g></g>
+      <!-- roller 5 -->
+      <g transform="translate(255 72)"><g><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="0.5s" repeatCount="indefinite"/><circle r="14" fill="url(#rollerGrad)"/><circle r="14" fill="none" stroke="#2A2A2A" stroke-width="2"/><line x1="-9" y1="0" x2="9" y2="0" stroke="#2A2A2A" stroke-width="3"/><line x1="0" y1="-9" x2="0" y2="9" stroke="#2A2A2A" stroke-width="3"/><circle r="3" fill="#222"/></g></g>
+    </g>
+
+    <!-- small rear track rollers -->
+    <g transform="translate(28 30)" fill="#4A4F55"><circle r="6"/><circle r="2" fill="#222"/></g>
+    <g transform="translate(272 30)" fill="#4A4F55"><circle r="6"/><circle r="2" fill="#222"/></g>
+
+    <!-- rubber track side shading -->
+    <path d="M0 0 Q 150 -6 300 0 L300 100 Q 150 106 0 100 Z" fill="#000000" opacity="0.12" fill-rule="evenodd"/>
+  </g>
+
+  <!-- Slew ring -->
+  <circle cx="640" cy="680" r="60" fill="#2A2A2A"/>
+  <circle cx="640" cy="680" r="60" fill="none" stroke="#444" stroke-width="3"/>
+  <!-- slew ring teeth -->
+  <g fill="#1C1C1C">
+    <rect x="636" y="616" width="8" height="10"/>
+    <rect x="636" y="758" width="8" height="10"/>
+    <rect x="576" y="676" width="10" height="8"/>
+    <rect x="698" y="676" width="10" height="8"/>
+  </g>
+
+  <!-- ===== Swiveling upper body ===== -->
+  <g id="body" transform="translate(640 680)">
+    <animateTransform attributeName="transform" type="rotate" values="-3.5;3.5;-3.5" keyTimes="0;0.5;1" dur="16s" repeatCount="indefinite" additive="sum"/>
+
+    <!-- counterweight at back (left) -->
+    <g>
+      <rect x="-178" y="-118" width="54" height="92" rx="10" fill="url(#excYellowDark)"/>
+      <rect x="-178" y="-118" width="54" height="92" rx="10" fill="url(#excShade)"/>
+      <rect x="-172" y="-108" width="42" height="14" rx="4" fill="#C98A1C" opacity="0.8"/>
+      <!-- bolts -->
+      <circle cx="-158" cy="-86" r="3" fill="#8A5E12"/>
+      <circle cx="-158" cy="-60" r="3" fill="#8A5E12"/>
+      <circle cx="-158" cy="-34" r="3" fill="#8A5E12"/>
+    </g>
+
+    <!-- main house body -->
+    <g>
+      <path d="M -150 -150 L 150 -150 L 150 -12 Q -150 -12 -150 -150 Z" fill="url(#excYellow)"/>
+      <!-- top edge highlight -->
+      <rect x="-150" y="-150" width="300" height="10" rx="3" fill="#FFE9A8" opacity="0.55"/>
+      <!-- side shading -->
+      <path d="M 150 -150 L 150 -12 L 120 -12 L 120 -140 Z" fill="url(#excShade)"/>
+      <!-- front panel -->
+      <rect x="-138" y="-138" width="276" height="110" rx="8" fill="#000000" opacity="0.05"/>
+      <!-- hinges / pins -->
+      <circle cx="-150" cy="-120" r="5" fill="#B07E1C"/>
+      <circle cx="150" cy="-120" r="5" fill="#B07E1C"/>
+      <circle cx="-150" cy="-40" r="5" fill="#B07E1C"/>
+      <circle cx="150" cy="-40" r="5" fill="#B07E1C"/>
+      <!-- access hatch -->
+      <rect x="70" y="-100" width="60" height="70" rx="6" fill="url(#excYellowDark)" stroke="#C98A1C" stroke-width="2"/>
+      <rect x="78" y="-92" width="44" height="16" rx="4" fill="#C98A1C" opacity="0.7"/>
+      <circle cx="100" cy="-50" r="4" fill="#8A5E12"/>
+      <!-- vent grille -->
+      <g stroke="#B07E1C" stroke-width="2">
+        <line x1="-60" y1="-95" x2="-60" y2="-60"/>
+        <line x1="-48" y1="-95" x2="-48" y2="-60"/>
+        <line x1="-36" y1="-95" x2="-36" y2="-60"/>
+        <line x1="-24" y1="-95" x2="-24" y2="-60"/>
+      </g>
+      <rect x="-66" y="-100" width="50" height="46" rx="4" fill="none" stroke="#B07E1C" stroke-width="2"/>
+      <!-- decal stripe on body -->
+      <rect x="-150" y="-30" width="300" height="8" fill="#1A1A1A" opacity="0.55"/>
+      <!-- construction caution stripes on body edge -->
+      <rect x="-150" y="-22" width="300" height="10" fill="url(#caution)" opacity="0.9"/>
+    </g>
+
+    <!-- hydraulic hoses -->
+    <g fill="none" stroke="#2A2A2A" stroke-width="5" stroke-linecap="round" opacity="0.85">
+      <path d="M 120 -120 Q 175 -90 168 -40"/>
+      <path d="M 124 -116 Q 185 -80 178 -30" stroke="#3A3A3A"/>
+    </g>
+
+    <!-- exhaust pipe -->
+    <g id="exhaust-pipe">
+      <rect x="-110" y="-186" width="22" height="40" rx="4" fill="url(#steelGrad)"/>
+      <rect x="-114" y="-192" width="30" height="12" rx="4" fill="#6B727A"/>
+      <rect x="-108" y="-184" width="18" height="6" fill="#3A3F45"/>
+    </g>
+
+    <!-- ===== CAB ===== -->
+    <g id="cab">
+      <!-- cab shell -->
+      <path d="M -150 -150 L -150 24 L -30 24 L -30 -150 Z" fill="url(#excYellow)"/>
+      <!-- roof highlight -->
+      <rect x="-150" y="-150" width="120" height="9" rx="3" fill="#FFE9A8" opacity="0.55"/>
+      <!-- cab outer edge -->
+      <path d="M -150 -150 L -150 24 L -30 24 L -30 -150 Z" fill="none" stroke="#C98A1C" stroke-width="3"/>
+      <!-- roof rail -->
+      <rect x="-156" y="-156" width="132" height="10" rx="4" fill="url(#excYellowDark)"/>
+      <circle cx="-150" cy="-151" r="3" fill="#8A5E12"/>
+      <circle cx="-36" cy="-151" r="3" fill="#8A5E12"/>
+      <!-- grab handle -->
+      <path d="M -30 -120 Q -14 -120 -14 -100" fill="none" stroke="#6B727A" stroke-width="5" stroke-linecap="round"/>
+      <!-- window opening (dark interior) -->
+      <rect x="-144" y="-142" width="108" height="150" rx="8" fill="#1E2A33"/>
+      <!-- interior back panel -->
+      <rect x="-142" y="-10" width="104" height="20" fill="#26333D"/>
+
+      <!-- seat -->
+      <g transform="translate(-90 6)">
+        <rect x="-22" y="-4" width="44" height="14" rx="5" fill="#3A3A3A"/>
+        <rect x="-24" y="-18" width="48" height="16" rx="6" fill="#4A4A4A"/>
+        <rect x="-24" y="-18" width="48" height="4" rx="2" fill="#5A5A5A"/>
+        <rect x="-3" y="10" width="6" height="12" fill="#2A2A2A"/>
+      </g>
+
+      <!-- foot pedals -->
+      <g fill="#6B727A">
+        <rect x="-112" y="10" width="16" height="6" rx="2" transform="rotate(12 -104 13)"/>
+        <rect x="-92" y="12" width="16" height="6" rx="2" transform="rotate(-8 -84 15)"/>
+      </g>
+
+      <!-- ===================== SLOTH ===================== -->
+      <g id="sloth" transform="translate(-100 -92)">
+        <!-- body (fur) -->
+        <path d="M -34 78 Q -40 30 -22 14 Q 0 6 22 14 Q 40 30 34 78 Q 0 92 -34 78 Z" fill="url(#furGrad)"/>
+
+        <!-- high-vis vest over torso -->
+        <g id="vest">
+          <path d="M -30 78 Q -34 38 -20 24 L 20 24 Q 34 38 30 78 Q 0 88 -30 78 Z" fill="url(#vestGrad)"/>
+          <!-- vest neckline -->
+          <path d="M -14 24 Q 0 34 14 24 L 12 20 Q 0 28 -12 20 Z" fill="#A9C81F"/>
+          <!-- silver reflective stripes -->
+          <g fill="#F2F4F5" stroke="#D3D8DB" stroke-width="0.5">
+            <rect x="-28" y="44" width="56" height="6" rx="2"/>
+            <rect x="-30" y="60" width="60" height="6" rx="2"/>
+          </g>
+          <!-- vertical stripe accents -->
+          <rect x="-22" y="24" width="4" height="54" rx="2" fill="#F2F4F5" opacity="0.7"/>
+          <rect x="18" y="24" width="4" height="54" rx="2" fill="#F2F4F5" opacity="0.7"/>
+          <!-- pocket -->
+          <rect x="8" y="50" width="16" height="14" rx="2" fill="#9FBE1C" stroke="#7E9A12" stroke-width="1.5"/>
+          <rect x="8" y="50" width="16" height="5" rx="1" fill="#B6D62A"/>
+          <!-- shading -->
+          <path d="M 20 24 Q 34 38 30 78 Q 0 88 0 78 Q 0 40 20 24 Z" fill="#000000" opacity="0.12"/>
+        </g>
+
+        <!-- resting arm (right side) -->
+        <g>
+          <path d="M 22 40 Q 40 52 34 70 Q 30 80 22 74 Q 26 60 18 50 Z" fill="url(#furGrad)"/>
+          <!-- claws -->
+          <g fill="#4A453F">
+            <path d="M 30 70 L 34 80 L 26 76 Z"/>
+            <path d="M 34 68 L 40 76 L 32 74 Z"/>
+          </g>
+        </g>
+
+        <!-- head -->
+        <g id="head">
+          <!-- ears -->
+          <circle cx="-26" cy="-14" r="10" fill="url(#furGrad)"/>
+          <circle cx="26" cy="-14" r="10" fill="url(#furGrad)"/>
+          <circle cx="-26" cy="-14" r="5" fill="#8C8478"/>
+          <circle cx="26" cy="-14" r="5" fill="#8C8478"/>
+
+          <!-- head fur -->
+          <circle cx="0" cy="0" r="30" fill="url(#furGrad)"/>
+
+          <!-- face mask (lighter fur) -->
+          <ellipse cx="0" cy="6" rx="22" ry="20" fill="url(#maskGrad)"/>
+
+          <!-- dark eye patches -->
+          <ellipse cx="-11" cy="2" rx="9.5" ry="11" fill="#5A534C" transform="rotate(-18 -11 2)"/>
+          <ellipse cx="11" cy="2" rx="9.5" ry="11" fill="#5A534C" transform="rotate(18 11 2)"/>
+          <!-- patch soft inner shading -->
+          <ellipse cx="-11" cy="3" rx="6" ry="7.5" fill="#4A443E" opacity="0.5" transform="rotate(-18 -11 3)"/>
+          <ellipse cx="11" cy="3" rx="6" ry="7.5" fill="#4A443E" opacity="0.5" transform="rotate(18 11 3)"/>
+
+          <!-- ===== eyes: content half-closed + blinking ===== -->
+          <!-- left eye -->
+          <g transform="translate(-11 3)">
+            <ellipse rx="4.2" ry="4.6" fill="#FFFDF7"/>
+            <circle cx="0" cy="1.5" r="2.4" fill="#3A352F"/>
+            <circle cx="1.1" cy="0.3" r="0.8" fill="#FFFFFF"/>
+            <!-- eyelid (half-closed); animates to blink shut -->
+            <rect x="-5" y="-5" width="10" height="5.4" fill="#5A534C">
+              <animate attributeName="height" values="5.4;5.4;9.6;5.4" keyTimes="0;0.90;0.95;1" dur="5.5s" repeatCount="indefinite"/>
+            </rect>
+            <!-- lower lid line -->
+            <path d="M -4 4 Q 0 6 4 4" fill="none" stroke="#4A443E" stroke-width="0.8"/>
+          </g>
+          <!-- right eye -->
+          <g transform="translate(11 3)">
+            <ellipse rx="4.2" ry="4.6" fill="#FFFDF7"/>
+            <circle cx="0" cy="1.5" r="2.4" fill="#3A352F"/>
+            <circle cx="1.1" cy="0.3" r="0.8" fill="#FFFFFF"/>
+            <rect x="-5" y="-5" width="10" height="5.4" fill="#5A534C">
+              <animate attributeName="height" values="5.4;5.4;9.6;5.4" keyTimes="0;0.90;0.95;1" dur="5.5s" repeatCount="indefinite"/>
+            </rect>
+            <path d="M -4 4 Q 0 6 4 4" fill="none" stroke="#4A443E" stroke-width="0.8"/>
+          </g>
+
+          <!-- small nose -->
+          <ellipse cx="0" cy="10" rx="3.2" ry="2.4" fill="#5A4B40"/>
+          <ellipse cx="-1" cy="9" rx="1" ry="0.7" fill="#8A7A6A" opacity="0.7"/>
+
+          <!-- sleepy smile -->
+          <path d="M -7 14 Q 0 19 7 14" fill="none" stroke="#4A4038" stroke-width="1.8" stroke-linecap="round"/>
+          <!-- subtle cheeks -->
+          <circle cx="-16" cy="11" r="3" fill="#E8B89C" opacity="0.45"/>
+          <circle cx="16" cy="11" r="3" fill="#E8B89C" opacity="0.45"/>
+
+          <!-- ===== hard hat ===== -->
+          <g id="hardhat">
+            <!-- dome -->
+            <path d="M -34 2 Q -34 -34 0 -36 Q 34 -34 34 2 Z" fill="url(#hatGrad)"/>
+            <!-- top ridge vent -->
+            <path d="M -6 -35 Q 0 -45 6 -35 L 6 -33 Q 0 -41 -6 -33 Z" fill="#D9681A"/>
+            <rect x="-3" y="-40" width="6" height="8" rx="2" fill="#C25614"/>
+            <!-- highlight -->
+            <path d="M -24 -18 Q -20 -30 -6 -32 L -6 -26 Q -18 -24 -20 -14 Z" fill="#FFC07A" opacity="0.7"/>
+            <!-- brim -->
+            <rect x="-40" y="0" width="80" height="8" rx="4" fill="#E06E17"/>
+            <rect x="-40" y="0" width="80" height="4" rx="2" fill="#FF9A4A" opacity="0.7"/>
+            <rect x="-40" y="6" width="80" height="3" rx="1.5" fill="#B95512"/>
+            <!-- strap -->
+            <path d="M -26 -4 Q 0 4 26 -4" fill="none" stroke="#C25614" stroke-width="2"/>
+            <!-- small logo dot -->
+            <circle cx="0" cy="-14" r="3.5" fill="#FFFFFF" opacity="0.85"/>
+          </g>
+        </g>
+
+      </g>
+
+      <!-- ===================== STEERING WHEEL (slowly turning) ===================== -->
+      <g id="steering" transform="translate(-86 -50)">
+        <g>
+          <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="18s" repeatCount="indefinite"/>
+          <!-- rim -->
+          <circle r="24" fill="none" stroke="#2A2A2A" stroke-width="6"/>
+          <circle r="24" fill="none" stroke="#4A4A4A" stroke-width="2"/>
+          <!-- spokes -->
+          <g stroke="#3A3A3A" stroke-width="4" stroke-linecap="round">
+            <line x1="0" y1="-20" x2="0" y2="20"/>
+            <line x1="-18" y1="-10" x2="18" y2="10"/>
+            <line x1="-18" y1="10" x2="18" y2="-10"/>
+          </g>
+          <!-- hub -->
+          <circle r="7" fill="#2A2A2A"/>
+          <circle r="3" fill="#9098A1"/>
+          <!-- rim marker for visible rotation -->
+          <circle cx="0" cy="-24" r="3" fill="#FFC400"/>
+        </g>
+        <!-- horn button -->
+        <circle r="5" fill="#E2521B"/>
+        <circle r="2" fill="#FF9A55"/>
+      </g>
+
+      <!-- reaching arm toward steering wheel + claws (sloth-local coords, drawn on top) -->
+      <g id="reach-arm" transform="translate(-100 -92)">
+        <!-- upper arm -->
+        <path d="M 16 26 Q 24 30 28 34 Q 22 36 18 32 Z" fill="url(#furGrad)"/>
+        <!-- forearm -->
+        <path d="M 26 33 Q 32 37 36 40 Q 30 42 24 39 Z" fill="url(#furGrad)"/>
+        <!-- hand -->
+        <ellipse cx="36" cy="41" rx="5" ry="4.5" fill="url(#furGrad)"/>
+        <!-- claws gripping the rim -->
+        <g fill="#4A453F" stroke="#3A352F" stroke-width="0.4">
+          <path d="M 39 42 L 47 44 L 40 47 Z"/>
+          <path d="M 40 39 L 48 39 L 41 43 Z"/>
+          <path d="M 39 36 L 46 33 L 41 38 Z"/>
+        </g>
+      </g>
+
+      <!-- window frame + glass overlay (drawn over sloth) -->
+      <g id="window">
+        <!-- glass -->
+        <rect x="-144" y="-142" width="108" height="150" rx="8" fill="url(#glassGrad)"/>
+        <!-- shine -->
+        <path d="M -138 -136 Q -120 -150 -96 -140 L -96 -120 Q -120 -122 -132 -118 Z" fill="#FFFFFF" opacity="0.5"/>
+        <path d="M -90 -138 L -70 -138 L -90 -110 L -70 -110 Z" fill="#FFFFFF" opacity="0.18" transform="skewX(-12)"/>
+        <!-- frame -->
+        <rect x="-144" y="-142" width="108" height="150" rx="8" fill="none" stroke="#C98A1C" stroke-width="4"/>
+      </g>
+
+      <!-- cab front sill -->
+      <rect x="-150" y="18" width="120" height="8" rx="3" fill="url(#excYellowDark)"/>
+    </g>
+
+    <!-- ===================== ARM: boom + stick + bucket ===================== -->
+    <g id="arm" transform="translate(150 -90)">
+      <!-- pivot pin -->
+      <circle r="11" fill="#2A2A2A"/>
+      <circle r="6" fill="#9098A1"/>
+
+      <!-- BOOM (animated rotation about pivot) -->
+      <g id="boom">
+        <animateTransform attributeName="transform" type="rotate"
+          values="32;42;44;30;34;32" keyTimes="0;0.2;0.4;0.55;0.78;1" dur="8s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1"/>
+        <!-- boom geometry drawn from pivot (0,0) to (170,0) -->
+        <path d="M 0 -16 L 150 -12 L 168 -6 L 168 6 L 150 12 L 0 16 Z" fill="url(#excYellow)"/>
+        <path d="M 0 8 L 150 8 L 168 4 L 168 6 L 150 12 L 0 16 Z" fill="url(#excShade)"/>
+        <rect x="0" y="-16" width="150" height="5" rx="2" fill="#FFE9A8" opacity="0.5"/>
+        <!-- boom side ribs -->
+        <line x1="40" y1="-12" x2="40" y2="12" stroke="#C98A1C" stroke-width="2"/>
+        <line x1="100" y1="-11" x2="100" y2="11" stroke="#C98A1C" stroke-width="2"/>
+        <!-- hydraulic cylinder on boom -->
+        <g stroke="#6B727A" stroke-width="6" stroke-linecap="round" fill="none">
+          <line x1="-8" y1="14" x2="95" y2="18"/>
+        </g>
+        <circle cx="-8" cy="14" r="5" fill="#4A4F55"/>
+        <circle cx="95" cy="18" r="5" fill="#4A4F55"/>
+
+        <!-- STICK (animated rotation about boom end) -->
+        <g transform="translate(168 0)">
+          <circle r="9" fill="#2A2A2A"/>
+          <circle r="4.5" fill="#9098A1"/>
+          <g id="stick">
+            <animateTransform attributeName="transform" type="rotate"
+              values="18;28;12;6;22;18" keyTimes="0;0.2;0.4;0.55;0.78;1" dur="8s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1"/>
+            <!-- stick geometry from pivot (0,0) to (140,0) -->
+            <path d="M 0 -11 L 120 -8 L 138 -4 L 138 4 L 120 8 L 0 11 Z" fill="url(#armSteel)"/>
+            <path d="M 0 5 L 120 5 L 138 2 L 138 4 L 120 8 L 0 11 Z" fill="#000000" opacity="0.18"/>
+            <rect x="0" y="-11" width="120" height="4" rx="2" fill="#F0D893" opacity="0.5"/>
+            <!-- stick hydraulic -->
+            <g stroke="#6B727A" stroke-width="5" stroke-linecap="round" fill="none">
+              <line x1="8" y1="-12" x2="95" y2="-10"/>
+            </g>
+            <circle cx="8" cy="-12" r="4" fill="#4A4F55"/>
+            <circle cx="95" cy="-10" r="4" fill="#4A4F55"/>
+
+            <!-- BUCKET (animated rotation about stick end) -->
+            <g transform="translate(138 0)">
+              <circle r="8" fill="#2A2A2A"/>
+              <circle r="4" fill="#9098A1"/>
+              <g id="bucket">
+                <animateTransform attributeName="transform" type="rotate"
+                  values="8;30;55;45;-25;8" keyTimes="0;0.2;0.4;0.55;0.78;1" dur="8s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1"/>
+                <!-- bucket linkage -->
+                <path d="M 0 0 L 14 -4 L 18 6 L 6 8 Z" fill="#6B727A"/>
+                <!-- bucket body -->
+                <path d="M 4 -6 L 46 -8 Q 58 -6 58 10 Q 58 24 50 26 L 6 24 Q 0 24 0 14 L 0 0 Z" fill="url(#bucketSteel)"/>
+                <!-- bucket interior shading -->
+                <path d="M 6 2 L 50 0 Q 54 10 50 24 L 8 22 Q 4 22 4 12 Z" fill="#000000" opacity="0.18"/>
+                <!-- back edge -->
+                <rect x="2" y="-8" width="6" height="34" rx="2" fill="#AEB4BB"/>
+                <!-- teeth -->
+                <g fill="url(#steelGrad)" stroke="#5B626B" stroke-width="0.8">
+                  <path d="M 48 22 L 52 22 L 50 36 L 48 36 Z"/>
+                  <path d="M 44 23 L 48 23 L 46 37 L 44 37 Z"/>
+                  <path d="M 40 23 L 44 23 L 42 37 L 40 37 Z"/>
+                  <path d="M 36 24 L 40 24 L 38 38 L 36 38 Z"/>
+                  <path d="M 32 24 L 36 24 L 34 38 L 32 38 Z"/>
+                  <path d="M 28 24 L 32 24 L 30 38 L 28 38 Z"/>
+                  <path d="M 24 24 L 28 24 L 26 38 L 24 38 Z"/>
+                  <path d="M 20 24 L 24 24 L 22 38 L 20 38 Z"/>
+                  <path d="M 16 24 L 20 24 L 18 38 L 16 38 Z"/>
+                  <path d="M 12 23 L 16 23 L 14 37 L 12 37 Z"/>
+                  <path d="M 8 22 L 12 22 L 10 36 L 8 36 Z"/>
+                </g>
+                <!-- tooth shading -->
+                <g fill="#5B626B" opacity="0.4">
+                  <rect x="49" y="24" width="2" height="12"/>
+                  <rect x="45" y="25" width="2" height="12"/>
+                  <rect x="41" y="25" width="2" height="12"/>
+                  <rect x="37" y="26" width="2" height="12"/>
+                  <rect x="33" y="26" width="2" height="12"/>
+                </g>
+                <!-- dirt in bucket sometimes -->
+                <path d="M 8 4 L 52 2 Q 54 12 50 22 L 10 22 Q 6 20 8 4 Z" fill="#8A5A34" opacity="0.55"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g><!-- /body -->
+
+  <!-- ===================== EXHAUST PUFFS ===================== -->
+  <g id="exhaust" transform="translate(524 494)">
+    <!-- puff 1 -->
+    <circle cx="0" cy="0" r="6" fill="#E8E8E8" opacity="0">
+      <animateTransform attributeName="transform" type="translate" values="0 0;6 -34;14 -70" keyTimes="0;0.5;1" dur="3s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="4;12;18" keyTimes="0;0.5;1" dur="3s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.55;0" keyTimes="0;0.3;1" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <!-- puff 2 -->
+    <circle cx="0" cy="0" r="6" fill="#F2F2F2" opacity="0">
+      <animateTransform attributeName="transform" type="translate" values="0 0;5 -30;12 -64" keyTimes="0;0.5;1" dur="3s" repeatCount="indefinite" begin="1s"/>
+      <animate attributeName="r" values="4;11;17" keyTimes="0;0.5;1" dur="3s" repeatCount="indefinite" begin="1s"/>
+      <animate attributeName="opacity" values="0;0.5;0" keyTimes="0;0.3;1" dur="3s" repeatCount="indefinite" begin="1s"/>
+    </circle>
+    <!-- puff 3 -->
+    <circle cx="0" cy="0" r="5" fill="#FAFAFA" opacity="0">
+      <animateTransform attributeName="transform" type="translate" values="0 0;4 -26;10 -58" keyTimes="0;0.5;1" dur="3s" repeatCount="indefinite" begin="2s"/>
+      <animate attributeName="r" values="3;10;15" keyTimes="0;0.5;1" dur="3s" repeatCount="indefinite" begin="2s"/>
+      <animate attributeName="opacity" values="0;0.45;0" keyTimes="0;0.3;1" dur="3s" repeatCount="indefinite" begin="2s"/>
+    </circle>
+  </g>
+
+  <!-- ===================== FLOATING "Zzz" (drifting to sleep) ===================== -->
+  <g id="zzz" transform="translate(450 540)" fill="#6B7B8C" opacity="0.9">
+    <!-- Zzz built from vector strokes (no font needed) -->
+    <!-- z1 -->
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;8 -46;16 -92" keyTimes="0;0.5;1" dur="4.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.25;1" dur="4.5s" repeatCount="indefinite"/>
+      <path d="M 0 0 L 12 0 L 0 12 L 12 12" fill="none" stroke="#6B7B8C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <!-- z2 -->
+    <g transform="translate(14 -10) scale(0.78)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0 0;8 -46;16 -92" keyTimes="0;0.5;1" dur="4.5s" repeatCount="indefinite" begin="1.5s"/>
+        <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.25;1" dur="4.5s" repeatCount="indefinite" begin="1.5s"/>
+        <path d="M 0 0 L 12 0 L 0 12 L 12 12" fill="none" stroke="#7E8E9E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </g>
+    <!-- z3 -->
+    <g transform="translate(24 -20) scale(0.6)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0 0;8 -46;16 -92" keyTimes="0;0.5;1" dur="4.5s" repeatCount="indefinite" begin="3s"/>
+        <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.25;1" dur="4.5s" repeatCount="indefinite" begin="3s"/>
+        <path d="M 0 0 L 12 0 L 0 12 L 12 12" fill="none" stroke="#93A2B0" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- ===================== FOREGROUND ACCENTS ===================== -->
+  <!-- soft vignette at bottom edges -->
+  <rect x="0" y="780" width="1200" height="20" fill="#7C4F2C" opacity="0.25"/>
+</svg>

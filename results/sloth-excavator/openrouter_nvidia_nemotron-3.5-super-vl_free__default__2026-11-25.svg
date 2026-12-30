@@ -1,0 +1,230 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid meet">
+<defs>
+  <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#87CEEB"/>
+    <stop offset="70%" stop-color="#FFEAA7"/>
+    <stop offset="100%" stop-color="#FDFDCB"/>
+  </linearGradient>
+  <radialGradient id="sunGrad" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#FFF59D"/>
+    <stop offset="100%" stop-color="#FFB74D"/>
+  </radialGradient>
+  <linearGradient id="groundGrad" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#8D6E63"/>
+    <stop offset="100%" stop-color="#5D4037"/>
+  </linearGradient>
+  <linearGradient id="pileGrad" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#A1887F"/>
+    <stop offset="100%" stop-color="#5D4037"/>
+  </linearGradient>
+  <linearGradient id="yelGrad" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFEB3B"/>
+    <stop offset="100%" stop-color="#FBC02D"/>
+  </linearGradient>
+  <linearGradient id="vestGrad" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#CCFF00"/>
+    <stop offset="100%" stop-color="#7CB342"/>
+  </linearGradient>
+  <linearGradient id="hatGrad" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FF8A65"/>
+    <stop offset="100%" stop-color="#EF5350"/>
+  </linearGradient>
+</defs>
+
+<!-- Sky -->
+<rect width="1200" height="800" fill="url(#skyGrad)"/>
+
+<!-- Sun -->
+<circle cx="1050" cy="90" r="55" fill="url(#sunGrad)"/>
+
+<!-- Clouds -->
+<g fill="#FFFFFF" opacity="0.85">
+  <ellipse cx="180" cy="130" rx="55" ry="28"/>
+  <ellipse cx="240" cy="115" rx="45" ry="24"/>
+  <ellipse cx="120" cy="115" rx="45" ry="24"/>
+
+  <ellipse cx="420" cy="170" rx="65" ry="32"/>
+  <ellipse cx="490" cy="150" rx="55" ry="28"/>
+
+  <ellipse cx="880" cy="140" rx="55" ry="28"/>
+  <ellipse cx="940" cy="120" rx="45" ry="24"/>
+</g>
+
+<!-- Bird crossing the sky -->
+<g id="bird">
+  <path d="M0,0 Q20,-25 40,0 Q60,25 80,0" fill="none" stroke="#555" stroke-width="3" stroke-linecap="round"/>
+  <animateTransform attributeName="transform" type="translate" from="120,90" to="1150,140" dur="14s" repeatCount="indefinite"/>
+</g>
+
+<!-- Ground -->
+<rect y="560" width="1200" height="240" fill="url(#groundGrad)"/>
+
+<!-- Dirt pile -->
+<g transform="translate(500, 560)">
+  <path d="M0,0 Q110,-100 220,0 Q260,70 160,90 Q60,110 0,0" fill="url(#pileGrad)"/>
+  <path d="M40,10 Q110,-30 180,10 M50,30 Q140,0 230,30 M70,50 Q150,20 230,50" stroke="#5D4037" stroke-width="2" fill="none" opacity="0.5"/>
+</g>
+
+<!-- Construction details -->
+<g transform="translate(180, 560)">
+  <polygon points="0,40 40,40 20,0" fill="#FF5722"/>
+  <rect x="6" y="40" width="28" height="12" fill="#FFF"/>
+  <rect x="6" y="48" width="28" height="6" fill="#FFEB3B"/>
+</g>
+<g transform="translate(320, 600)">
+  <circle cx="18" cy="12" r="14" fill="#78909C"/>
+  <circle cx="30" cy="6" r="11" fill="#90A4AE"/>
+</g>
+<g transform="translate(500, 560)">
+  <rect x="0" y="20" width="100" height="5" fill="#FFEB3B"/>
+  <rect x="0" y="26" width="100" height="5" fill="#333"/>
+  <rect x="0" y="32" width="100" height="5" fill="#FFEB3B"/>
+  <rect x="0" y="38" width="100" height="5" fill="#333"/>
+  <rect x="0" y="44" width="100" height="5" fill="#FFEB3B"/>
+  <rect x="0" y="50" width="100" height="5" fill="#333"/>
+  <rect x="8" y="0" width="18" height="20" fill="#FF5722"/>
+  <rect x="74" y="0" width="18" height="20" fill="#FF5722"/>
+</g>
+
+<!-- Excavator -->
+<g transform="translate(620, 330)">
+
+  <!-- Tracks -->
+  <g id="tracks">
+    <rect x="0" y="200" width="260" height="52" rx="10" fill="#2b2b2b"/>
+    <line x1="0" y1="200" x2="260" y2="200" stroke="#1a1a1a" stroke-width="2"/>
+    <line x1="0" y1="252" x2="260" y2="252" stroke="#1a1a1a" stroke-width="2"/>
+
+    <g transform="translate(25, 226)">
+      <g>
+        <circle r="16" fill="#444" stroke="#111" stroke-width="2"/>
+        <animateTransform attributeName="transform" type="rotate" values="0;360" dur="1.2s" repeatCount="indefinite"/>
+      </g>
+    </g>
+    <g transform="translate(235, 226)">
+      <g>
+        <circle r="16" fill="#444" stroke="#111" stroke-width="2"/>
+        <animateTransform attributeName="transform" type="rotate" values="0;360" dur="1.2s" repeatCount="indefinite"/>
+      </g>
+    </g>
+    <circle cx="75" cy="226" r="8" fill="#333"/>
+    <circle cx="150" cy="226" r="8" fill="#333"/>
+    <circle cx="225" cy="226" r="8" fill="#333"/>
+  </g>
+
+  <!-- House / rotating body -->
+  <g id="house" transform="translate(60, 100)">
+    <rect x="0" y="0" width="140" height="90" rx="8" fill="url(#yelGrad)" stroke="#E65100" stroke-width="2"/>
+    <rect x="10" y="12" width="34" height="28" fill="#444"/>
+    <rect x="52" y="12" width="34" height="28" fill="#555"/>
+    <rect x="94" y="12" width="34" height="28" fill="#444"/>
+    <rect x="112" y="8" width="10" height="30" fill="#666"/>
+
+    <!-- Exhaust puffs -->
+    <g id="puff1" transform="translate(115, 5)">
+      <circle cx="0" cy="0" r="5" fill="#DDD" opacity="0"/>
+      <animate attributeName="opacity" values="0;0.5;0" dur="5s" repeatCount="indefinite" begin="0s"/>
+      <animate attributeName="r" values="5;13" dur="5s" repeatCount="indefinite" begin="0s"/>
+      <animate attributeName="cy" values="0;-28" dur="5s" repeatCount="indefinite" begin="0s"/>
+      <animate attributeName="cx" values="0;-2" dur="5s" repeatCount="indefinite" begin="0s"/>
+    </g>
+    <g id="puff2" transform="translate(115, 5)">
+      <circle cx="0" cy="0" r="5" fill="#DDD" opacity="0"/>
+      <animate attributeName="opacity" values="0;0.4;0" dur="5s" repeatCount="indefinite" begin="2.5s"/>
+      <animate attributeName="r" values="5;12" dur="5s" repeatCount="indefinite" begin="2.5s"/>
+      <animate attributeName="cy" values="0;-28" dur="5s" repeatCount="indefinite" begin="2.5s"/>
+      <animate attributeName="cx" values="0;2" dur="5s" repeatCount="indefinite" begin="2.5s"/>
+    </g>
+  </g>
+
+  <!-- Arm assembly: boom + stick + bucket -->
+  <g id="armPivot" transform="translate(90, 55)">
+    <g id="boomGrp">
+      <animateTransform attributeName="transform" type="rotate" values="-18;-32;-18" dur="5s" repeatCount="indefinite"/>
+      <rect x="-105" y="-9" width="105" height="18" rx="5" fill="url(#yelGrad)" stroke="#E65100" stroke-width="2"/>
+      <g transform="translate(-105, 0)">
+        <g id="stickGrp">
+          <animateTransform attributeName="transform" type="rotate" values="28;42;28" dur="5s" repeatCount="indefinite" begin="0.8s"/>
+          <rect x="-90" y="-9" width="90" height="18" rx="5" fill="url(#yelGrad)" stroke="#E65100" stroke-width="2"/>
+          <g transform="translate(-90, 0)">
+            <g id="bucketGrp">
+              <animateTransform attributeName="transform" type="rotate" values="-8;-38;-8" dur="5s" repeatCount="indefinite" begin="1.6s"/>
+              <path d="M0,0 Q18,-10 36,0 L42,14 Q26,18 10,14 Z" fill="#FBC02D" stroke="#E65100" stroke-width="2"/>
+              <path d="M8,14 L12,10 L16,14 M20,14 L24,10 L28,14 M32,14 L36,10 L40,14" fill="none" stroke="#E65100" stroke-width="2"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+
+  <!-- Cab -->
+  <g id="cab" transform="translate(15, 15)">
+    <rect x="0" y="0" width="72" height="52" rx="5" fill="#FFF" stroke="#333" stroke-width="2"/>
+    <rect x="6" y="6" width="60" height="40" fill="#B0BEC5" stroke="#444" stroke-width="2"/>
+
+    <!-- Steering wheel -->
+    <g id="steerHolder" transform="translate(36, 30)">
+      <g>
+        <circle r="15" fill="none" stroke="#5D4037" stroke-width="4"/>
+        <line x1="0" y1="-15" x2="0" y2="15" stroke="#5D4037" stroke-width="3"/>
+        <line x1="-15" y1="0" x2="15" y2="0" stroke="#5D4037" stroke-width="3"/>
+        <animateTransform attributeName="transform" type="rotate" values="0;10;-10;0" dur="4s" repeatCount="indefinite"/>
+      </g>
+    </g>
+
+    <!-- Sloth arm reaching for the wheel -->
+    <g transform="translate(42, 20)">
+      <rect x="0" y="0" width="18" height="22" fill="#8D6E63"/>
+      <circle cx="18" cy="12" r="5" fill="#8D6E63"/>
+    </g>
+  </g>
+
+  <!-- Sloth operator -->
+  <g id="sloth" transform="translate(30, -8)">
+    <rect x="35" y="12" width="22" height="26" fill="#8D6E63"/>
+    <circle cx="25" cy="6" r="19" fill="#8D6E63"/>
+    <path d="M8,4 Q25,4 42,4 Q42,16 25,16 Q8,16 8,4" fill="#D7CCC8" opacity="0.9"/>
+    <ellipse cx="15" cy="4" rx="6" ry="5" fill="#3E2723"/>
+    <ellipse cx="35" cy="4" rx="6" ry="5" fill="#3E2723"/>
+    <!-- Sleepy eyes (blinking) -->
+    <g transform="translate(12,2)">
+      <g>
+        <path d="M0,0 Q3,4 6,0" stroke="#3E2723" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+        <animateTransform attributeName="transform" type="scale" values="1,1;1,0.15;1,1" dur="4s" repeatCount="indefinite" begin="0s"/>
+      </g>
+    </g>
+    <g transform="translate(32,2)">
+      <g>
+        <path d="M0,0 Q3,4 6,0" stroke="#3E2723" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+        <animateTransform attributeName="transform" type="scale" values="1,1;1,0.15;1,1" dur="4s" repeatCount="indefinite" begin="2s"/>
+      </g>
+    </g>
+    <circle cx="25" cy="9" r="2" fill="#5D4037"/>
+    <path d="M18,12 Q25,16 32,12" stroke="#5D4037" stroke-width="2" fill="none" stroke-linecap="round"/>
+
+    <!-- Hard hat -->
+    <g transform="translate(25, -10)">
+      <ellipse cx="0" cy="0" rx="19" ry="12" fill="url(#hatGrad)"/>
+      <rect x="-7" y="0" width="14" height="5" fill="#EF5350"/>
+    </g>
+
+    <!-- High-vis vest -->
+    <rect x="15" y="14" width="20" height="16" rx="2" fill="url(#vestGrad)"/>
+    <rect x="19" y="18" width="4" height="8" fill="#FFF"/>
+    <rect x="27" y="18" width="4" height="8" fill="#FFF"/>
+  </g>
+
+  <!-- Zzz drifting upward -->
+  <g id="zzzGroup" transform="translate(62, -22)">
+    <text x="0" y="0" font-family="sans-serif" font-size="24" fill="#888" opacity="0">Zzz</text>
+    <animate attributeName="opacity" values="0;1;0" dur="3s" repeatCount="indefinite" begin="0s"/>
+    <animate attributeName="y" values="0;-38" dur="3s" repeatCount="indefinite" begin="0s"/>
+    <animate attributeName="x" values="0;14" dur="3s" repeatCount="indefinite" begin="0s"/>
+    <text x="16" y="0" font-family="sans-serif" font-size="20" fill="#aaa" opacity="0">z</text>
+    <animate attributeName="opacity" values="0;0.7;0" dur="3s" repeatCount="indefinite" begin="1s"/>
+    <animate attributeName="y" values="0;-28" dur="3s" repeatCount="indefinite" begin="1s"/>
+    <animate attributeName="x" values="16;28" dur="3s" repeatCount="indefinite" begin="1s"/>
+  </g>
+</g>
+</svg>

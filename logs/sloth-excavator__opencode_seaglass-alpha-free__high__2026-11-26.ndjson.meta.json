@@ -1,0 +1,33 @@
+{
+  "benchmark": "free-stealth-bench",
+  "task": "sloth-excavator",
+  "provider": "opencode",
+  "harness": "opencode",
+  "target": "opencode/seaglass-alpha-free",
+  "model": "opencode/seaglass-alpha-free",
+  "model_id": "seaglass-alpha-free",
+  "effort": "high",
+  "effort_requested": "high",
+  "effort_fallback": false,
+  "agent_version": "v2.0.26",
+  "date_utc": "2026-11-26T20:37:48+00:00",
+  "wall_seconds": 900,
+  "exit_code": 124,
+  "timed_out": true,
+  "collection_method": "output.svg",
+  "tokens": {
+    "input": 69765,
+    "output": 25125,
+    "reasoning": 28344,
+    "cache_read": 1455104,
+    "total": 94890
+  },
+  "steps": 22,
+  "session_id": "ses_de67997a8ffev4227NOmYcn9a9",
+  "events": 76,
+  "error_type": "provider.transport",
+  "error_message": "Connection lost while reading the response: ECONNRESET: The socket connection was closed unexpectedly. For more information, pass `verbose: true` in the second argument to fetch()",
+  "effort_rejected": false,
+  "attempts": 1,
+  "retry_errors": []
+}

@@ -1,0 +1,40 @@
+{
+  "benchmark": "free-stealth-bench",
+  "task": "sloth-excavator",
+  "provider": "opencode",
+  "harness": "opencode",
+  "target": "opencode/flint-v1.1-free",
+  "model": "opencode/flint-v1.1-free",
+  "model_id": "flint-v1.1-free",
+  "effort": "default",
+  "effort_requested": "default",
+  "effort_fallback": false,
+  "agent_version": "v2.0.26",
+  "date_utc": "2026-12-30T10:17:45+00:00",
+  "wall_seconds": 900,
+  "exit_code": 124,
+  "timed_out": true,
+  "collection_method": "missing",
+  "tokens": null,
+  "steps": null,
+  "session_id": "ses_d398c0122ffe6eCYmMD81iL7sJ",
+  "events": 1,
+  "error_type": null,
+  "error_message": null,
+  "effort_rejected": false,
+  "attempts": 3,
+  "retry_errors": [
+    {
+      "attempt": 1,
+      "error_type": "no_progress",
+      "error_message": "agent produced no text, tool call or completion",
+      "timed_out": true
+    },
+    {
+      "attempt": 2,
+      "error_type": "no_progress",
+      "error_message": "agent produced no text, tool call or completion",
+      "timed_out": true
+    }
+  ]
+}

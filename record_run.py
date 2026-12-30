@@ -164,7 +164,8 @@ def main():
     }
     if method != 'missing':
         v = validation or {}
-        ok = bool(v.get('exists')) and bool(v.get('well_formed_xml')) and bool(v.get('root_is_svg'))
+        ok = (bool(v.get('exists')) and bool(v.get('well_formed_xml'))
+              and bool(v.get('root_is_svg')) and v.get('rendered') is not False)
         if ok and v.get('canvas_offcanvas'):
             # The file is valid XML, but a transform animation on the root
             # <svg> slides the whole scene out of the viewBox, so nothing is

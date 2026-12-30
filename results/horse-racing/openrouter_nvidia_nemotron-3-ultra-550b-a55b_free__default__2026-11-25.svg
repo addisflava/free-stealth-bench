@@ -1,0 +1,489 @@
+<svg viewBox="0 0 1200 800" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <defs>
+    <!-- Gradients -->
+    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#87CEEB"/>
+      <stop offset="100%" stop-color="#E0F6FF"/>
+    </linearGradient>
+    <radialGradient id="sunGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF8A0"/>
+      <stop offset="70%" stop-color="#FFD700"/>
+      <stop offset="100%" stop-color="#FFA500"/>
+    </radialGradient>
+    <linearGradient id="trackGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4A7C2A"/>
+      <stop offset="50%" stop-color="#3A6B1F"/>
+      <stop offset="100%" stop-color="#2D5A1A"/>
+    </linearGradient>
+    <linearGradient id="grassGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#5DBF3A"/>
+      <stop offset="100%" stop-color="#3A8F1F"/>
+    </linearGradient>
+    <linearGradient id="standGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#C0C0C0"/>
+      <stop offset="100%" stop-color="#808080"/>
+    </linearGradient>
+    <linearGradient id="horseBay" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8B4513"/>
+      <stop offset="100%" stop-color="#5D2E0C"/>
+    </linearGradient>
+    <linearGradient id="horseChestnut" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#CD5C5C"/>
+      <stop offset="100%" stop-color="#8B2E2E"/>
+    </linearGradient>
+    <linearGradient id="horseBlack" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2F2F2F"/>
+      <stop offset="100%" stop-color="#0A0A0A"/>
+    </linearGradient>
+    <linearGradient id="horseGray" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#B0B0B0"/>
+      <stop offset="100%" stop-color="#707070"/>
+    </linearGradient>
+    <radialGradient id="dustGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#E8D8B0" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#E8D8B0" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2"/>
+    </filter>
+  </defs>
+
+  <!-- Sky -->
+  <rect width="1200" height="800" fill="url(#skyGrad)"/>
+
+  <!-- Sun -->
+  <circle cx="1100" cy="100" r="60" fill="url(#sunGrad)">
+    <animateTransform attributeName="transform" type="rotate" from="0 1100 100" to="360 1100 100" dur="60s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Clouds -->
+  <g id="clouds" fill="white" opacity="0.8">
+    <path d="M -100,120 q 40,-30 80,0 q 30,25 60,-10 q 30,20 60,0 q 20,-30 40,-10 q 15,15 30,0" transform="translate(0,0)">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 1300,0; 0,0" dur="80s" repeatCount="indefinite"/>
+    </path>
+    <path d="M -150,200 q 30,-20 60,0 q 25,15 50,-5 q 25,10 50,0 q 15,-20 30,-5 q 10,10 20,0" transform="translate(0,0)">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 1300,0; 0,0" dur="100s" repeatCount="indefinite"/>
+    </path>
+    <path d="M -80,80 q 35,-15 70,0 q 20,15 40,-5 q 20,10 40,0 q 10,-15 20,-5" transform="translate(0,0)">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 1300,0; 0,0" dur="70s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <!-- Grandstand -->
+  <g id="grandstand" transform="translate(850,300)">
+    <!-- Stand structure -->
+    <path d="M 0,0 L 300,0 L 280,200 L 20,200 Z" fill="url(#standGrad)" stroke="#555" stroke-width="2"/>
+    <path d="M 20,200 L 280,200 L 260,350 L 40,350 Z" fill="#666"/>
+    <!-- Roof -->
+    <path d="M -10,0 L 310,0 L 290,-40 L 10,-40 Z" fill="#8B4513"/>
+    <!-- Flags on roof -->
+    <g id="roofFlags" fill="none" stroke-width="2" stroke-linecap="round">
+      <g transform="translate(20,-40)">
+        <line x1="0" y1="0" x2="0" y2="-30" stroke="#888"/>
+        <path d="M 0,-30 L 25,-25 L 0,-20 Z" fill="#FF3333">
+          <animateTransform attributeName="transform" type="rotate" values="-15,0,-30; 15,0,-30; -15,0,-30" dur="2s" repeatCount="indefinite"/>
+        </path>
+      </g>
+      <g transform="translate(100,-40)">
+        <line x1="0" y1="0" x2="0" y2="-30" stroke="#888"/>
+        <path d="M 0,-30 L 25,-25 L 0,-20 Z" fill="#3366FF">
+          <animateTransform attributeName="transform" type="rotate" values="-20,0,-30; 20,0,-30; -20,0,-30" dur="1.8s" repeatCount="indefinite"/>
+        </path>
+      </g>
+      <g transform="translate(180,-40)">
+        <line x1="0" y1="0" x2="0" y2="-30" stroke="#888"/>
+        <path d="M 0,-30 L 25,-25 L 0,-20 Z" fill="#FFCC00">
+          <animateTransform attributeName="transform" type="rotate" values="-10,0,-30; 10,0,-30; -10,0,-30" dur="2.2s" repeatCount="indefinite"/>
+        </path>
+      </g>
+      <g transform="translate(260,-40)">
+        <line x1="0" y1="0" x2="0" y2="-30" stroke="#888"/>
+        <path d="M 0,-30 L 25,-25 L 0,-20 Z" fill="#33CC33">
+          <animateTransform attributeName="transform" type="rotate" values="-25,0,-30; 25,0,-30; -25,0,-30" dur="1.5s" repeatCount="indefinite"/>
+        </path>
+      </g>
+    </g>
+    <!-- Crowd -->
+    <g id="crowd" fill="#333">
+      <circle cx="30" cy="220" r="3">
+        <animateTransform attributeName="transform" type="translate" values="0,0; 0,-5; 0,0" dur="1.2s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="60" cy="215" r="3">
+        <animateTransform attributeName="transform" type="translate" values="0,0; 0,-4; 0,0" dur="1.5s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="90" cy="225" r="3">
+        <animateTransform attributeName="transform" type="translate" values="0,0; 0,-6; 0,0" dur="1s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="120" cy="218" r="3">
+        <animateTransform attributeName="transform" type="translate" values="0,0; 0,-5; 0,0" dur="1.3s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="150" cy="222" r="3">
+        <animateTransform attributeName="transform" type="translate" values="0,0; 0,-4; 0,0" dur="1.4s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="180" cy="217" r="3">
+        <animateTransform attributeName="transform" type="translate" values="0,0; 0,-5; 0,0" dur="1.1s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="210" cy="223" r="3">
+        <animateTransform attributeName="transform" type="translate" values="0,0; 0,-6; 0,0" dur="1.6s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="240" cy="219" r="3">
+        <animateTransform attributeName="transform" type="translate" values="0,0; 0,-5; 0,0" dur="1.2s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="270" cy="221" r="3">
+        <animateTransform attributeName="transform" type="translate" values="0,0; 0,-4; 0,0" dur="1.3s" repeatCount="indefinite"/>
+      </circle>
+      <!-- Second row -->
+      <circle cx="40" cy="260" r="2.5">
+        <animateTransform attributeName="transform" type="translate" values="0,0; 0,-3; 0,0" dur="1.1s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="80" cy="255" r="2.5">
+        <animateTransform attributeName="transform" type="translate" values="0,0; 0,-4; 0,0" dur="1.4s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="120" cy="265" r="2.5">
+        <animateTransform attributeName="transform" type="translate" values="0,0; 0,-3; 0,0" dur="1.2s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="160" cy="258" r="2.5">
+        <animateTransform attributeName="transform" type="translate" values="0,0; 0,-4; 0,0" dur="1.5s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="200" cy="262" r="2.5">
+        <animateTransform attributeName="transform" type="translate" values="0,0; 0,-3; 0,0" dur="1.3s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="240" cy="257" r="2.5">
+        <animateTransform attributeName="transform" type="translate" values="0,0; 0,-4; 0,0" dur="1.6s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="280" cy="261" r="2.5">
+        <animateTransform attributeName="transform" type="translate" values="0,0; 0,-3; 0,0" dur="1.2s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+  </g>
+
+  <!-- Track (turf) -->
+  <path d="M 0,450 L 1200,450 L 1200,700 L 0,700 Z" fill="url(#trackGrad)"/>
+  <!-- Inner rail -->
+  <path d="M 0,450 L 1200,450" stroke="#FFF" stroke-width="4" stroke-dasharray="20,10" opacity="0.9"/>
+  <!-- Outer rail -->
+  <path d="M 0,700 L 1200,700" stroke="#FFF" stroke-width="4" stroke-dasharray="20,10" opacity="0.9"/>
+  <!-- Track markings (furlong markers) -->
+  <g stroke="#FFF" stroke-width="2" opacity="0.7">
+    <line x1="200" y1="450" x2="200" y2="700"/>
+    <line x1="400" y1="450" x2="400" y2="700"/>
+    <line x1="600" y1="450" x2="600" y2="700"/>
+    <line x1="800" y1="450" x2="800" y2="700"/>
+    <line x1="1000" y1="450" x2="1000" y2="700"/>
+  </g>
+
+  <!-- Grass beyond outer rail -->
+  <path d="M 0,700 L 1200,700 L 1200,800 L 0,800 Z" fill="url(#grassGrad)"/>
+
+  <!-- Finish line area -->
+  <g id="finishLine" transform="translate(1150,450)">
+    <rect x="-2" y="0" width="4" height="250" fill="#FFF"/>
+    <rect x="-10" y="0" width="20" height="250" fill="none" stroke="#FFF" stroke-width="1" stroke-dasharray="5,5"/>
+    <!-- Photo-finish flash -->
+    <circle cx="0" cy="125" r="30" fill="white" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="1s" repeatCount="indefinite" begin="0.5s"/>
+      <animate attributeName="r" values="10;50;10" dur="1s" repeatCount="indefinite" begin="0.5s"/>
+    </circle>
+  </g>
+
+  <!-- Tote board -->
+  <g id="tote" transform="translate(50,50)">
+    <rect x="0" y="0" width="300" height="120" fill="#222" stroke="#FFF" stroke-width="2" rx="10"/>
+    <text x="150" y="35" text-anchor="middle" fill="#0F0" font-family="monospace" font-size="24" font-weight="bold">TOTE BOARD</text>
+    <g id="toteNumbers" font-family="monospace" font-size="20" fill="#FF0">
+      <text x="50" y="70">1. #3  1:23.4</text>
+      <text x="50" y="100">2. #7  1:23.6</text>
+      <text x="50" y="130">3. #1  1:24.1</text>
+    </g>
+    <!-- Cycling numbers -->
+    <g id="toteCycle" opacity="0">
+      <text x="50" y="70">1. #5  1:22.9</text>
+      <text x="50" y="100">2. #2  1:23.1</text>
+      <text x="50" y="130">3. #8  1:23.8</text>
+    </g>
+    <animate xlink:href="#toteNumbers" attributeName="opacity" values="1;0;1" dur="6s" repeatCount="indefinite"/>
+    <animate xlink:href="#toteCycle" attributeName="opacity" values="0;1;0" dur="6s" repeatCount="indefinite"/>
+  </g>
+
+  <!-- Horses -->
+  <!-- Horse 1: Bay, red silks -->
+  <g id="horse1" transform="translate(-200,480)">
+    <animateTransform attributeName="transform" type="translate" values="-200,480; 1400,480; -200,480" dur="14s" repeatCount="indefinite"/>
+    <!-- Body -->
+    <path d="M 0,0 L 80,-10 L 120,-20 L 140,-15 L 150,0 L 140,30 L 120,40 L 80,35 L 50,40 L 30,30 L 20,10 L 10,-5 Z" fill="url(#horseBay)"/>
+    <!-- Legs -->
+    <g id="h1legs">
+      <!-- Front left -->
+      <path d="M 30,30 L 30,70" stroke="#333" stroke-width="6" stroke-linecap="round">
+        <animateTransform attributeName="transform" type="rotate" values="-20,30,30; 30,30,30; -20,30,30" keyTimes="0;0.5;1" dur="0.7s" repeatCount="indefinite"/>
+      </path>
+      <!-- Front right -->
+      <path d="M 50,30 L 50,70" stroke="#333" stroke-width="6" stroke-linecap="round">
+        <animateTransform attributeName="transform" type="rotate" values="30,50,30; -20,50,30; 30,50,30" keyTimes="0;0.5;1" dur="0.7s" repeatCount="indefinite"/>
+      </path>
+      <!-- Hind left -->
+      <path d="M 110,30 L 110,70" stroke="#333" stroke-width="6" stroke-linecap="round">
+        <animateTransform attributeName="transform" type="rotate" values="30,110,30; -20,110,30; 30,110,30" keyTimes="0;0.5;1" dur="0.7s" repeatCount="indefinite"/>
+      </path>
+      <!-- Hind right -->
+      <path d="M 130,30 L 130,70" stroke="#333" stroke-width="6" stroke-linecap="round">
+        <animateTransform attributeName="transform" type="rotate" values="-20,130,30; 30,130,30; -20,130,30" keyTimes="0;0.5;1" dur="0.7s" repeatCount="indefinite"/>
+      </path>
+    </g>
+    <!-- Head & neck -->
+    <path d="M 10,-10 L 10,-50 L 40,-60 L 60,-50 L 70,-30 L 50,-10 Z" fill="url(#horseBay)"/>
+    <!-- Mane -->
+    <path d="M 10,-10 L 5,-20 L 15,-30 L 5,-40 L 20,-50" fill="none" stroke="#333" stroke-width="3" stroke-linecap="round">
+      <animateTransform attributeName="transform" type="rotate" values="-5,10,-10; 5,10,-10; -5,10,-10" dur="0.7s" repeatCount="indefinite"/>
+    </path>
+    <!-- Tail -->
+    <path d="M 0,10 L -20,30 L -10,50 L -25,70" fill="none" stroke="#333" stroke-width="4" stroke-linecap="round">
+      <animateTransform attributeName="transform" type="rotate" values="-10,0,10; 10,0,10; -10,0,10" dur="0.7s" repeatCount="indefinite"/>
+    </path>
+    <!-- Saddle -->
+    <rect x="50" y="-20" width="40" height="15" rx="3" fill="#8B4513" stroke="#5D2E0C" stroke-width="1"/>
+    <!-- Jockey -->
+    <g transform="translate(70,-40)">
+      <circle cx="0" cy="0" r="12" fill="#FFDDCC"/> <!-- head -->
+      <rect x="-10" y="12" width="20" height="25" fill="#FF0000"/> <!-- silk -->
+      <path d="M -10,12 L -20,0 L -10,-5" fill="#FF0000"/> <!-- arm -->
+      <path d="M 10,12 L 20,0 L 10,-5" fill="#FF0000"/> <!-- arm -->
+      <rect x="-6" y="37" width="12" height="15" fill="#FFF"/> <!-- pants -->
+      <circle cx="-15" cy="40" r="4" fill="#333"/> <!-- boot -->
+      <circle cx="15" cy="40" r="4" fill="#333"/>
+    </g>
+    <!-- Number -->
+    <text x="65" y="-8" text-anchor="middle" fill="#FFF" font-size="14" font-weight="bold" font-family="Arial">3</text>
+    <!-- Dust puffs -->
+    <g id="h1dust" fill="url(#dustGrad)" filter="url(#blur)">
+      <circle cx="20" cy="70" r="5" opacity="0">
+        <animate attributeName="opacity" values="0;0.6;0" dur="0.7s" repeatCount="indefinite"/>
+        <animate attributeName="r" values="3;15;3" dur="0.7s" repeatCount="indefinite"/>
+        <animateTransform attributeName="transform" type="translate" values="0,0; -10,-10; -20,-20" dur="0.7s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="60" cy="70" r="5" opacity="0">
+        <animate attributeName="opacity" values="0;0.6;0" dur="0.7s" repeatCount="indefinite" begin="0.175s"/>
+        <animate attributeName="r" values="3;15;3" dur="0.7s" repeatCount="indefinite" begin="0.175s"/>
+        <animateTransform attributeName="transform" type="translate" values="0,0; -10,-10; -20,-20" dur="0.7s" repeatCount="indefinite" begin="0.175s"/>
+      </circle>
+      <circle cx="100" cy="70" r="5" opacity="0">
+        <animate attributeName="opacity" values="0;0.6;0" dur="0.7s" repeatCount="indefinite" begin="0.35s"/>
+        <animate attributeName="r" values="3;15;3" dur="0.7s" repeatCount="indefinite" begin="0.35s"/>
+        <animateTransform attributeName="transform" type="translate" values="0,0; -10,-10; -20,-20" dur="0.7s" repeatCount="indefinite" begin="0.35s"/>
+      </circle>
+      <circle cx="140" cy="70" r="5" opacity="0">
+        <animate attributeName="opacity" values="0;0.6;0" dur="0.7s" repeatCount="indefinite" begin="0.525s"/>
+        <animate attributeName="r" values="3;15;3" dur="0.7s" repeatCount="indefinite" begin="0.525s"/>
+        <animateTransform attributeName="transform" type="translate" values="0,0; -10,-10; -20,-20" dur="0.7s" repeatCount="indefinite" begin="0.525s"/>
+      </circle>
+    </g>
+  </g>
+
+  <!-- Horse 2: Chestnut, blue silks -->
+  <g id="horse2" transform="translate(-200,540)">
+    <animateTransform attributeName="transform" type="translate" values="-200,540; 1400,540; -200,540" dur="13s" repeatCount="indefinite"/>
+    <path d="M 0,0 L 80,-10 L 120,-20 L 140,-15 L 150,0 L 140,30 L 120,40 L 80,35 L 50,40 L 30,30 L 20,10 L 10,-5 Z" fill="url(#horseChestnut)"/>
+    <g id="h2legs">
+      <path d="M 30,30 L 30,70" stroke="#333" stroke-width="6" stroke-linecap="round">
+        <animateTransform attributeName="transform" type="rotate" values="-20,30,30; 30,30,30; -20,30,30" keyTimes="0;0.5;1" dur="0.65s" repeatCount="indefinite"/>
+      </path>
+      <path d="M 50,30 L 50,70" stroke="#333" stroke-width="6" stroke-linecap="round">
+        <animateTransform attributeName="transform" type="rotate" values="30,50,30; -20,50,30; 30,50,30" keyTimes="0;0.5;1" dur="0.65s" repeatCount="indefinite"/>
+      </path>
+      <path d="M 110,30 L 110,70" stroke="#333" stroke-width="6" stroke-linecap="round">
+        <animateTransform attributeName="transform" type="rotate" values="30,110,30; -20,110,30; 30,110,30" keyTimes="0;0.5;1" dur="0.65s" repeatCount="indefinite"/>
+      </path>
+      <path d="M 130,30 L 130,70" stroke="#333" stroke-width="6" stroke-linecap="round">
+        <animateTransform attributeName="transform" type="rotate" values="-20,130,30; 30,130,30; -20,130,30" keyTimes="0;0.5;1" dur="0.65s" repeatCount="indefinite"/>
+      </path>
+    </g>
+    <path d="M 10,-10 L 10,-50 L 40,-60 L 60,-50 L 70,-30 L 50,-10 Z" fill="url(#horseChestnut)"/>
+    <path d="M 10,-10 L 5,-20 L 15,-30 L 5,-40 L 20,-50" fill="none" stroke="#5D2E0C" stroke-width="3" stroke-linecap="round">
+      <animateTransform attributeName="transform" type="rotate" values="-5,10,-10; 5,10,-10; -5,10,-10" dur="0.65s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 0,10 L -20,30 L -10,50 L -25,70" fill="none" stroke="#5D2E0C" stroke-width="4" stroke-linecap="round">
+      <animateTransform attributeName="transform" type="rotate" values="-10,0,10; 10,0,10; -10,0,10" dur="0.65s" repeatCount="indefinite"/>
+    </path>
+    <rect x="50" y="-20" width="40" height="15" rx="3" fill="#8B4513" stroke="#5D2E0C" stroke-width="1"/>
+    <g transform="translate(70,-40)">
+      <circle cx="0" cy="0" r="12" fill="#FFDDCC"/>
+      <rect x="-10" y="12" width="20" height="25" fill="#0066FF"/>
+      <path d="M -10,12 L -20,0 L -10,-5" fill="#0066FF"/>
+      <path d="M 10,12 L 20,0 L 10,-5" fill="#0066FF"/>
+      <rect x="-6" y="37" width="12" height="15" fill="#FFF"/>
+      <circle cx="-15" cy="40" r="4" fill="#333"/>
+      <circle cx="15" cy="40" r="4" fill="#333"/>
+    </g>
+    <text x="65" y="-8" text-anchor="middle" fill="#FFF" font-size="14" font-weight="bold" font-family="Arial">7</text>
+    <g id="h2dust" fill="url(#dustGrad)" filter="url(#blur)">
+      <circle cx="20" cy="70" r="5" opacity="0">
+        <animate attributeName="opacity" values="0;0.6;0" dur="0.65s" repeatCount="indefinite"/>
+        <animate attributeName="r" values="3;15;3" dur="0.65s" repeatCount="indefinite"/>
+        <animateTransform attributeName="transform" type="translate" values="0,0; -10,-10; -20,-20" dur="0.65s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="60" cy="70" r="5" opacity="0">
+        <animate attributeName="opacity" values="0;0.6;0" dur="0.65s" repeatCount="indefinite" begin="0.1625s"/>
+        <animate attributeName="r" values="3;15;3" dur="0.65s" repeatCount="indefinite" begin="0.1625s"/>
+        <animateTransform attributeName="transform" type="translate" values="0,0; -10,-10; -20,-20" dur="0.65s" repeatCount="indefinite" begin="0.1625s"/>
+      </circle>
+      <circle cx="100" cy="70" r="5" opacity="0">
+        <animate attributeName="opacity" values="0;0.6;0" dur="0.65s" repeatCount="indefinite" begin="0.325s"/>
+        <animate attributeName="r" values="3;15;3" dur="0.65s" repeatCount="indefinite" begin="0.325s"/>
+        <animateTransform attributeName="transform" type="translate" values="0,0; -10,-10; -20,-20" dur="0.65s" repeatCount="indefinite" begin="0.325s"/>
+      </circle>
+      <circle cx="140" cy="70" r="5" opacity="0">
+        <animate attributeName="opacity" values="0;0.6;0" dur="0.65s" repeatCount="indefinite" begin="0.4875s"/>
+        <animate attributeName="r" values="3;15;3" dur="0.65s" repeatCount="indefinite" begin="0.4875s"/>
+        <animateTransform attributeName="transform" type="translate" values="0,0; -10,-10; -20,-20" dur="0.65s" repeatCount="indefinite" begin="0.4875s"/>
+      </circle>
+    </g>
+  </g>
+
+  <!-- Horse 3: Black, yellow silks -->
+  <g id="horse3" transform="translate(-200,600)">
+    <animateTransform attributeName="transform" type="translate" values="-200,600; 1400,600; -200,600" dur="15s" repeatCount="indefinite"/>
+    <path d="M 0,0 L 80,-10 L 120,-20 L 140,-15 L 150,0 L 140,30 L 120,40 L 80,35 L 50,40 L 30,30 L 20,10 L 10,-5 Z" fill="url(#horseBlack)"/>
+    <g id="h3legs">
+      <path d="M 30,30 L 30,70" stroke="#333" stroke-width="6" stroke-linecap="round">
+        <animateTransform attributeName="transform" type="rotate" values="-20,30,30; 30,30,30; -20,30,30" keyTimes="0;0.5;1" dur="0.75s" repeatCount="indefinite"/>
+      </path>
+      <path d="M 50,30 L 50,70" stroke="#333" stroke-width="6" stroke-linecap="round">
+        <animateTransform attributeName="transform" type="rotate" values="30,50,30; -20,50,30; 30,50,30" keyTimes="0;0.5;1" dur="0.75s" repeatCount="indefinite"/>
+      </path>
+      <path d="M 110,30 L 110,70" stroke="#333" stroke-width="6" stroke-linecap="round">
+        <animateTransform attributeName="transform" type="rotate" values="30,110,30; -20,110,30; 30,110,30" keyTimes="0;0.5;1" dur="0.75s" repeatCount="indefinite"/>
+      </path>
+      <path d="M 130,30 L 130,70" stroke="#333" stroke-width="6" stroke-linecap="round">
+        <animateTransform attributeName="transform" type="rotate" values="-20,130,30; 30,130,30; -20,130,30" keyTimes="0;0.5;1" dur="0.75s" repeatCount="indefinite"/>
+      </path>
+    </g>
+    <path d="M 10,-10 L 10,-50 L 40,-60 L 60,-50 L 70,-30 L 50,-10 Z" fill="url(#horseBlack)"/>
+    <path d="M 10,-10 L 5,-20 L 15,-30 L 5,-40 L 20,-50" fill="none" stroke="#111" stroke-width="3" stroke-linecap="round">
+      <animateTransform attributeName="transform" type="rotate" values="-5,10,-10; 5,10,-10; -5,10,-10" dur="0.75s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 0,10 L -20,30 L -10,50 L -25,70" fill="none" stroke="#111" stroke-width="4" stroke-linecap="round">
+      <animateTransform attributeName="transform" type="rotate" values="-10,0,10; 10,0,10; -10,0,10" dur="0.75s" repeatCount="indefinite"/>
+    </path>
+    <rect x="50" y="-20" width="40" height="15" rx="3" fill="#8B4513" stroke="#5D2E0C" stroke-width="1"/>
+    <g transform="translate(70,-40)">
+      <circle cx="0" cy="0" r="12" fill="#FFDDCC"/>
+      <rect x="-10" y="12" width="20" height="25" fill="#FFCC00"/>
+      <path d="M -10,12 L -20,0 L -10,-5" fill="#FFCC00"/>
+      <path d="M 10,12 L 20,0 L 10,-5" fill="#FFCC00"/>
+      <rect x="-6" y="37" width="12" height="15" fill="#FFF"/>
+      <circle cx="-15" cy="40" r="4" fill="#333"/>
+      <circle cx="15" cy="40" r="4" fill="#333"/>
+    </g>
+    <text x="65" y="-8" text-anchor="middle" fill="#FFF" font-size="14" font-weight="bold" font-family="Arial">1</text>
+    <g id="h3dust" fill="url(#dustGrad)" filter="url(#blur)">
+      <circle cx="20" cy="70" r="5" opacity="0">
+        <animate attributeName="opacity" values="0;0.6;0" dur="0.75s" repeatCount="indefinite"/>
+        <animate attributeName="r" values="3;15;3" dur="0.75s" repeatCount="indefinite"/>
+        <animateTransform attributeName="transform" type="translate" values="0,0; -10,-10; -20,-20" dur="0.75s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="60" cy="70" r="5" opacity="0">
+        <animate attributeName="opacity" values="0;0.6;0" dur="0.75s" repeatCount="indefinite" begin="0.1875s"/>
+        <animate attributeName="r" values="3;15;3" dur="0.75s" repeatCount="indefinite" begin="0.1875s"/>
+        <animateTransform attributeName="transform" type="translate" values="0,0; -10,-10; -20,-20" dur="0.75s" repeatCount="indefinite" begin="0.1875s"/>
+      </circle>
+      <circle cx="100" cy="70" r="5" opacity="0">
+        <animate attributeName="opacity" values="0;0.6;0" dur="0.75s" repeatCount="indefinite" begin="0.375s"/>
+        <animate attributeName="r" values="3;15;3" dur="0.75s" repeatCount="indefinite" begin="0.375s"/>
+        <animateTransform attributeName="transform" type="translate" values="0,0; -10,-10; -20,-20" dur="0.75s" repeatCount="indefinite" begin="0.375s"/>
+      </circle>
+      <circle cx="140" cy="70" r="5" opacity="0">
+        <animate attributeName="opacity" values="0;0.6;0" dur="0.75s" repeatCount="indefinite" begin="0.5625s"/>
+        <animate attributeName="r" values="3;15;3" dur="0.75s" repeatCount="indefinite" begin="0.5625s"/>
+        <animateTransform attributeName="transform" type="translate" values="0,0; -10,-10; -20,-20" dur="0.75s" repeatCount="indefinite" begin="0.5625s"/>
+      </circle>
+    </g>
+  </g>
+
+  <!-- Horse 4: Gray, green silks -->
+  <g id="horse4" transform="translate(-200,660)">
+    <animateTransform attributeName="transform" type="translate" values="-200,660; 1400,660; -200,660" dur="12s" repeatCount="indefinite"/>
+    <path d="M 0,0 L 80,-10 L 120,-20 L 140,-15 L 150,0 L 140,30 L 120,40 L 80,35 L 50,40 L 30,30 L 20,10 L 10,-5 Z" fill="url(#horseGray)"/>
+    <g id="h4legs">
+      <path d="M 30,30 L 30,70" stroke="#333" stroke-width="6" stroke-linecap="round">
+        <animateTransform attributeName="transform" type="rotate" values="-20,30,30; 30,30,30; -20,30,30" keyTimes="0;0.5;1" dur="0.6s" repeatCount="indefinite"/>
+      </path>
+      <path d="M 50,30 L 50,70" stroke="#333" stroke-width="6" stroke-linecap="round">
+        <animateTransform attributeName="transform" type="rotate" values="30,50,30; -20,50,30; 30,50,30" keyTimes="0;0.5;1" dur="0.6s" repeatCount="indefinite"/>
+      </path>
+      <path d="M 110,30 L 110,70" stroke="#333" stroke-width="6" stroke-linecap="round">
+        <animateTransform attributeName="transform" type="rotate" values="30,110,30; -20,110,30; 30,110,30" keyTimes="0;0.5;1" dur="0.6s" repeatCount="indefinite"/>
+      </path>
+      <path d="M 130,30 L 130,70" stroke="#333" stroke-width="6" stroke-linecap="round">
+        <animateTransform attributeName="transform" type="rotate" values="-20,130,30; 30,130,30; -20,130,30" keyTimes="0;0.5;1" dur="0.6s" repeatCount="indefinite"/>
+      </path>
+    </g>
+    <path d="M 10,-10 L 10,-50 L 40,-60 L 60,-50 L 70,-30 L 50,-10 Z" fill="url(#horseGray)"/>
+    <path d="M 10,-10 L 5,-20 L 15,-30 L 5,-40 L 20,-50" fill="none" stroke="#555" stroke-width="3" stroke-linecap="round">
+      <animateTransform attributeName="transform" type="rotate" values="-5,10,-10; 5,10,-10; -5,10,-10" dur="0.6s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 0,10 L -20,30 L -10,50 L -25,70" fill="none" stroke="#555" stroke-width="4" stroke-linecap="round">
+      <animateTransform attributeName="transform" type="rotate" values="-10,0,10; 10,0,10; -10,0,10" dur="0.6s" repeatCount="indefinite"/>
+    </path>
+    <rect x="50" y="-20" width="40" height="15" rx="3" fill="#8B4513" stroke="#5D2E0C" stroke-width="1"/>
+    <g transform="translate(70,-40)">
+      <circle cx="0" cy="0" r="12" fill="#FFDDCC"/>
+      <rect x="-10" y="12" width="20" height="25" fill="#00CC33"/>
+      <path d="M -10,12 L -20,0 L -10,-5" fill="#00CC33"/>
+      <path d="M 10,12 L 20,0 L 10,-5" fill="#00CC33"/>
+      <rect x="-6" y="37" width="12" height="15" fill="#FFF"/>
+      <circle cx="-15" cy="40" r="4" fill="#333"/>
+      <circle cx="15" cy="40" r="4" fill="#333"/>
+    </g>
+    <text x="65" y="-8" text-anchor="middle" fill="#FFF" font-size="14" font-weight="bold" font-family="Arial">5</text>
+    <g id="h4dust" fill="url(#dustGrad)" filter="url(#blur)">
+      <circle cx="20" cy="70" r="5" opacity="0">
+        <animate attributeName="opacity" values="0;0.6;0" dur="0.6s" repeatCount="indefinite"/>
+        <animate attributeName="r" values="3;15;3" dur="0.6s" repeatCount="indefinite"/>
+        <animateTransform attributeName="transform" type="translate" values="0,0; -10,-10; -20,-20" dur="0.6s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="60" cy="70" r="5" opacity="0">
+        <animate attributeName="opacity" values="0;0.6;0" dur="0.6s" repeatCount="indefinite" begin="0.15s"/>
+        <animate attributeName="r" values="3;15;3" dur="0.6s" repeatCount="indefinite" begin="0.15s"/>
+        <animateTransform attributeName="transform" type="translate" values="0,0; -10,-10; -20,-20" dur="0.6s" repeatCount="indefinite" begin="0.15s"/>
+      </circle>
+      <circle cx="100" cy="70" r="5" opacity="0">
+        <animate attributeName="opacity" values="0;0.6;0" dur="0.6s" repeatCount="indefinite" begin="0.3s"/>
+        <animate attributeName="r" values="3;15;3" dur="0.6s" repeatCount="indefinite" begin="0.3s"/>
+        <animateTransform attributeName="transform" type="translate" values="0,0; -10,-10; -20,-20" dur="0.6s" repeatCount="indefinite" begin="0.3s"/>
+      </circle>
+      <circle cx="140" cy="70" r="5" opacity="0">
+        <animate attributeName="opacity" values="0;0.6;0" dur="0.6s" repeatCount="indefinite" begin="0.45s"/>
+        <animate attributeName="r" values="3;15;3" dur="0.6s" repeatCount="indefinite" begin="0.45s"/>
+        <animateTransform attributeName="transform" type="translate" values="0,0; -10,-10; -20,-20" dur="0.6s" repeatCount="indefinite" begin="0.45s"/>
+      </circle>
+    </g>
+  </g>
+
+  <!-- Additional animated flags on track side -->
+  <g id="trackFlags" fill="none" stroke-width="2" stroke-linecap="round">
+    <g transform="translate(200,440)">
+      <line x1="0" y1="0" x2="0" y2="-40" stroke="#888"/>
+      <path d="M 0,-40 L 30,-35 L 0,-30 Z" fill="#FF3333">
+        <animateTransform attributeName="transform" type="rotate" values="-15,0,-40; 15,0,-40; -15,0,-40" dur="1.8s" repeatCount="indefinite"/>
+      </path>
+    </g>
+    <g transform="translate(400,440)">
+      <line x1="0" y1="0" x2="0" y2="-40" stroke="#888"/>
+      <path d="M 0,-40 L 30,-35 L 0,-30 Z" fill="#3366FF">
+        <animateTransform attributeName="transform" type="rotate" values="-20,0,-40; 20,0,-40; -20,0,-40" dur="2s" repeatCount="indefinite"/>
+      </path>
+    </g>
+    <g transform="translate(600,440)">
+      <line x1="0" y1="0" x2="0" y2="-40" stroke="#888"/>
+      <path d="M 0,-40 L 30,-35 L 0,-30 Z" fill="#FFCC00">
+        <animateTransform attributeName="transform" type="rotate" values="-10,0,-40; 10,0,-40; -10,0,-40" dur="1.5s" repeatCount="indefinite"/>
+      </path>
+    </g>
+    <g transform="translate(800,440)">
+      <line x1="0" y1="0" x2="0" y2="-40" stroke="#888"/>
+      <path d="M 0,-40 L 30,-35 L 0,-30 Z" fill="#33CC33">
+        <animateTransform attributeName="transform" type="rotate" values="-25,0,-40; 25,0,-40; -25,0,-40" dur="1.7s" repeatCount="indefinite"/>
+      </path>
+    </g>
+  </g>
+</svg>

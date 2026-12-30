@@ -52,6 +52,8 @@ LLMs (including the judge) are contestants here, and they are also graded. To ke
 ./run.sh --retries 2                     # extra attempts on transient provider failures
 ./run.sh --no-progress-timeout 420       # kill a stalled agent after Ns without output/file changes (0=off)
 ./run.sh --quarantine-threshold 3        # skip pairs with N consecutive DNFs (0=off)
+./run.sh --exclude-models opencode/muse-ember-1.1-free
+./run.sh --no-unusable-filter            # run history-flagged unavailable models anyway
 ./run.sh --force                         # redo even if today's file exists
 
 New outputs are judged automatically at the end of every `./run.sh` and the ranking is refreshed; pass `--no-judge` to benchmark without judging.
@@ -76,6 +78,8 @@ Free endpoints drop connections, return 502/504 and stall mid-stream. The runner
 - **No-progress watchdog** (default 420s): a stalled agent — no text/tool call/completion in the log **and** no file activity in the workdir — is killed early and recorded as `timeout` with `error_type: no_progress`. The generous default exists because free models can think for 5+ minutes before emitting a token; a file written by a tool also counts as progress. Plain-text harness output counts too.
 - **Bounded retries** (default 2 extra attempts): transport errors, 502/504, stalls and silent failures are retried with exponential backoff (default 5s, 10s). The total run still fits inside `--timeout`; auth, quota, invalid-variant and config errors are terminal and are never retried.
 - **DNF quarantine** (default 3): a pair with 3 consecutive non-`ok` sidecars is skipped on later invocations instead of burning 15 minutes each time. Use `--force` or `--quarantine-threshold 0` to retry it anyway.
+- **Unusable-model filter** (on by default): `opencode models` sometimes advertises free ids that reject requests with a permanent region/not-found error, or agents that never emit a single text/tool event. Before running, `run.sh` skips any discovered model whose latest run on every attempted task is a DNF with such an error, or which stalls with no output on multiple tasks — with a printed reason. A later `ok` run clears the flag automatically, so it self-heals. Override with `--no-unusable-filter`, skip specific ids with `--exclude-models`, or force one with `--models` / `--pairs`.
+- **Visible-SVG check**: `validate_output.py` rasters the SVG in headless Chrome (when available) and requires a non-blank frame; a syntactically valid SVG that renders nothing is recorded as `invalid_svg` and retried rather than counted as `ok`.
 
 The sidecar records `attempts` and `retry_errors` for retried runs. Before every run the runner deletes the old SVG and meta for that date, so an interrupted rerun can never inherit a stale result. All three knobs can also be set via `BENCH_NO_PROGRESS_TIMEOUT`, `BENCH_RETRIES`, `BENCH_RETRY_DELAY`, `BENCH_ATTEMPT_TIMEOUT` and `DNF_QUARANTINE_THRESHOLD`.
 

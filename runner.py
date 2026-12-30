@@ -9,6 +9,7 @@ Subcommands:
   list                 show providers and harnesses (and whether they are enabled)
   discover             print one target per line: provider/model (or harness@provider/model)
   effort               print the effort that will actually be used for a target
+  unusable             print targets that history shows are unavailable/stalled
   run                  run one task for one target
   call                 one-shot text call (used by judge.py)
 """
@@ -304,6 +305,104 @@ def is_terminal_error(result):
         return True
     msg = str(result.get('error_message') or '').lower()
     return any(snippet in msg for snippet in TERMINAL_ERROR_TEXT)
+
+
+# ── Unusable-model detection ─────────────────────────────────────────────────
+# Some ids returned by `opencode models` cannot actually be used here: the
+# endpoint rejects them with a region error, or the agent never emits a single
+# text/tool event. Those models must be skipped at discovery rather than burning
+# the full wall-clock budget and adding 0-score DNF rows to the leaderboard.
+UNAVAILABLE_ERROR_TYPES = frozenset({'provider.not-found', 'provider.no-route'})
+UNAVAILABLE_ERROR_TEXT = (
+    'not available in your country',
+    'not available in your region',
+    'model not found',
+    'does not exist',
+    'unknown model',
+    'invalid model',
+    'unauthorized',
+    'access denied',
+    'permission denied',
+)
+
+
+def is_unavailable_error(error_type, error_message):
+    """True for a permanent availability failure, not a transient transport blip."""
+    kind = str(error_type or '').lower()
+    msg = str(error_message or '').lower()
+    # "Variant unavailable ...: high" is an effort rejection, handled by fallback.
+    if 'variant unavailable' in msg:
+        return False
+    if kind in UNAVAILABLE_ERROR_TYPES:
+        return True
+    if kind == 'provider.auth':
+        return any(snippet in msg for snippet in UNAVAILABLE_ERROR_TEXT)
+    return False
+
+
+def is_stalled_run(rec):
+    """True when the agent never emitted text, a tool call, or a completion."""
+    if rec.get('error_type') == 'no_progress':
+        return True
+    for err in rec.get('retry_errors') or []:
+        if isinstance(err, dict) and err.get('error_type') == 'no_progress':
+            return True
+    if rec.get('result_status') != 'timeout' or not rec.get('timed_out'):
+        return False
+    # A hung OpenCode session emits only `step_start` events (no text, no
+    # tokens) until the watchdog kills it after the full wall-clock budget.
+    return int(rec.get('events') or 0) <= 1 and not rec.get('tokens')
+
+
+def find_unusable_models(results_dir=None):
+    """Return {target: reason} for models with no usable output in recent history.
+
+    A model is flagged only when its latest run for every attempted task is a
+    DNF *and* it shows either a permanent availability error or a no-output
+    stall on at least two distinct tasks. A later `ok` run clears the flag, so
+    the filter self-heals when a provider fixes the model or the region.
+    """
+    results_dir = results_dir or os.path.join(ROOT, 'results')
+    by_model = {}
+    for path in sorted(glob.glob(os.path.join(results_dir, '*', '*__*.json'))):
+        base = os.path.basename(path)
+        if base.startswith('summary-'):
+            continue
+        try:
+            with open(path, encoding='utf-8') as fh:
+                rec = json.load(fh)
+        except (OSError, json.JSONDecodeError):
+            continue
+        model = rec.get('model')
+        if not model or not rec.get('result_status'):
+            continue
+        by_model.setdefault(model, []).append((str(rec.get('date_utc') or ''), base, rec))
+
+    unusable = {}
+    for model, rows in sorted(by_model.items()):
+        rows.sort(key=lambda r: (r[0], r[1]))
+        latest_by_task = {}
+        for date, base, rec in rows:
+            latest_by_task[str(rec.get('task') or base)] = rec
+        latest = list(latest_by_task.values())
+        if any(r.get('result_status') == 'ok' for r in latest):
+            continue
+        last_ok = max((r[0] for _, _, r in rows if r.get('result_status') == 'ok'), default='')
+        newest_fail = max((str(r.get('date_utc') or '') for r in latest), default='')
+        if last_ok and last_ok >= newest_fail:
+            continue
+
+        bad = [r for r in latest
+               if is_unavailable_error(r.get('error_type'), r.get('error_message'))]
+        if bad:
+            msg = str(bad[0].get('error_message') or bad[0].get('error_type') or 'unavailable')
+            unusable[model] = msg[:120]
+            continue
+
+        stalled = [r for r in latest if is_stalled_run(r)]
+        if len(stalled) >= 2 and len({r.get('task') for r in stalled}) >= 2:
+            unusable[model] = 'stalled with no output on multiple tasks'
+    return unusable
 
 
 def _kill_group(proc):
@@ -847,6 +946,16 @@ def cmd_effort(args):
     print(cfg.resolve_effort(t, args.requested))
 
 
+def cmd_unusable(args):
+    unusable = find_unusable_models()
+    if args.json:
+        print(json.dumps(unusable, indent=2, sort_keys=True))
+    else:
+        for model, reason in sorted(unusable.items()):
+            print(f'{model}\t{reason}')
+    return 0
+
+
 def cmd_run(args):
     cfg = Config()
     t = cfg.resolve(args.target)
@@ -1035,6 +1144,10 @@ def main(argv=None):
     p.add_argument('--target', required=True)
     p.add_argument('--requested')
     p.set_defaults(func=cmd_effort)
+
+    p = sub.add_parser('unusable', help='print targets known from history to be unavailable/stalled')
+    p.add_argument('--json', action='store_true')
+    p.set_defaults(func=cmd_unusable)
 
     p = sub.add_parser('run', help='run one task for one target')
     p.add_argument('--target', required=True)

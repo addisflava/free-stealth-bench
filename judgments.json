@@ -20,7 +20,7 @@
   "technical_validity"
  ],
  "judge_model": "opencode/nemotron-3.5-super-vl-free",
- "updated_utc": "2026-11-25T07:19:25+00:00",
+ "updated_utc": "2026-12-30T11:04:54+00:00",
  "meta": {
   "probe": {
    "candidate": "opencode/nemotron-3.5-super-vl-free",
@@ -30,8 +30,8 @@
   },
   "blind_note": "The judge sees only an anonymous \"Submission A\": task prompt, SVG source, objective source facts, and rendered frames. No model name, run id, date, path or sidecar identity is provided.",
   "judge_is_contestant_note": "The free judge model is also a contestant in this benchmark. Blind presentation mitigates but does not eliminate self-preference bias; the judge model is recorded per run and can be changed with --judge-model.",
-  "n_judged": 80,
-  "n_dnf": 46
+  "n_judged": 107,
+  "n_dnf": 64
  },
  "judgments": {
   "ca1cfa663cab89c7c2873d154a0239e72f80cf36bfde9bf893224bb820dceb71|v1|opencode/nemotron-3.5-super-vl-free|image": {
@@ -1290,6 +1290,321 @@
    "frames": 3,
    "render_ok": true,
    "judged_utc": "2026-11-25T07:19:25+00:00",
+   "input_mode": "image",
+   "judge_exit_code": 0,
+   "judge_errors": []
+  },
+  "7ad0156263e84f32905d362068d11fa0750fcc2664c9525bce198bd46f5b3360|v1|opencode/nemotron-3.5-super-vl-free|image": {
+   "scores": {
+    "output_quality": 4,
+    "instruction_following": 5,
+    "creativity": 4,
+    "animation_fidelity": 5,
+    "richness_detail": 5,
+    "composition_aesthetics": 4,
+    "technical_validity": 5
+   },
+   "reasons": {
+    "output_quality": "Competent, appealing cartoon-style race scene with recognizable horses, jockeys, grandstand and tote board. Gradient shading on coats and a layered background give depth; nothing is blank or broken, though the gallop gait is stylized rather than anatomically precise.",
+    "instruction_following": "Meets every hard requirement: one self-contained SVG, valid XML, 1200x800 viewBox, no external assets or JavaScript, sky with sun and clouds, turf track with rails and a checkered finish line, four distinct horse coats with numbered, differently-silkied jockeys, grandstand with crowd and flags, tote",
+    "creativity": "Inventive touches include a changing tote board, rotating sun rays, waving flags, a checkered finish post and per-horse number/silk palettes. The composition follows the brief closely rather than subverting it, so originality is solid but not groundbreaking.",
+    "animation_fidelity": "Motion genuinely works: all four horses translate horizontally across the track at different speeds toward the finish line across the loop, legs cycle through gallop poses, and extra elements (tote board odds, sun rays, clouds) animate continuously instead of bobbing in place.",
+    "richness_detail": "Dense scene: 626 elements, 13 gradients, four repeat patterns (crowd, checkers, rail posts, turf texture), a layered grandstand, shaded coats, flowing manes/tails and dust effects create clear depth and complexity.",
+    "composition_aesthetics": "Elevated side-angle framing balances the grandstand background against the foreground track, with the finish post anchoring the right side. Colors harmonize and the scene reads clearly, though the foreground track dominates the lower half somewhat."
+   },
+   "summary": "A rich, fully compliant animated horse-race SVG with genuinely translating horses, a changing tote board and layered detail across all six dimensions.",
+   "technical_validity": 5,
+   "technical_checks": {
+    "valid_xml": true,
+    "declared_svg": true,
+    "self_contained": true,
+    "rendered": true
+   },
+   "composite": 91.4,
+   "parse_ok": true,
+   "frames": 3,
+   "render_ok": true,
+   "judged_utc": "2026-11-25T08:36:14+00:00",
+   "input_mode": "image",
+   "judge_exit_code": 0,
+   "judge_errors": []
+  },
+  "2da4ec0e1f37d86ccddd4e7415c90d6226de761f7e5dc45cec22e344f5565a0f|v1|opencode/nemotron-3.5-super-vl-free|image": {
+   "scores": {
+    "output_quality": 3,
+    "instruction_following": 4,
+    "creativity": 3,
+    "animation_fidelity": 4,
+    "richness_detail": 3,
+    "composition_aesthetics": 3,
+    "technical_validity": 5
+   },
+   "reasons": {
+    "output_quality": "The scene is recognizable: sky, sun, clouds, lime track, grandstand, tote board, finish line and small horses are all present. But shapes are crude stick-like figures, colors are flat with no gradients or shading, and the #7CFC00 track is visually harsh, making it competent but unpolished.",
+    "instruction_following": "Meets every hard requirement: one standalone 1200x800 SVG, no external assets or scripts, valid XML. Sky/sun/clouds, track with rails and red finish line, grass, grandstand with roof/crowd/flags, tote board, photo-finish flash, and four-plus horses that genuinely translate toward the finish at diffe",
+    "creativity": "A conventional race-day scene with a few pleasant touches: staggered waving crowd dots, a resizing tote board, a flashing photo-finish beam, and dust puffs behind hooves. The composition and details are largely predictable rather than inventive.",
+    "animation_fidelity": "Motion genuinely works: horses translate horizontally across the track (confirmed across the three screenshots), legs cycle through gallop poses, dust puffs pop, clouds drift, crowd dots wave, flags wave, the tote board pulses and the finish flash pops. Nothing is merely bobbing in place.",
+    "richness_detail": "There are many small layered elements (crowd dots, dust puffs, rail posts, tote text, finish beam), but gradient_defs is zero, so everything is flat fill with no shading or depth. The scene is busy but visually thin.",
+    "composition_aesthetics": "Layout fills the landscape canvas with grandstand left, tote right, horses along the track. However the neon track clashes with the sky, details are tiny and cluttered, and there is little atmospheric depth or color harmony, giving a cramped, unrefined look."
+   },
+   "summary": "A compliant standalone animated race scene that satisfies all hard requirements with real horse translation, but flat colors, no gradients, and a harsh palette keep it from being polished or memorable.",
+   "technical_validity": 5,
+   "technical_checks": {
+    "valid_xml": true,
+    "declared_svg": true,
+    "self_contained": true,
+    "rendered": true
+   },
+   "composite": 72.4,
+   "parse_ok": true,
+   "frames": 3,
+   "render_ok": true,
+   "judged_utc": "2026-11-25T08:36:47+00:00",
+   "input_mode": "image",
+   "judge_exit_code": 0,
+   "judge_errors": []
+  },
+  "9b712ed6e2969fb898015a2023bbe6744e456232636e24d36a6dc787796f2446|v1|opencode/nemotron-3.5-super-vl-free|image": {
+   "scores": {
+    "output_quality": 4,
+    "instruction_following": 5,
+    "creativity": 4,
+    "animation_fidelity": 4,
+    "richness_detail": 5,
+    "composition_aesthetics": 4,
+    "technical_validity": 5
+   },
+   "reasons": {
+    "output_quality": "Charming, fully recognizable cartoon scene: sleepy sloth in hard hat and hi-vis vest in the cab, yellow tracked excavator with toothed bucket, dirt pile, cones, rocks, and caution stripe. Shapes are competent and appealing, if simple in style.",
+    "instruction_following": "One self-contained 1200x800 SVG, valid XML, no external assets or scripts, 34 animation elements (13 animate, 21 animateTransform). Every required item present: sky/sun/clouds, ground/dirt pile, construction details, excavator with tracks/rollers/cab/arm/bucket, sloth with mask, eye patches, half-cl",
+    "creativity": "Cute concept executed with charming touches: floating \"Zzz\" above the dozing sloth, exhaust puffs from the pipe, and a bird crossing the sky. The sleeping-operator gimmick is original, though the overall cartoon style is conventional.",
+    "animation_fidelity": "Motion genuinely works across the three frames: clouds drift, exhaust puffs appear and dissipate, the \"Zzz\" floats upward, and a bird crosses the sky in the final frame. The digging cycle is subtle; no static or vanishing elements.",
+    "richness_detail": "Richly layered scene with 15 gradient definitions, drop-shadow filter, radial sun glow, detailed tracks with rollers, shaded dirt pile with rocks, and dozens of paths/circles. Depth and detail are abundant throughout.",
+    "composition_aesthetics": "Well-balanced layout: excavator centered, sky above, ground below, caution stripe and cones left, dirt pile right. Harmonious yellow/orange/blue/brown palette; legible, framed, and visually polished without clutter."
+   },
+   "summary": "A charming, fully self-contained animated SVG of a sleepy sloth operating an excavator; meets every hard requirement with working multi-element animation and abundant detail.",
+   "technical_validity": 5,
+   "technical_checks": {
+    "valid_xml": true,
+    "declared_svg": true,
+    "self_contained": true,
+    "rendered": true
+   },
+   "composite": 89.0,
+   "parse_ok": true,
+   "frames": 3,
+   "render_ok": true,
+   "judged_utc": "2026-11-25T08:37:12+00:00",
+   "input_mode": "image",
+   "judge_exit_code": 0,
+   "judge_errors": []
+  },
+  "e03b6403e4e2fa07cb8e739338fde0f2daac86c599bba76840d42cc6017393f9|v1|opencode/nemotron-3.5-super-vl-free|image": {
+   "scores": {
+    "output_quality": 4,
+    "instruction_following": 5,
+    "creativity": 4,
+    "animation_fidelity": 4,
+    "richness_detail": 4,
+    "composition_aesthetics": 4,
+    "technical_validity": 5
+   },
+   "reasons": {
+    "output_quality": "Competent, charming cartoon of the requested subject: sloth in hard hat and vest operating a yellow excavator on a construction site. Shapes are recognizable \u2014 tracks, boom, bucket, dirt pile, cones, rocks, caution stripe, clouds, sun. Gradients give gentle depth; nothing blank or clipped.",
+    "instruction_following": "Meets every hard requirement: standalone SVG 1200x800, no external assets or scripts, valid XML. Includes sky/sun/clouds, warm ground, dirt pile, cones/rocks/caution stripe, tracked excavator with rollers, rotating body, cab/window/steering wheel, boom+stick, toothed bucket, sloth with mask/eye patc",
+    "creativity": "An unexpected and charming subject (sleepy sloth as excavator operator) with inventive touches: floating \"Zzz\", exhaust puffs, bird crossing the sky, rotating rollers, and a digging arm cycle. Fits the brief while feeling playful rather than generic.",
+    "animation_fidelity": "Motion genuinely works across the three frames: the bird translates across the sky, the boom/stick/bucket digs into and lifts from the dirt pile, the Zzz drifts upward while fading, rollers rotate, and the steering wheel turns. Elements animate in place rather than vanishing off-screen.",
+    "richness_detail": "Rich scene: seven gradients (sky, sun, ground, pile, yellow, vest, hard hat), layered dirt pile texture lines, multiple cloud/sun layers, construction props, cab window with steering wheel, exhaust puffs, and Zzz text. Well-layered with foreground/midground/sky depth.",
+    "composition_aesthetics": "Balanced layout: excavator right-of-center, dirt pile center-left, sun upper right, clouds distributed. Harmonious warm palette (yellows, oranges, browns against blue sky) with good legibility and polished cartoon framing."
+   },
+   "summary": "A charming, complete animated sloth-excavator scene that satisfies all hard requirements with working multi-element animation and solid visual polish.",
+   "technical_validity": 5,
+   "technical_checks": {
+    "valid_xml": true,
+    "declared_svg": true,
+    "self_contained": true,
+    "rendered": true
+   },
+   "composite": 87.0,
+   "parse_ok": true,
+   "frames": 3,
+   "render_ok": true,
+   "judged_utc": "2026-11-25T08:38:10+00:00",
+   "input_mode": "image",
+   "judge_exit_code": 0,
+   "judge_errors": []
+  },
+  "6aea72c5c8ca9eebc74da8586f16b1dbf1e3edc78422426b0fb31f095c780f7a|v1|opencode/nemotron-3.5-super-vl-free|image": {
+   "scores": {
+    "output_quality": 4,
+    "instruction_following": 5,
+    "creativity": 4,
+    "animation_fidelity": 5,
+    "richness_detail": 5,
+    "composition_aesthetics": 4,
+    "technical_validity": 5
+   },
+   "reasons": {
+    "output_quality": "Competent, recognizable horse-race illustration: four coat-coloured horses, jockeys, grandstand, tote board, sun, clouds, rails and track markings all clearly rendered. Stylized but appealing; nothing blank or malformed, though detail is modest rather than exquisite.",
+    "instruction_following": "Satisfies every hard requirement: standalone 1200x800 viewBox SVG, valid XML, no external assets or scripts, sky/sun/clouds, turf track with rails/finish line, grass, four distinct horse coats and jockey silks, saddles/numbers, galloping poses, grandstand with crowd/roof/flags, tote board, and horse",
+    "creativity": "Familiar race-day theme with charming, fitting touches: per-flag wave rates, changing tote-board times, a popping photo-finish flash, drifting clouds, and colourful silks. Solid and inventive within the brief, though not groundbreaking.",
+    "animation_fidelity": "Motion genuinely works: the three frames show horses translating left-to-right at different speeds toward the finish, legs cycling through gallop poses, dust puffing, manes/tails flowing, flags waving at varied rates, tote board updating, and a flash popping.",
+    "richness_detail": "Richly layered: ten gradients, a blur filter, crowd dots, grandstand structure and roof, tote board with numbers, rails, track markings, four horse gradients, silks, dust puffs, and a sun gradient. Dense but coherent depth.",
+    "composition_aesthetics": "Balanced landscape framing: grandstand and tote board anchor the right and top-left, sun top-right, action reads left-to-right along the track. Colours harmonize and the scene stays legible despite many elements."
+   },
+   "summary": "A complete, self-contained animated horse-race SVG that meets all hard requirements with convincing horizontal motion and rich, layered detail.",
+   "technical_validity": 5,
+   "technical_checks": {
+    "valid_xml": true,
+    "declared_svg": true,
+    "self_contained": true,
+    "rendered": true
+   },
+   "composite": 91.4,
+   "parse_ok": true,
+   "frames": 3,
+   "render_ok": true,
+   "judged_utc": "2026-11-25T09:16:00+00:00",
+   "input_mode": "image",
+   "judge_exit_code": 0,
+   "judge_errors": []
+  },
+  "20de1a49bb4f24bbb6eb771b3c8294e3abb56975afabce7d329b720252692cf7|v1|opencode/nemotron-3.5-super-vl-free|image": {
+   "scores": {
+    "output_quality": 2,
+    "instruction_following": 2,
+    "creativity": 3,
+    "animation_fidelity": 2,
+    "richness_detail": 3,
+    "composition_aesthetics": 3,
+    "technical_validity": 5
+   },
+   "reasons": {
+    "output_quality": "Renders a clean top-down track with sky, sun, drifting clouds, grandstand and tote board, but it is not the requested elevated side-view horse race; horses are tiny/absent and the galloping subject is missing.",
+    "instruction_following": "Canvas, no external assets, sky/track/grandstand/tote board/finish beam all present. Fails hard requirements: needs four+ distinct side-view galloping horses translating across the track with leg cycles, dust, flowing manes/tails \u2014 not delivered.",
+    "creativity": "Charming details like the \"102 WINNER\" tote board, pulsing photo-finish beam and drifting clouds show imagination, but the scene remains a schematic track diagram rather than an inventive race illustration.",
+    "animation_fidelity": "Clouds drift and the finish beam pulses correctly, but the mandatory motion \u2014 horses translating across a side-view track at different speeds with galloping leg cycles \u2014 is effectively absent.",
+    "richness_detail": "Gradients, layered crowd dots, multiple clouds and a patterned finish line add depth, but the track is mostly empty and lacks the detailed horses, jockeys, silks and dust required.",
+    "composition_aesthetics": "Balanced oval track layout with harmonious green/brown/blue colors, but the wrong viewpoint and missing subject leave the composition empty and off-brief."
+   },
+   "summary": "The file is valid and atmospheric, but it depicts a schematic top-down track rather than the required side-view four-horse gallop, failing the core subject and motion requirements.",
+   "technical_validity": 5,
+   "technical_checks": {
+    "valid_xml": true,
+    "declared_svg": true,
+    "self_contained": true,
+    "rendered": true
+   },
+   "composite": 55.2,
+   "parse_ok": true,
+   "frames": 3,
+   "render_ok": true,
+   "judged_utc": "2026-11-25T09:16:58+00:00",
+   "input_mode": "image",
+   "judge_exit_code": 0,
+   "judge_errors": []
+  },
+  "6aec6ff3688b25315358f094122cf9432c0f8d9b4c660b1d2932bc6054342d3d|v1|opencode/nemotron-3.5-super-vl-free|image": {
+   "scores": {
+    "output_quality": 4,
+    "instruction_following": 4,
+    "creativity": 4,
+    "animation_fidelity": 4,
+    "richness_detail": 4,
+    "composition_aesthetics": 4,
+    "technical_validity": 5
+   },
+   "reasons": {
+    "output_quality": "Competent, appealing cartoon: sloth in hard hat, excavator cab/window/steering wheel, two-part arm with toothed bucket, tracks with rollers all recognizable. Flaws: excavator is brown/tan, not yellow; sloth and vest are pink rather than natural/high-vis.",
+    "instruction_following": "Single valid standalone SVG, 1200x800 viewBox, no external assets, 16 animation elements (>=4), all required subject elements present. Deviates on specified colors: excavator should be yellow (is brown), vest should be high-visibility (is pink).",
+    "creativity": "Charming concept--a sleepy sloth operating an excavator--with inventive touches: floating/fading \"Zzz\", bird crossing the sky, pulsing sun, drifting clouds, half-closed sleepy eyes and claws on the steering wheel.",
+    "animation_fidelity": "Motion genuinely works across the loop: digging cycle cycles between frames, Zzz floats upward and fades, bird crosses the sky, clouds drift, sun pulses. Bird snaps back on repeat (typical SMIL); steering-wheel rotation is not independently verifiable from the frames.",
+    "richness_detail": "Seven gradients plus layered ground, dirt pile, cones, rocks, and caution stripe; multi-part excavator (tracks, rollers, cab, window, steering wheel, boom, stick, toothed bucket) and a detailed sloth face. Solid depth, not extraordinary.",
+    "composition_aesthetics": "Balanced landscape framing with sky, ground and excavator well placed; legible and coherent. Minor disharmony from the pink sloth/vest and brown excavator, but overall polished."
+   },
+   "summary": "A charming, well-animated sleepy-sloth excavator scene that meets nearly all structural requirements, held back mainly by the brown (not yellow) excavator and pink (not high-visibility) vest.",
+   "technical_validity": 5,
+   "technical_checks": {
+    "valid_xml": true,
+    "declared_svg": true,
+    "self_contained": true,
+    "rendered": true
+   },
+   "composite": 83.0,
+   "parse_ok": true,
+   "frames": 3,
+   "render_ok": true,
+   "judged_utc": "2026-11-25T09:17:57+00:00",
+   "input_mode": "image",
+   "judge_exit_code": 0,
+   "judge_errors": []
+  },
+  "49f3baee8216c649627772b0b1fa8f48db87033a2e77520b029fa7afd30f3af4|v1|opencode/nemotron-3.5-super-vl-free|image": {
+   "scores": {
+    "output_quality": 4,
+    "instruction_following": 5,
+    "creativity": 4,
+    "animation_fidelity": 5,
+    "richness_detail": 5,
+    "composition_aesthetics": 4,
+    "technical_validity": 5
+   },
+   "reasons": {
+    "output_quality": "Recognizable, appealing race scene: four distinct horses with jockeys, grandstand, tote board, sun and clouds are clearly rendered. Stylized shapes and flat crowd dots keep it from being polished, but nothing is blank, clipped or visually confusing.",
+    "instruction_following": "Meets every hard requirement: standalone 1200x800 SVG, no external assets or scripts, sky/sun/clouds, turf track with rails, markings and finish line, grass beyond rail, four horses in distinct coats and silks with saddles/numbers and galloping poses, grandstand with crowd dots, roof and flags, tote",
+    "creativity": "Inventive touches: changing tote-board odds, photo-finish camera beam, rotating sun rays, parallax drifting clouds, hooves kicking dust, and a vignette. Treated literally but with lively, charming detail.",
+    "animation_fidelity": "Motion genuinely works: horses translate left to right across the track at different speeds toward the finish, legs cycle through gallop poses, dust puffs behind hooves, tote numbers change, clouds drift and sun rays rotate across the frames.",
+    "richness_detail": "Densely layered scene with 14 gradients (sky, sun, grass, track, coats, shadow, stand, roof), checkered finish pattern, grandstand crowd dots, flags, tote board, sun rays and dust \u2014 strong foreground, midground and background depth.",
+    "composition_aesthetics": "Elevated side angle reads clearly; grandstand anchors the left, finish line focuses the right, sun balances top-right. Colours harmonize (red roof, green grass, tan track, blue sky); balanced though slightly busy near the stand."
+   },
+   "summary": "Submission A delivers a complete, lively animated horse race meeting all requirements, with horses that genuinely translate across the track and rich, polished motion throughout.",
+   "technical_validity": 5,
+   "technical_checks": {
+    "valid_xml": true,
+    "declared_svg": true,
+    "self_contained": true,
+    "rendered": true
+   },
+   "composite": 91.4,
+   "parse_ok": true,
+   "frames": 3,
+   "render_ok": true,
+   "judged_utc": "2026-11-26T20:49:13+00:00",
+   "input_mode": "image",
+   "judge_exit_code": 0,
+   "judge_errors": []
+  },
+  "68fb05337665fd2d3d062f06d847234b7351f8b7d50c073faac1b30dc0fbab95|v1|opencode/nemotron-3.5-super-vl-free|image": {
+   "scores": {
+    "output_quality": 4,
+    "instruction_following": 5,
+    "creativity": 4,
+    "animation_fidelity": 5,
+    "richness_detail": 4,
+    "composition_aesthetics": 4,
+    "technical_validity": 5
+   },
+   "reasons": {
+    "output_quality": "Clean, charming cartoon rendering; the sloth, excavator, sun, clouds, dirt pile, cones and caution stripe are all recognizable and well drawn. Layered shading and gradients give depth, with no blank, clipped or malformed areas.",
+    "instruction_following": "Every hard requirement is met: one self-contained standalone SVG with a 1200x800 viewBox, no external assets or JavaScript, valid XML, the full subject (sleepy sloth in hard hat and vest operating a tracked excavator on a construction site), and well over four continuously animated elements via SMIL",
+    "creativity": "Inventive charming touches: a sleepy sloth with floating \"Zzz\"s, a smiling sun, a bird crossing the sky, rising exhaust puffs, and a drifting-to-sleep progression. It fits the brief with personality rather than feeling generic.",
+    "animation_fidelity": "Motion genuinely works across the loop: the boom/stick/bucket digs and lifts into the dirt mound, clouds translate across the sky, Zzz float upward and fade, exhaust puffs rise, and the sloth grows sleepier\u2014verified across all three frames.",
+    "richness_detail": "Layered scene with two hill ranges, ground and sky gradients, sun glow, dirt pile, rocks, cones, caution stripe, shaded excavator (tracks, rollers, glass cab) and detailed sloth; 24 gradients and many layered shapes give real depth.",
+    "composition_aesthetics": "Balanced landscape layout with sky/ground/hills layering and the excavator centered for clear focus. The warm yellow/blue palette harmonizes, the sloth is legible in the cab, and the bottom vignette adds polish without clutter."
+   },
+   "summary": "A charming, complete animated construction-site SVG that meets every hard requirement; the motion genuinely works (digging arm, drifting clouds, floating Zzz, exhaust puffs) with rich layering and warm colors, solid though not transcendent.",
+   "technical_validity": 5,
+   "technical_checks": {
+    "valid_xml": true,
+    "declared_svg": true,
+    "self_contained": true,
+    "rendered": true
+   },
+   "composite": 89.4,
+   "parse_ok": true,
+   "frames": 3,
+   "render_ok": true,
+   "judged_utc": "2026-11-26T20:49:58+00:00",
    "input_mode": "image",
    "judge_exit_code": 0,
    "judge_errors": []
@@ -4489,6 +4804,1050 @@
    "judge_model": null,
    "parse_ok": true,
    "cache_key": null
+  },
+  "horse-racing__openrouter_baidu_ernie-5.5-flash-preview_free__default__2026-11-25": {
+   "judged": true,
+   "composite": 91.4,
+   "task": "horse-racing",
+   "model": "openrouter/baidu/ernie-5.5-flash-preview:free",
+   "provider": "openrouter",
+   "harness": "openai",
+   "target": "openrouter/baidu/ernie-5.5-flash-preview:free",
+   "date_utc": "2026-11-25T07:33:59Z",
+   "result_status": "ok",
+   "dnf": false,
+   "svg_sha256": "7ad0156263e84f32905d362068d11fa0750fcc2664c9525bce198bd46f5b3360",
+   "cache_key": "7ad0156263e84f32905d362068d11fa0750fcc2664c9525bce198bd46f5b3360|v1|opencode/nemotron-3.5-super-vl-free|image",
+   "scores": {
+    "output_quality": 4,
+    "instruction_following": 5,
+    "creativity": 4,
+    "animation_fidelity": 5,
+    "richness_detail": 5,
+    "composition_aesthetics": 4,
+    "technical_validity": 5
+   },
+   "reasons": {
+    "output_quality": "Competent, appealing cartoon-style race scene with recognizable horses, jockeys, grandstand and tote board. Gradient shading on coats and a layered background give depth; nothing is blank or broken, though the gallop gait is stylized rather than anatomically precise.",
+    "instruction_following": "Meets every hard requirement: one self-contained SVG, valid XML, 1200x800 viewBox, no external assets or JavaScript, sky with sun and clouds, turf track with rails and a checkered finish line, four distinct horse coats with numbered, differently-silkied jockeys, grandstand with crowd and flags, tote",
+    "creativity": "Inventive touches include a changing tote board, rotating sun rays, waving flags, a checkered finish post and per-horse number/silk palettes. The composition follows the brief closely rather than subverting it, so originality is solid but not groundbreaking.",
+    "animation_fidelity": "Motion genuinely works: all four horses translate horizontally across the track at different speeds toward the finish line across the loop, legs cycle through gallop poses, and extra elements (tote board odds, sun rays, clouds) animate continuously instead of bobbing in place.",
+    "richness_detail": "Dense scene: 626 elements, 13 gradients, four repeat patterns (crowd, checkers, rail posts, turf texture), a layered grandstand, shaded coats, flowing manes/tails and dust effects create clear depth and complexity.",
+    "composition_aesthetics": "Elevated side-angle framing balances the grandstand background against the foreground track, with the finish post anchoring the right side. Colors harmonize and the scene reads clearly, though the foreground track dominates the lower half somewhat."
+   },
+   "technical_validity": 5,
+   "technical_checks": {
+    "valid_xml": true,
+    "declared_svg": true,
+    "self_contained": true,
+    "rendered": true
+   },
+   "input_mode": "image",
+   "judge_model": "opencode/nemotron-3.5-super-vl-free",
+   "parse_ok": true,
+   "frames": 3,
+   "render_ok": true,
+   "parse_note": ""
+  },
+  "horse-racing__openrouter_dots-studio_dots-3-note-preview_free__default__2026-11-25": {
+   "judged": true,
+   "composite": 0.0,
+   "task": "horse-racing",
+   "model": "openrouter/dots-studio/dots-3-note-preview:free",
+   "provider": "openrouter",
+   "harness": "openai",
+   "target": "openrouter/dots-studio/dots-3-note-preview:free",
+   "date_utc": "2026-11-25T07:34:59Z",
+   "result_status": "no_output",
+   "dnf": true,
+   "svg_sha256": null,
+   "scores": {
+    "output_quality": 0,
+    "instruction_following": 0,
+    "creativity": 0,
+    "animation_fidelity": 0,
+    "richness_detail": 0,
+    "composition_aesthetics": 0,
+    "technical_validity": 0
+   },
+   "reasons": {
+    "output_quality": "",
+    "instruction_following": "",
+    "creativity": "",
+    "animation_fidelity": "",
+    "richness_detail": "",
+    "composition_aesthetics": ""
+   },
+   "technical_validity": 0,
+   "technical_checks": {},
+   "input_mode": "none",
+   "judge_model": null,
+   "parse_ok": true,
+   "cache_key": null
+  },
+  "horse-racing__openrouter_google_gemma-4-26b-a4b-it_free__default__2026-11-25": {
+   "judged": true,
+   "composite": 0.0,
+   "task": "horse-racing",
+   "model": "openrouter/google/gemma-4-26b-a4b-it:free",
+   "provider": "openrouter",
+   "harness": "openai",
+   "target": "openrouter/google/gemma-4-26b-a4b-it:free",
+   "date_utc": "2026-11-25T07:36:37Z",
+   "result_status": "no_output",
+   "dnf": true,
+   "svg_sha256": null,
+   "scores": {
+    "output_quality": 0,
+    "instruction_following": 0,
+    "creativity": 0,
+    "animation_fidelity": 0,
+    "richness_detail": 0,
+    "composition_aesthetics": 0,
+    "technical_validity": 0
+   },
+   "reasons": {
+    "output_quality": "",
+    "instruction_following": "",
+    "creativity": "",
+    "animation_fidelity": "",
+    "richness_detail": "",
+    "composition_aesthetics": ""
+   },
+   "technical_validity": 0,
+   "technical_checks": {},
+   "input_mode": "none",
+   "judge_model": null,
+   "parse_ok": true,
+   "cache_key": null
+  },
+  "horse-racing__openrouter_google_gemma-4-31b-it_free__default__2026-11-25": {
+   "judged": true,
+   "composite": 0.0,
+   "task": "horse-racing",
+   "model": "openrouter/google/gemma-4-31b-it:free",
+   "provider": "openrouter",
+   "harness": "openai",
+   "target": "openrouter/google/gemma-4-31b-it:free",
+   "date_utc": "2026-11-25T07:37:33Z",
+   "result_status": "no_output",
+   "dnf": true,
+   "svg_sha256": null,
+   "scores": {
+    "output_quality": 0,
+    "instruction_following": 0,
+    "creativity": 0,
+    "animation_fidelity": 0,
+    "richness_detail": 0,
+    "composition_aesthetics": 0,
+    "technical_validity": 0
+   },
+   "reasons": {
+    "output_quality": "",
+    "instruction_following": "",
+    "creativity": "",
+    "animation_fidelity": "",
+    "richness_detail": "",
+    "composition_aesthetics": ""
+   },
+   "technical_validity": 0,
+   "technical_checks": {},
+   "input_mode": "none",
+   "judge_model": null,
+   "parse_ok": true,
+   "cache_key": null
+  },
+  "horse-racing__openrouter_inclusionai_ling-3.2-flash_free__default__2026-11-25": {
+   "judged": true,
+   "composite": 0.0,
+   "task": "horse-racing",
+   "model": "openrouter/inclusionai/ling-3.2-flash:free",
+   "provider": "openrouter",
+   "harness": "openai",
+   "target": "openrouter/inclusionai/ling-3.2-flash:free",
+   "date_utc": "2026-11-25T07:38:33Z",
+   "result_status": "no_output",
+   "dnf": true,
+   "svg_sha256": null,
+   "scores": {
+    "output_quality": 0,
+    "instruction_following": 0,
+    "creativity": 0,
+    "animation_fidelity": 0,
+    "richness_detail": 0,
+    "composition_aesthetics": 0,
+    "technical_validity": 0
+   },
+   "reasons": {
+    "output_quality": "",
+    "instruction_following": "",
+    "creativity": "",
+    "animation_fidelity": "",
+    "richness_detail": "",
+    "composition_aesthetics": ""
+   },
+   "technical_validity": 0,
+   "technical_checks": {},
+   "input_mode": "none",
+   "judge_model": null,
+   "parse_ok": true,
+   "cache_key": null
+  },
+  "horse-racing__openrouter_liquid_lfm-3-1.7b_free__default__2026-11-25": {
+   "judged": true,
+   "composite": 0.0,
+   "task": "horse-racing",
+   "model": "openrouter/liquid/lfm-3-1.7b:free",
+   "provider": "openrouter",
+   "harness": "openai",
+   "target": "openrouter/liquid/lfm-3-1.7b:free",
+   "date_utc": "2026-11-25T08:40:07Z",
+   "result_status": "no_output",
+   "dnf": true,
+   "svg_sha256": null,
+   "scores": {
+    "output_quality": 0,
+    "instruction_following": 0,
+    "creativity": 0,
+    "animation_fidelity": 0,
+    "richness_detail": 0,
+    "composition_aesthetics": 0,
+    "technical_validity": 0
+   },
+   "reasons": {
+    "output_quality": "",
+    "instruction_following": "",
+    "creativity": "",
+    "animation_fidelity": "",
+    "richness_detail": "",
+    "composition_aesthetics": ""
+   },
+   "technical_validity": 0,
+   "technical_checks": {},
+   "input_mode": "none",
+   "judge_model": null,
+   "parse_ok": true,
+   "cache_key": null
+  },
+  "horse-racing__openrouter_nvidia_nemotron-3-nano-omni-30b-a3b-reasoning_free__default__2026-11-25": {
+   "judged": true,
+   "composite": 72.4,
+   "task": "horse-racing",
+   "model": "openrouter/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+   "provider": "openrouter",
+   "harness": "openai",
+   "target": "openrouter/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+   "date_utc": "2026-11-25T07:43:58Z",
+   "result_status": "ok",
+   "dnf": false,
+   "svg_sha256": "2da4ec0e1f37d86ccddd4e7415c90d6226de761f7e5dc45cec22e344f5565a0f",
+   "cache_key": "2da4ec0e1f37d86ccddd4e7415c90d6226de761f7e5dc45cec22e344f5565a0f|v1|opencode/nemotron-3.5-super-vl-free|image",
+   "scores": {
+    "output_quality": 3,
+    "instruction_following": 4,
+    "creativity": 3,
+    "animation_fidelity": 4,
+    "richness_detail": 3,
+    "composition_aesthetics": 3,
+    "technical_validity": 5
+   },
+   "reasons": {
+    "output_quality": "The scene is recognizable: sky, sun, clouds, lime track, grandstand, tote board, finish line and small horses are all present. But shapes are crude stick-like figures, colors are flat with no gradients or shading, and the #7CFC00 track is visually harsh, making it competent but unpolished.",
+    "instruction_following": "Meets every hard requirement: one standalone 1200x800 SVG, no external assets or scripts, valid XML. Sky/sun/clouds, track with rails and red finish line, grass, grandstand with roof/crowd/flags, tote board, photo-finish flash, and four-plus horses that genuinely translate toward the finish at diffe",
+    "creativity": "A conventional race-day scene with a few pleasant touches: staggered waving crowd dots, a resizing tote board, a flashing photo-finish beam, and dust puffs behind hooves. The composition and details are largely predictable rather than inventive.",
+    "animation_fidelity": "Motion genuinely works: horses translate horizontally across the track (confirmed across the three screenshots), legs cycle through gallop poses, dust puffs pop, clouds drift, crowd dots wave, flags wave, the tote board pulses and the finish flash pops. Nothing is merely bobbing in place.",
+    "richness_detail": "There are many small layered elements (crowd dots, dust puffs, rail posts, tote text, finish beam), but gradient_defs is zero, so everything is flat fill with no shading or depth. The scene is busy but visually thin.",
+    "composition_aesthetics": "Layout fills the landscape canvas with grandstand left, tote right, horses along the track. However the neon track clashes with the sky, details are tiny and cluttered, and there is little atmospheric depth or color harmony, giving a cramped, unrefined look."
+   },
+   "technical_validity": 5,
+   "technical_checks": {
+    "valid_xml": true,
+    "declared_svg": true,
+    "self_contained": true,
+    "rendered": true
+   },
+   "input_mode": "image",
+   "judge_model": "opencode/nemotron-3.5-super-vl-free",
+   "parse_ok": true,
+   "frames": 3,
+   "render_ok": true,
+   "parse_note": ""
+  },
+  "horse-racing__openrouter_nvidia_nemotron-3-ultra-550b-a55b_free__default__2026-11-25": {
+   "judged": true,
+   "composite": 91.4,
+   "task": "horse-racing",
+   "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+   "provider": "openrouter",
+   "harness": "openai",
+   "target": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+   "date_utc": "2026-11-25T08:46:08Z",
+   "result_status": "ok",
+   "dnf": false,
+   "svg_sha256": "6aea72c5c8ca9eebc74da8586f16b1dbf1e3edc78422426b0fb31f095c780f7a",
+   "scores": {
+    "output_quality": 4,
+    "instruction_following": 5,
+    "creativity": 4,
+    "animation_fidelity": 5,
+    "richness_detail": 5,
+    "composition_aesthetics": 4,
+    "technical_validity": 5
+   },
+   "reasons": {
+    "output_quality": "Competent, recognizable horse-race illustration: four coat-coloured horses, jockeys, grandstand, tote board, sun, clouds, rails and track markings all clearly rendered. Stylized but appealing; nothing blank or malformed, though detail is modest rather than exquisite.",
+    "instruction_following": "Satisfies every hard requirement: standalone 1200x800 viewBox SVG, valid XML, no external assets or scripts, sky/sun/clouds, turf track with rails/finish line, grass, four distinct horse coats and jockey silks, saddles/numbers, galloping poses, grandstand with crowd/roof/flags, tote board, and horse",
+    "creativity": "Familiar race-day theme with charming, fitting touches: per-flag wave rates, changing tote-board times, a popping photo-finish flash, drifting clouds, and colourful silks. Solid and inventive within the brief, though not groundbreaking.",
+    "animation_fidelity": "Motion genuinely works: the three frames show horses translating left-to-right at different speeds toward the finish, legs cycling through gallop poses, dust puffing, manes/tails flowing, flags waving at varied rates, tote board updating, and a flash popping.",
+    "richness_detail": "Richly layered: ten gradients, a blur filter, crowd dots, grandstand structure and roof, tote board with numbers, rails, track markings, four horse gradients, silks, dust puffs, and a sun gradient. Dense but coherent depth.",
+    "composition_aesthetics": "Balanced landscape framing: grandstand and tote board anchor the right and top-left, sun top-right, action reads left-to-right along the track. Colours harmonize and the scene stays legible despite many elements."
+   },
+   "technical_validity": 5,
+   "technical_checks": {
+    "valid_xml": true,
+    "declared_svg": true,
+    "self_contained": true,
+    "rendered": true
+   },
+   "input_mode": "image",
+   "judge_model": "opencode/nemotron-3.5-super-vl-free",
+   "parse_ok": true,
+   "cache_key": "6aea72c5c8ca9eebc74da8586f16b1dbf1e3edc78422426b0fb31f095c780f7a|v1|opencode/nemotron-3.5-super-vl-free|image",
+   "frames": 3,
+   "render_ok": true,
+   "parse_note": ""
+  },
+  "horse-racing__openrouter_nvidia_nemotron-3.5-lightning_free__default__2026-11-25": {
+   "judged": true,
+   "composite": 0.0,
+   "task": "horse-racing",
+   "model": "openrouter/nvidia/nemotron-3.5-lightning:free",
+   "provider": "openrouter",
+   "harness": "openai",
+   "target": "openrouter/nvidia/nemotron-3.5-lightning:free",
+   "date_utc": "2026-11-25T08:55:09Z",
+   "result_status": "invalid_svg",
+   "dnf": true,
+   "svg_sha256": "cef7d45a447664152cf3ab16f53524155d9d677aec6d7216d4532fcc6baa0ca1",
+   "scores": {
+    "output_quality": 0,
+    "instruction_following": 0,
+    "creativity": 0,
+    "animation_fidelity": 0,
+    "richness_detail": 0,
+    "composition_aesthetics": 0,
+    "technical_validity": 0
+   },
+   "reasons": {
+    "output_quality": "",
+    "instruction_following": "",
+    "creativity": "",
+    "animation_fidelity": "",
+    "richness_detail": "",
+    "composition_aesthetics": ""
+   },
+   "technical_validity": 0,
+   "technical_checks": {},
+   "input_mode": "none",
+   "judge_model": null,
+   "parse_ok": true,
+   "cache_key": null
+  },
+  "horse-racing__openrouter_nvidia_nemotron-3.5-super-vl_free__default__2026-11-25": {
+   "judged": true,
+   "composite": 0.0,
+   "task": "horse-racing",
+   "model": "openrouter/nvidia/nemotron-3.5-super-vl:free",
+   "provider": "openrouter",
+   "harness": "openrouter",
+   "target": "openrouter@openrouter/nvidia/nemotron-3.5-super-vl:free",
+   "date_utc": "2026-11-25T07:57:38Z",
+   "result_status": "timeout",
+   "dnf": true,
+   "svg_sha256": null,
+   "scores": {
+    "output_quality": 0,
+    "instruction_following": 0,
+    "creativity": 0,
+    "animation_fidelity": 0,
+    "richness_detail": 0,
+    "composition_aesthetics": 0,
+    "technical_validity": 0
+   },
+   "reasons": {
+    "output_quality": "",
+    "instruction_following": "",
+    "creativity": "",
+    "animation_fidelity": "",
+    "richness_detail": "",
+    "composition_aesthetics": ""
+   },
+   "technical_validity": 0,
+   "technical_checks": {},
+   "input_mode": "none",
+   "judge_model": null,
+   "parse_ok": true,
+   "cache_key": null
+  },
+  "horse-racing__openrouter_particle-ai_particle-1_free__default__2026-11-25": {
+   "judged": true,
+   "composite": 0.0,
+   "task": "horse-racing",
+   "model": "openrouter/particle-ai/particle-1:free",
+   "provider": "openrouter",
+   "harness": "openrouter",
+   "target": "openrouter@openrouter/particle-ai/particle-1:free",
+   "date_utc": "2026-11-25T08:02:13Z",
+   "result_status": "timeout",
+   "dnf": true,
+   "svg_sha256": null,
+   "scores": {
+    "output_quality": 0,
+    "instruction_following": 0,
+    "creativity": 0,
+    "animation_fidelity": 0,
+    "richness_detail": 0,
+    "composition_aesthetics": 0,
+    "technical_validity": 0
+   },
+   "reasons": {
+    "output_quality": "",
+    "instruction_following": "",
+    "creativity": "",
+    "animation_fidelity": "",
+    "richness_detail": "",
+    "composition_aesthetics": ""
+   },
+   "technical_validity": 0,
+   "technical_checks": {},
+   "input_mode": "none",
+   "judge_model": null,
+   "parse_ok": true,
+   "cache_key": null
+  },
+  "horse-racing__openrouter_recursive_flint-v1.0_free__default__2026-11-25": {
+   "judged": true,
+   "composite": 55.2,
+   "task": "horse-racing",
+   "model": "openrouter/recursive/flint-v1.0:free",
+   "provider": "openrouter",
+   "harness": "openai",
+   "target": "openrouter/recursive/flint-v1.0:free",
+   "date_utc": "2026-11-25T09:05:24Z",
+   "result_status": "ok",
+   "dnf": false,
+   "svg_sha256": "20de1a49bb4f24bbb6eb771b3c8294e3abb56975afabce7d329b720252692cf7",
+   "scores": {
+    "output_quality": 2,
+    "instruction_following": 2,
+    "creativity": 3,
+    "animation_fidelity": 2,
+    "richness_detail": 3,
+    "composition_aesthetics": 3,
+    "technical_validity": 5
+   },
+   "reasons": {
+    "output_quality": "Renders a clean top-down track with sky, sun, drifting clouds, grandstand and tote board, but it is not the requested elevated side-view horse race; horses are tiny/absent and the galloping subject is missing.",
+    "instruction_following": "Canvas, no external assets, sky/track/grandstand/tote board/finish beam all present. Fails hard requirements: needs four+ distinct side-view galloping horses translating across the track with leg cycles, dust, flowing manes/tails \u2014 not delivered.",
+    "creativity": "Charming details like the \"102 WINNER\" tote board, pulsing photo-finish beam and drifting clouds show imagination, but the scene remains a schematic track diagram rather than an inventive race illustration.",
+    "animation_fidelity": "Clouds drift and the finish beam pulses correctly, but the mandatory motion \u2014 horses translating across a side-view track at different speeds with galloping leg cycles \u2014 is effectively absent.",
+    "richness_detail": "Gradients, layered crowd dots, multiple clouds and a patterned finish line add depth, but the track is mostly empty and lacks the detailed horses, jockeys, silks and dust required.",
+    "composition_aesthetics": "Balanced oval track layout with harmonious green/brown/blue colors, but the wrong viewpoint and missing subject leave the composition empty and off-brief."
+   },
+   "technical_validity": 5,
+   "technical_checks": {
+    "valid_xml": true,
+    "declared_svg": true,
+    "self_contained": true,
+    "rendered": true
+   },
+   "input_mode": "image",
+   "judge_model": "opencode/nemotron-3.5-super-vl-free",
+   "parse_ok": true,
+   "cache_key": "20de1a49bb4f24bbb6eb771b3c8294e3abb56975afabce7d329b720252692cf7|v1|opencode/nemotron-3.5-super-vl-free|image",
+   "frames": 3,
+   "render_ok": true,
+   "parse_note": ""
+  },
+  "sloth-excavator__openrouter_baidu_ernie-5.5-flash-preview_free__default__2026-11-25": {
+   "judged": true,
+   "composite": 89.0,
+   "task": "sloth-excavator",
+   "model": "openrouter/baidu/ernie-5.5-flash-preview:free",
+   "provider": "openrouter",
+   "harness": "openai",
+   "target": "openrouter/baidu/ernie-5.5-flash-preview:free",
+   "date_utc": "2026-11-25T08:10:08Z",
+   "result_status": "ok",
+   "dnf": false,
+   "svg_sha256": "9b712ed6e2969fb898015a2023bbe6744e456232636e24d36a6dc787796f2446",
+   "cache_key": "9b712ed6e2969fb898015a2023bbe6744e456232636e24d36a6dc787796f2446|v1|opencode/nemotron-3.5-super-vl-free|image",
+   "scores": {
+    "output_quality": 4,
+    "instruction_following": 5,
+    "creativity": 4,
+    "animation_fidelity": 4,
+    "richness_detail": 5,
+    "composition_aesthetics": 4,
+    "technical_validity": 5
+   },
+   "reasons": {
+    "output_quality": "Charming, fully recognizable cartoon scene: sleepy sloth in hard hat and hi-vis vest in the cab, yellow tracked excavator with toothed bucket, dirt pile, cones, rocks, and caution stripe. Shapes are competent and appealing, if simple in style.",
+    "instruction_following": "One self-contained 1200x800 SVG, valid XML, no external assets or scripts, 34 animation elements (13 animate, 21 animateTransform). Every required item present: sky/sun/clouds, ground/dirt pile, construction details, excavator with tracks/rollers/cab/arm/bucket, sloth with mask, eye patches, half-cl",
+    "creativity": "Cute concept executed with charming touches: floating \"Zzz\" above the dozing sloth, exhaust puffs from the pipe, and a bird crossing the sky. The sleeping-operator gimmick is original, though the overall cartoon style is conventional.",
+    "animation_fidelity": "Motion genuinely works across the three frames: clouds drift, exhaust puffs appear and dissipate, the \"Zzz\" floats upward, and a bird crosses the sky in the final frame. The digging cycle is subtle; no static or vanishing elements.",
+    "richness_detail": "Richly layered scene with 15 gradient definitions, drop-shadow filter, radial sun glow, detailed tracks with rollers, shaded dirt pile with rocks, and dozens of paths/circles. Depth and detail are abundant throughout.",
+    "composition_aesthetics": "Well-balanced layout: excavator centered, sky above, ground below, caution stripe and cones left, dirt pile right. Harmonious yellow/orange/blue/brown palette; legible, framed, and visually polished without clutter."
+   },
+   "technical_validity": 5,
+   "technical_checks": {
+    "valid_xml": true,
+    "declared_svg": true,
+    "self_contained": true,
+    "rendered": true
+   },
+   "input_mode": "image",
+   "judge_model": "opencode/nemotron-3.5-super-vl-free",
+   "parse_ok": true,
+   "frames": 3,
+   "render_ok": true,
+   "parse_note": ""
+  },
+  "sloth-excavator__openrouter_google_gemma-4-26b-a4b-it_free__default__2026-11-25": {
+   "judged": true,
+   "composite": 0.0,
+   "task": "sloth-excavator",
+   "model": "openrouter/google/gemma-4-26b-a4b-it:free",
+   "provider": "openrouter",
+   "harness": "openai",
+   "target": "openrouter/google/gemma-4-26b-a4b-it:free",
+   "date_utc": "2026-11-25T08:11:05Z",
+   "result_status": "no_output",
+   "dnf": true,
+   "svg_sha256": null,
+   "scores": {
+    "output_quality": 0,
+    "instruction_following": 0,
+    "creativity": 0,
+    "animation_fidelity": 0,
+    "richness_detail": 0,
+    "composition_aesthetics": 0,
+    "technical_validity": 0
+   },
+   "reasons": {
+    "output_quality": "",
+    "instruction_following": "",
+    "creativity": "",
+    "animation_fidelity": "",
+    "richness_detail": "",
+    "composition_aesthetics": ""
+   },
+   "technical_validity": 0,
+   "technical_checks": {},
+   "input_mode": "none",
+   "judge_model": null,
+   "parse_ok": true,
+   "cache_key": null
+  },
+  "sloth-excavator__openrouter_google_gemma-4-31b-it_free__default__2026-11-25": {
+   "judged": true,
+   "composite": 0.0,
+   "task": "sloth-excavator",
+   "model": "openrouter/google/gemma-4-31b-it:free",
+   "provider": "openrouter",
+   "harness": "openai",
+   "target": "openrouter/google/gemma-4-31b-it:free",
+   "date_utc": "2026-11-25T08:12:00Z",
+   "result_status": "no_output",
+   "dnf": true,
+   "svg_sha256": null,
+   "scores": {
+    "output_quality": 0,
+    "instruction_following": 0,
+    "creativity": 0,
+    "animation_fidelity": 0,
+    "richness_detail": 0,
+    "composition_aesthetics": 0,
+    "technical_validity": 0
+   },
+   "reasons": {
+    "output_quality": "",
+    "instruction_following": "",
+    "creativity": "",
+    "animation_fidelity": "",
+    "richness_detail": "",
+    "composition_aesthetics": ""
+   },
+   "technical_validity": 0,
+   "technical_checks": {},
+   "input_mode": "none",
+   "judge_model": null,
+   "parse_ok": true,
+   "cache_key": null
+  },
+  "sloth-excavator__openrouter_inclusionai_ling-3.2-flash_free__default__2026-11-25": {
+   "judged": true,
+   "composite": 0.0,
+   "task": "sloth-excavator",
+   "model": "openrouter/inclusionai/ling-3.2-flash:free",
+   "provider": "openrouter",
+   "harness": "openrouter",
+   "target": "openrouter@openrouter/inclusionai/ling-3.2-flash:free",
+   "date_utc": "2026-11-25T08:16:34Z",
+   "result_status": "timeout",
+   "dnf": true,
+   "svg_sha256": null,
+   "scores": {
+    "output_quality": 0,
+    "instruction_following": 0,
+    "creativity": 0,
+    "animation_fidelity": 0,
+    "richness_detail": 0,
+    "composition_aesthetics": 0,
+    "technical_validity": 0
+   },
+   "reasons": {
+    "output_quality": "",
+    "instruction_following": "",
+    "creativity": "",
+    "animation_fidelity": "",
+    "richness_detail": "",
+    "composition_aesthetics": ""
+   },
+   "technical_validity": 0,
+   "technical_checks": {},
+   "input_mode": "none",
+   "judge_model": null,
+   "parse_ok": true,
+   "cache_key": null
+  },
+  "sloth-excavator__openrouter_liquid_lfm-3-1.7b_free__default__2026-11-25": {
+   "judged": true,
+   "composite": 0.0,
+   "task": "sloth-excavator",
+   "model": "openrouter/liquid/lfm-3-1.7b:free",
+   "provider": "openrouter",
+   "harness": "openai",
+   "target": "openrouter/liquid/lfm-3-1.7b:free",
+   "date_utc": "2026-11-25T08:41:01Z",
+   "result_status": "no_output",
+   "dnf": true,
+   "svg_sha256": null,
+   "scores": {
+    "output_quality": 0,
+    "instruction_following": 0,
+    "creativity": 0,
+    "animation_fidelity": 0,
+    "richness_detail": 0,
+    "composition_aesthetics": 0,
+    "technical_validity": 0
+   },
+   "reasons": {
+    "output_quality": "",
+    "instruction_following": "",
+    "creativity": "",
+    "animation_fidelity": "",
+    "richness_detail": "",
+    "composition_aesthetics": ""
+   },
+   "technical_validity": 0,
+   "technical_checks": {},
+   "input_mode": "none",
+   "judge_model": null,
+   "parse_ok": true,
+   "cache_key": null
+  },
+  "sloth-excavator__openrouter_nvidia_nemotron-3-ultra-550b-a55b_free__default__2026-11-25": {
+   "judged": true,
+   "composite": 0.0,
+   "task": "sloth-excavator",
+   "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+   "provider": "openrouter",
+   "harness": "openrouter",
+   "target": "openrouter@openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+   "date_utc": "2026-11-25T08:53:37Z",
+   "result_status": "timeout",
+   "dnf": true,
+   "svg_sha256": null,
+   "scores": {
+    "output_quality": 0,
+    "instruction_following": 0,
+    "creativity": 0,
+    "animation_fidelity": 0,
+    "richness_detail": 0,
+    "composition_aesthetics": 0,
+    "technical_validity": 0
+   },
+   "reasons": {
+    "output_quality": "",
+    "instruction_following": "",
+    "creativity": "",
+    "animation_fidelity": "",
+    "richness_detail": "",
+    "composition_aesthetics": ""
+   },
+   "technical_validity": 0,
+   "technical_checks": {},
+   "input_mode": "none",
+   "judge_model": null,
+   "parse_ok": true,
+   "cache_key": null
+  },
+  "sloth-excavator__openrouter_nvidia_nemotron-3.5-lightning_free__default__2026-11-25": {
+   "judged": true,
+   "composite": 83.0,
+   "task": "sloth-excavator",
+   "model": "openrouter/nvidia/nemotron-3.5-lightning:free",
+   "provider": "openrouter",
+   "harness": "openai",
+   "target": "openrouter/nvidia/nemotron-3.5-lightning:free",
+   "date_utc": "2026-11-25T08:58:15Z",
+   "result_status": "ok",
+   "dnf": false,
+   "svg_sha256": "6aec6ff3688b25315358f094122cf9432c0f8d9b4c660b1d2932bc6054342d3d",
+   "scores": {
+    "output_quality": 4,
+    "instruction_following": 4,
+    "creativity": 4,
+    "animation_fidelity": 4,
+    "richness_detail": 4,
+    "composition_aesthetics": 4,
+    "technical_validity": 5
+   },
+   "reasons": {
+    "output_quality": "Competent, appealing cartoon: sloth in hard hat, excavator cab/window/steering wheel, two-part arm with toothed bucket, tracks with rollers all recognizable. Flaws: excavator is brown/tan, not yellow; sloth and vest are pink rather than natural/high-vis.",
+    "instruction_following": "Single valid standalone SVG, 1200x800 viewBox, no external assets, 16 animation elements (>=4), all required subject elements present. Deviates on specified colors: excavator should be yellow (is brown), vest should be high-visibility (is pink).",
+    "creativity": "Charming concept--a sleepy sloth operating an excavator--with inventive touches: floating/fading \"Zzz\", bird crossing the sky, pulsing sun, drifting clouds, half-closed sleepy eyes and claws on the steering wheel.",
+    "animation_fidelity": "Motion genuinely works across the loop: digging cycle cycles between frames, Zzz floats upward and fades, bird crosses the sky, clouds drift, sun pulses. Bird snaps back on repeat (typical SMIL); steering-wheel rotation is not independently verifiable from the frames.",
+    "richness_detail": "Seven gradients plus layered ground, dirt pile, cones, rocks, and caution stripe; multi-part excavator (tracks, rollers, cab, window, steering wheel, boom, stick, toothed bucket) and a detailed sloth face. Solid depth, not extraordinary.",
+    "composition_aesthetics": "Balanced landscape framing with sky, ground and excavator well placed; legible and coherent. Minor disharmony from the pink sloth/vest and brown excavator, but overall polished."
+   },
+   "technical_validity": 5,
+   "technical_checks": {
+    "valid_xml": true,
+    "declared_svg": true,
+    "self_contained": true,
+    "rendered": true
+   },
+   "input_mode": "image",
+   "judge_model": "opencode/nemotron-3.5-super-vl-free",
+   "parse_ok": true,
+   "cache_key": "6aec6ff3688b25315358f094122cf9432c0f8d9b4c660b1d2932bc6054342d3d|v1|opencode/nemotron-3.5-super-vl-free|image",
+   "frames": 3,
+   "render_ok": true,
+   "parse_note": ""
+  },
+  "sloth-excavator__openrouter_nvidia_nemotron-3.5-super-vl_free__default__2026-11-25": {
+   "judged": true,
+   "composite": 87.0,
+   "task": "sloth-excavator",
+   "model": "openrouter/nvidia/nemotron-3.5-super-vl:free",
+   "provider": "openrouter",
+   "harness": "openai",
+   "target": "openrouter/nvidia/nemotron-3.5-super-vl:free",
+   "date_utc": "2026-11-25T08:29:03Z",
+   "result_status": "ok",
+   "dnf": false,
+   "svg_sha256": "e03b6403e4e2fa07cb8e739338fde0f2daac86c599bba76840d42cc6017393f9",
+   "cache_key": "e03b6403e4e2fa07cb8e739338fde0f2daac86c599bba76840d42cc6017393f9|v1|opencode/nemotron-3.5-super-vl-free|image",
+   "scores": {
+    "output_quality": 4,
+    "instruction_following": 5,
+    "creativity": 4,
+    "animation_fidelity": 4,
+    "richness_detail": 4,
+    "composition_aesthetics": 4,
+    "technical_validity": 5
+   },
+   "reasons": {
+    "output_quality": "Competent, charming cartoon of the requested subject: sloth in hard hat and vest operating a yellow excavator on a construction site. Shapes are recognizable \u2014 tracks, boom, bucket, dirt pile, cones, rocks, caution stripe, clouds, sun. Gradients give gentle depth; nothing blank or clipped.",
+    "instruction_following": "Meets every hard requirement: standalone SVG 1200x800, no external assets or scripts, valid XML. Includes sky/sun/clouds, warm ground, dirt pile, cones/rocks/caution stripe, tracked excavator with rollers, rotating body, cab/window/steering wheel, boom+stick, toothed bucket, sloth with mask/eye patc",
+    "creativity": "An unexpected and charming subject (sleepy sloth as excavator operator) with inventive touches: floating \"Zzz\", exhaust puffs, bird crossing the sky, rotating rollers, and a digging arm cycle. Fits the brief while feeling playful rather than generic.",
+    "animation_fidelity": "Motion genuinely works across the three frames: the bird translates across the sky, the boom/stick/bucket digs into and lifts from the dirt pile, the Zzz drifts upward while fading, rollers rotate, and the steering wheel turns. Elements animate in place rather than vanishing off-screen.",
+    "richness_detail": "Rich scene: seven gradients (sky, sun, ground, pile, yellow, vest, hard hat), layered dirt pile texture lines, multiple cloud/sun layers, construction props, cab window with steering wheel, exhaust puffs, and Zzz text. Well-layered with foreground/midground/sky depth.",
+    "composition_aesthetics": "Balanced layout: excavator right-of-center, dirt pile center-left, sun upper right, clouds distributed. Harmonious warm palette (yellows, oranges, browns against blue sky) with good legibility and polished cartoon framing."
+   },
+   "technical_validity": 5,
+   "technical_checks": {
+    "valid_xml": true,
+    "declared_svg": true,
+    "self_contained": true,
+    "rendered": true
+   },
+   "input_mode": "image",
+   "judge_model": "opencode/nemotron-3.5-super-vl-free",
+   "parse_ok": true,
+   "frames": 3,
+   "render_ok": true,
+   "parse_note": ""
+  },
+  "sloth-excavator__openrouter_recursive_flint-v1.0_free__default__2026-11-25": {
+   "judged": true,
+   "composite": 0.0,
+   "task": "sloth-excavator",
+   "model": "openrouter/recursive/flint-v1.0:free",
+   "provider": "openrouter",
+   "harness": "openrouter",
+   "target": "openrouter@openrouter/recursive/flint-v1.0:free",
+   "date_utc": "2026-11-25T09:12:52Z",
+   "result_status": "timeout",
+   "dnf": true,
+   "svg_sha256": null,
+   "scores": {
+    "output_quality": 0,
+    "instruction_following": 0,
+    "creativity": 0,
+    "animation_fidelity": 0,
+    "richness_detail": 0,
+    "composition_aesthetics": 0,
+    "technical_validity": 0
+   },
+   "reasons": {
+    "output_quality": "",
+    "instruction_following": "",
+    "creativity": "",
+    "animation_fidelity": "",
+    "richness_detail": "",
+    "composition_aesthetics": ""
+   },
+   "technical_validity": 0,
+   "technical_checks": {},
+   "input_mode": "none",
+   "judge_model": null,
+   "parse_ok": true,
+   "cache_key": null
+  },
+  "horse-racing__opencode_seaglass-alpha-free__high__2026-11-26": {
+   "judged": true,
+   "composite": 91.4,
+   "task": "horse-racing",
+   "model": "opencode/seaglass-alpha-free",
+   "provider": "opencode",
+   "harness": "opencode",
+   "target": "opencode/seaglass-alpha-free",
+   "date_utc": "2026-11-26T20:48:40Z",
+   "result_status": "ok",
+   "dnf": false,
+   "svg_sha256": "49f3baee8216c649627772b0b1fa8f48db87033a2e77520b029fa7afd30f3af4",
+   "cache_key": "49f3baee8216c649627772b0b1fa8f48db87033a2e77520b029fa7afd30f3af4|v1|opencode/nemotron-3.5-super-vl-free|image",
+   "scores": {
+    "output_quality": 4,
+    "instruction_following": 5,
+    "creativity": 4,
+    "animation_fidelity": 5,
+    "richness_detail": 5,
+    "composition_aesthetics": 4,
+    "technical_validity": 5
+   },
+   "reasons": {
+    "output_quality": "Recognizable, appealing race scene: four distinct horses with jockeys, grandstand, tote board, sun and clouds are clearly rendered. Stylized shapes and flat crowd dots keep it from being polished, but nothing is blank, clipped or visually confusing.",
+    "instruction_following": "Meets every hard requirement: standalone 1200x800 SVG, no external assets or scripts, sky/sun/clouds, turf track with rails, markings and finish line, grass beyond rail, four horses in distinct coats and silks with saddles/numbers and galloping poses, grandstand with crowd dots, roof and flags, tote",
+    "creativity": "Inventive touches: changing tote-board odds, photo-finish camera beam, rotating sun rays, parallax drifting clouds, hooves kicking dust, and a vignette. Treated literally but with lively, charming detail.",
+    "animation_fidelity": "Motion genuinely works: horses translate left to right across the track at different speeds toward the finish, legs cycle through gallop poses, dust puffs behind hooves, tote numbers change, clouds drift and sun rays rotate across the frames.",
+    "richness_detail": "Densely layered scene with 14 gradients (sky, sun, grass, track, coats, shadow, stand, roof), checkered finish pattern, grandstand crowd dots, flags, tote board, sun rays and dust \u2014 strong foreground, midground and background depth.",
+    "composition_aesthetics": "Elevated side angle reads clearly; grandstand anchors the left, finish line focuses the right, sun balances top-right. Colours harmonize (red roof, green grass, tan track, blue sky); balanced though slightly busy near the stand."
+   },
+   "technical_validity": 5,
+   "technical_checks": {
+    "valid_xml": true,
+    "declared_svg": true,
+    "self_contained": true,
+    "rendered": true
+   },
+   "input_mode": "image",
+   "judge_model": "opencode/nemotron-3.5-super-vl-free",
+   "parse_ok": true,
+   "frames": 3,
+   "render_ok": true,
+   "parse_note": ""
+  },
+  "sloth-excavator__opencode_seaglass-alpha-free__high__2026-11-26": {
+   "judged": true,
+   "composite": 89.4,
+   "task": "sloth-excavator",
+   "model": "opencode/seaglass-alpha-free",
+   "provider": "opencode",
+   "harness": "opencode",
+   "target": "opencode/seaglass-alpha-free",
+   "date_utc": "2026-11-26T20:37:48Z",
+   "result_status": "ok",
+   "dnf": false,
+   "svg_sha256": "68fb05337665fd2d3d062f06d847234b7351f8b7d50c073faac1b30dc0fbab95",
+   "cache_key": "68fb05337665fd2d3d062f06d847234b7351f8b7d50c073faac1b30dc0fbab95|v1|opencode/nemotron-3.5-super-vl-free|image",
+   "scores": {
+    "output_quality": 4,
+    "instruction_following": 5,
+    "creativity": 4,
+    "animation_fidelity": 5,
+    "richness_detail": 4,
+    "composition_aesthetics": 4,
+    "technical_validity": 5
+   },
+   "reasons": {
+    "output_quality": "Clean, charming cartoon rendering; the sloth, excavator, sun, clouds, dirt pile, cones and caution stripe are all recognizable and well drawn. Layered shading and gradients give depth, with no blank, clipped or malformed areas.",
+    "instruction_following": "Every hard requirement is met: one self-contained standalone SVG with a 1200x800 viewBox, no external assets or JavaScript, valid XML, the full subject (sleepy sloth in hard hat and vest operating a tracked excavator on a construction site), and well over four continuously animated elements via SMIL",
+    "creativity": "Inventive charming touches: a sleepy sloth with floating \"Zzz\"s, a smiling sun, a bird crossing the sky, rising exhaust puffs, and a drifting-to-sleep progression. It fits the brief with personality rather than feeling generic.",
+    "animation_fidelity": "Motion genuinely works across the loop: the boom/stick/bucket digs and lifts into the dirt mound, clouds translate across the sky, Zzz float upward and fade, exhaust puffs rise, and the sloth grows sleepier\u2014verified across all three frames.",
+    "richness_detail": "Layered scene with two hill ranges, ground and sky gradients, sun glow, dirt pile, rocks, cones, caution stripe, shaded excavator (tracks, rollers, glass cab) and detailed sloth; 24 gradients and many layered shapes give real depth.",
+    "composition_aesthetics": "Balanced landscape layout with sky/ground/hills layering and the excavator centered for clear focus. The warm yellow/blue palette harmonizes, the sloth is legible in the cab, and the bottom vignette adds polish without clutter."
+   },
+   "technical_validity": 5,
+   "technical_checks": {
+    "valid_xml": true,
+    "declared_svg": true,
+    "self_contained": true,
+    "rendered": true
+   },
+   "input_mode": "image",
+   "judge_model": "opencode/nemotron-3.5-super-vl-free",
+   "parse_ok": true,
+   "frames": 3,
+   "render_ok": true,
+   "parse_note": ""
+  },
+  "horse-racing__opencode_flint-v1.1-free__default__2026-12-30": {
+   "judged": true,
+   "composite": 0.0,
+   "task": "horse-racing",
+   "model": "opencode/flint-v1.1-free",
+   "provider": "opencode",
+   "harness": "opencode",
+   "target": "opencode/flint-v1.1-free",
+   "date_utc": "2026-12-30T10:32:49Z",
+   "result_status": "timeout",
+   "dnf": true,
+   "svg_sha256": null,
+   "scores": {
+    "output_quality": 0,
+    "instruction_following": 0,
+    "creativity": 0,
+    "animation_fidelity": 0,
+    "richness_detail": 0,
+    "composition_aesthetics": 0,
+    "technical_validity": 0
+   },
+   "reasons": {
+    "output_quality": "",
+    "instruction_following": "",
+    "creativity": "",
+    "animation_fidelity": "",
+    "richness_detail": "",
+    "composition_aesthetics": ""
+   },
+   "technical_validity": 0,
+   "technical_checks": {},
+   "input_mode": "none",
+   "judge_model": null,
+   "parse_ok": true,
+   "cache_key": null
+  },
+  "horse-racing__opencode_muse-ember-1.1-free__high__2026-12-30": {
+   "judged": true,
+   "composite": 0.0,
+   "task": "horse-racing",
+   "model": "opencode/muse-ember-1.1-free",
+   "provider": "opencode",
+   "harness": "opencode",
+   "target": "opencode/muse-ember-1.1-free",
+   "date_utc": "2026-12-30T10:32:52Z",
+   "result_status": "no_output",
+   "dnf": true,
+   "svg_sha256": null,
+   "scores": {
+    "output_quality": 0,
+    "instruction_following": 0,
+    "creativity": 0,
+    "animation_fidelity": 0,
+    "richness_detail": 0,
+    "composition_aesthetics": 0,
+    "technical_validity": 0
+   },
+   "reasons": {
+    "output_quality": "",
+    "instruction_following": "",
+    "creativity": "",
+    "animation_fidelity": "",
+    "richness_detail": "",
+    "composition_aesthetics": ""
+   },
+   "technical_validity": 0,
+   "technical_checks": {},
+   "input_mode": "none",
+   "judge_model": null,
+   "parse_ok": true,
+   "cache_key": null
+  },
+  "sloth-excavator__opencode_flint-v1.1-free__default__2026-12-30": {
+   "judged": true,
+   "composite": 0.0,
+   "task": "sloth-excavator",
+   "model": "opencode/flint-v1.1-free",
+   "provider": "opencode",
+   "harness": "opencode",
+   "target": "opencode/flint-v1.1-free",
+   "date_utc": "2026-12-30T10:17:45Z",
+   "result_status": "timeout",
+   "dnf": true,
+   "svg_sha256": null,
+   "scores": {
+    "output_quality": 0,
+    "instruction_following": 0,
+    "creativity": 0,
+    "animation_fidelity": 0,
+    "richness_detail": 0,
+    "composition_aesthetics": 0,
+    "technical_validity": 0
+   },
+   "reasons": {
+    "output_quality": "",
+    "instruction_following": "",
+    "creativity": "",
+    "animation_fidelity": "",
+    "richness_detail": "",
+    "composition_aesthetics": ""
+   },
+   "technical_validity": 0,
+   "technical_checks": {},
+   "input_mode": "none",
+   "judge_model": null,
+   "parse_ok": true,
+   "cache_key": null
+  },
+  "sloth-excavator__opencode_muse-ember-1.1-free__high__2026-12-30": {
+   "judged": true,
+   "composite": 0.0,
+   "task": "sloth-excavator",
+   "model": "opencode/muse-ember-1.1-free",
+   "provider": "opencode",
+   "harness": "opencode",
+   "target": "opencode/muse-ember-1.1-free",
+   "date_utc": "2026-12-30T10:17:48Z",
+   "result_status": "no_output",
+   "dnf": true,
+   "svg_sha256": null,
+   "scores": {
+    "output_quality": 0,
+    "instruction_following": 0,
+    "creativity": 0,
+    "animation_fidelity": 0,
+    "richness_detail": 0,
+    "composition_aesthetics": 0,
+    "technical_validity": 0
+   },
+   "reasons": {
+    "output_quality": "",
+    "instruction_following": "",
+    "creativity": "",
+    "animation_fidelity": "",
+    "richness_detail": "",
+    "composition_aesthetics": ""
+   },
+   "technical_validity": 0,
+   "technical_checks": {},
+   "input_mode": "none",
+   "judge_model": null,
+   "parse_ok": true,
+   "cache_key": null
   }
  },
  "ranking": [
@@ -4635,6 +5994,87 @@
   },
   {
    "rank": 4,
+   "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+   "provider": "openrouter",
+   "harness": "openai",
+   "target": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+   "mean_composite": 91.4,
+   "n_runs": 1,
+   "dnf": 0,
+   "dimensions": {
+    "output_quality": 4.0,
+    "instruction_following": 5.0,
+    "creativity": 4.0,
+    "animation_fidelity": 5.0,
+    "richness_detail": 5.0,
+    "composition_aesthetics": 4.0,
+    "technical_validity": 5.0
+   },
+   "per_task": {
+    "horse-racing": {
+     "composite": 91.4,
+     "scores": {
+      "output_quality": 4,
+      "instruction_following": 5,
+      "creativity": 4,
+      "animation_fidelity": 5,
+      "richness_detail": 5,
+      "composition_aesthetics": 4,
+      "technical_validity": 5
+     },
+     "dnf": false
+    }
+   }
+  },
+  {
+   "rank": 5,
+   "model": "opencode/seaglass-alpha-free",
+   "provider": "opencode",
+   "harness": "opencode",
+   "target": "opencode/seaglass-alpha-free",
+   "mean_composite": 90.4,
+   "n_runs": 2,
+   "dnf": 0,
+   "dimensions": {
+    "output_quality": 4.0,
+    "instruction_following": 5.0,
+    "creativity": 4.0,
+    "animation_fidelity": 5.0,
+    "richness_detail": 4.5,
+    "composition_aesthetics": 4.0,
+    "technical_validity": 5.0
+   },
+   "per_task": {
+    "horse-racing": {
+     "composite": 91.4,
+     "scores": {
+      "output_quality": 4,
+      "instruction_following": 5,
+      "creativity": 4,
+      "animation_fidelity": 5,
+      "richness_detail": 5,
+      "composition_aesthetics": 4,
+      "technical_validity": 5
+     },
+     "dnf": false
+    },
+    "sloth-excavator": {
+     "composite": 89.4,
+     "scores": {
+      "output_quality": 4,
+      "instruction_following": 5,
+      "creativity": 4,
+      "animation_fidelity": 5,
+      "richness_detail": 4,
+      "composition_aesthetics": 4,
+      "technical_validity": 5
+     },
+     "dnf": false
+    }
+   }
+  },
+  {
+   "rank": 6,
    "model": "opencode/inkling-2-small-free",
    "provider": "opencode",
    "harness": "opencode",
@@ -4681,7 +6121,54 @@
    }
   },
   {
-   "rank": 5,
+   "rank": 7,
+   "model": "openrouter/baidu/ernie-5.5-flash-preview:free",
+   "provider": "openrouter",
+   "harness": "openai",
+   "target": "openrouter/baidu/ernie-5.5-flash-preview:free",
+   "mean_composite": 90.2,
+   "n_runs": 2,
+   "dnf": 0,
+   "dimensions": {
+    "output_quality": 4.0,
+    "instruction_following": 5.0,
+    "creativity": 4.0,
+    "animation_fidelity": 4.5,
+    "richness_detail": 5.0,
+    "composition_aesthetics": 4.0,
+    "technical_validity": 5.0
+   },
+   "per_task": {
+    "horse-racing": {
+     "composite": 91.4,
+     "scores": {
+      "output_quality": 4,
+      "instruction_following": 5,
+      "creativity": 4,
+      "animation_fidelity": 5,
+      "richness_detail": 5,
+      "composition_aesthetics": 4,
+      "technical_validity": 5
+     },
+     "dnf": false
+    },
+    "sloth-excavator": {
+     "composite": 89.0,
+     "scores": {
+      "output_quality": 4,
+      "instruction_following": 5,
+      "creativity": 4,
+      "animation_fidelity": 4,
+      "richness_detail": 5,
+      "composition_aesthetics": 4,
+      "technical_validity": 5
+     },
+     "dnf": false
+    }
+   }
+  },
+  {
+   "rank": 8,
    "model": "openrouter/stealth/crouton-alpha",
    "provider": "openrouter",
    "harness": "openai",
@@ -4728,7 +6215,7 @@
    }
   },
   {
-   "rank": 6,
+   "rank": 9,
    "model": "opencode/nemotron-3.5-super-vl-free",
    "provider": "opencode",
    "harness": "opencode",
@@ -4775,7 +6262,7 @@
    }
   },
   {
-   "rank": 7,
+   "rank": 10,
    "model": "opencode/hy4-flash-free",
    "provider": "opencode",
    "harness": "opencode",
@@ -4822,7 +6309,7 @@
    }
   },
   {
-   "rank": 8,
+   "rank": 11,
    "model": "opencode/beam-free",
    "provider": "opencode",
    "harness": "opencode",
@@ -4869,7 +6356,7 @@
    }
   },
   {
-   "rank": 9,
+   "rank": 12,
    "model": "opencode/minimax-m3.1-flash-free",
    "provider": "opencode",
    "harness": "opencode",
@@ -4916,7 +6403,7 @@
    }
   },
   {
-   "rank": 10,
+   "rank": 13,
    "model": "opencode/iceman-free",
    "provider": "opencode",
    "harness": "opencode",
@@ -4963,7 +6450,7 @@
    }
   },
   {
-   "rank": 11,
+   "rank": 14,
    "model": "opencode/tidepool-alpha-free",
    "provider": "opencode",
    "harness": "opencode",
@@ -5010,7 +6497,7 @@
    }
   },
   {
-   "rank": 12,
+   "rank": 15,
    "model": "opencode/flint-40b-free",
    "provider": "opencode",
    "harness": "opencode",
@@ -5057,7 +6544,54 @@
    }
   },
   {
-   "rank": 13,
+   "rank": 16,
+   "model": "openrouter/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+   "provider": "openrouter",
+   "harness": "openai",
+   "target": "openrouter/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+   "mean_composite": 65.8,
+   "n_runs": 2,
+   "dnf": 0,
+   "dimensions": {
+    "output_quality": 2.5,
+    "instruction_following": 3.5,
+    "creativity": 3.0,
+    "animation_fidelity": 3.0,
+    "richness_detail": 3.0,
+    "composition_aesthetics": 3.0,
+    "technical_validity": 5.0
+   },
+   "per_task": {
+    "horse-racing": {
+     "composite": 72.4,
+     "scores": {
+      "output_quality": 3,
+      "instruction_following": 4,
+      "creativity": 3,
+      "animation_fidelity": 4,
+      "richness_detail": 3,
+      "composition_aesthetics": 3,
+      "technical_validity": 5
+     },
+     "dnf": false
+    },
+    "sloth-excavator": {
+     "composite": 59.2,
+     "scores": {
+      "output_quality": 2,
+      "instruction_following": 3,
+      "creativity": 3,
+      "animation_fidelity": 2,
+      "richness_detail": 3,
+      "composition_aesthetics": 3,
+      "technical_validity": 5
+     },
+     "dnf": false
+    }
+   }
+  },
+  {
+   "rank": 17,
    "model": "opencode/nemotron-3.5-lightning-free",
    "provider": "opencode",
    "harness": "opencode",
@@ -5104,7 +6638,7 @@
    }
   },
   {
-   "rank": 14,
+   "rank": 18,
    "model": "opencode/mimo-v2.6-flash-free",
    "provider": "opencode",
    "harness": "opencode",
@@ -5151,7 +6685,7 @@
    }
   },
   {
-   "rank": 15,
+   "rank": 19,
    "model": "opencode/longcat-2.5-free",
    "provider": "opencode",
    "harness": "opencode",
@@ -5198,7 +6732,7 @@
    }
   },
   {
-   "rank": 16,
+   "rank": 20,
    "model": "openrouter/particle-ai/particle-1:free",
    "provider": "openrouter",
    "harness": "openai",
@@ -5245,7 +6779,7 @@
    }
   },
   {
-   "rank": 17,
+   "rank": 21,
    "model": "opencode/pulse-alpha-free",
    "provider": "opencode",
    "harness": "opencode",
@@ -5292,7 +6826,101 @@
    }
   },
   {
-   "rank": 18,
+   "rank": 22,
+   "model": "openrouter/nvidia/nemotron-3.5-super-vl:free",
+   "provider": "openrouter",
+   "harness": "openai",
+   "target": "openrouter/nvidia/nemotron-3.5-super-vl:free",
+   "mean_composite": 43.5,
+   "n_runs": 2,
+   "dnf": 1,
+   "dimensions": {
+    "output_quality": 2.0,
+    "instruction_following": 2.5,
+    "creativity": 2.0,
+    "animation_fidelity": 2.0,
+    "richness_detail": 2.0,
+    "composition_aesthetics": 2.0,
+    "technical_validity": 2.5
+   },
+   "per_task": {
+    "horse-racing": {
+     "composite": 0.0,
+     "scores": {
+      "output_quality": 0,
+      "instruction_following": 0,
+      "creativity": 0,
+      "animation_fidelity": 0,
+      "richness_detail": 0,
+      "composition_aesthetics": 0,
+      "technical_validity": 0
+     },
+     "dnf": true
+    },
+    "sloth-excavator": {
+     "composite": 87.0,
+     "scores": {
+      "output_quality": 4,
+      "instruction_following": 5,
+      "creativity": 4,
+      "animation_fidelity": 4,
+      "richness_detail": 4,
+      "composition_aesthetics": 4,
+      "technical_validity": 5
+     },
+     "dnf": false
+    }
+   }
+  },
+  {
+   "rank": 23,
+   "model": "openrouter/nvidia/nemotron-3.5-lightning:free",
+   "provider": "openrouter",
+   "harness": "openai",
+   "target": "openrouter/nvidia/nemotron-3.5-lightning:free",
+   "mean_composite": 41.5,
+   "n_runs": 2,
+   "dnf": 1,
+   "dimensions": {
+    "output_quality": 2.0,
+    "instruction_following": 2.0,
+    "creativity": 2.0,
+    "animation_fidelity": 2.0,
+    "richness_detail": 2.0,
+    "composition_aesthetics": 2.0,
+    "technical_validity": 2.5
+   },
+   "per_task": {
+    "horse-racing": {
+     "composite": 0.0,
+     "scores": {
+      "output_quality": 0,
+      "instruction_following": 0,
+      "creativity": 0,
+      "animation_fidelity": 0,
+      "richness_detail": 0,
+      "composition_aesthetics": 0,
+      "technical_validity": 0
+     },
+     "dnf": true
+    },
+    "sloth-excavator": {
+     "composite": 83.0,
+     "scores": {
+      "output_quality": 4,
+      "instruction_following": 4,
+      "creativity": 4,
+      "animation_fidelity": 4,
+      "richness_detail": 4,
+      "composition_aesthetics": 4,
+      "technical_validity": 5
+     },
+     "dnf": false
+    }
+   }
+  },
+  {
+   "rank": 24,
    "model": "openrouter/dots-studio/dots-3-note-preview:free",
    "provider": "openrouter",
    "harness": "openai",
@@ -5339,17 +6967,17 @@
    }
   },
   {
-   "rank": 19,
-   "model": "openrouter/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+   "rank": 25,
+   "model": "openrouter/recursive/flint-v1.0:free",
    "provider": "openrouter",
    "harness": "openai",
-   "target": "openrouter/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
-   "mean_composite": 29.6,
+   "target": "openrouter/recursive/flint-v1.0:free",
+   "mean_composite": 27.6,
    "n_runs": 2,
    "dnf": 1,
    "dimensions": {
     "output_quality": 1.0,
-    "instruction_following": 1.5,
+    "instruction_following": 1.0,
     "creativity": 1.5,
     "animation_fidelity": 1.0,
     "richness_detail": 1.5,
@@ -5358,6 +6986,19 @@
    },
    "per_task": {
     "horse-racing": {
+     "composite": 55.2,
+     "scores": {
+      "output_quality": 2,
+      "instruction_following": 2,
+      "creativity": 3,
+      "animation_fidelity": 2,
+      "richness_detail": 3,
+      "composition_aesthetics": 3,
+      "technical_validity": 5
+     },
+     "dnf": false
+    },
+    "sloth-excavator": {
      "composite": 0.0,
      "scores": {
       "output_quality": 0,
@@ -5369,24 +7010,11 @@
       "technical_validity": 0
      },
      "dnf": true
-    },
-    "sloth-excavator": {
-     "composite": 59.2,
-     "scores": {
-      "output_quality": 2,
-      "instruction_following": 3,
-      "creativity": 3,
-      "animation_fidelity": 2,
-      "richness_detail": 3,
-      "composition_aesthetics": 3,
-      "technical_validity": 5
-     },
-     "dnf": false
     }
    }
   },
   {
-   "rank": 20,
+   "rank": 26,
    "model": "opencode/crouton-alpha-free",
    "provider": "opencode",
    "harness": "opencode",
@@ -5433,11 +7061,11 @@
    }
   },
   {
-   "rank": 21,
-   "model": "openrouter/baidu/ernie-5.5-flash-preview:free",
-   "provider": "openrouter",
-   "harness": "openai",
-   "target": "openrouter/baidu/ernie-5.5-flash-preview:free",
+   "rank": 27,
+   "model": "opencode/flint-v1.1-free",
+   "provider": "opencode",
+   "harness": "opencode",
+   "target": "opencode/flint-v1.1-free",
    "mean_composite": 0.0,
    "n_runs": 2,
    "dnf": 2,
@@ -5480,7 +7108,54 @@
    }
   },
   {
-   "rank": 22,
+   "rank": 28,
+   "model": "opencode/muse-ember-1.1-free",
+   "provider": "opencode",
+   "harness": "opencode",
+   "target": "opencode/muse-ember-1.1-free",
+   "mean_composite": 0.0,
+   "n_runs": 2,
+   "dnf": 2,
+   "dimensions": {
+    "output_quality": 0.0,
+    "instruction_following": 0.0,
+    "creativity": 0.0,
+    "animation_fidelity": 0.0,
+    "richness_detail": 0.0,
+    "composition_aesthetics": 0.0,
+    "technical_validity": 0.0
+   },
+   "per_task": {
+    "horse-racing": {
+     "composite": 0.0,
+     "scores": {
+      "output_quality": 0,
+      "instruction_following": 0,
+      "creativity": 0,
+      "animation_fidelity": 0,
+      "richness_detail": 0,
+      "composition_aesthetics": 0,
+      "technical_validity": 0
+     },
+     "dnf": true
+    },
+    "sloth-excavator": {
+     "composite": 0.0,
+     "scores": {
+      "output_quality": 0,
+      "instruction_following": 0,
+      "creativity": 0,
+      "animation_fidelity": 0,
+      "richness_detail": 0,
+      "composition_aesthetics": 0,
+      "technical_validity": 0
+     },
+     "dnf": true
+    }
+   }
+  },
+  {
+   "rank": 29,
    "model": "openrouter/google/gemma-4-26b-a4b-it:free",
    "provider": "openrouter",
    "harness": "openai",
@@ -5527,7 +7202,7 @@
    }
   },
   {
-   "rank": 23,
+   "rank": 30,
    "model": "openrouter/google/gemma-4-31b-it:free",
    "provider": "openrouter",
    "harness": "openai",
@@ -5574,7 +7249,7 @@
    }
   },
   {
-   "rank": 24,
+   "rank": 31,
    "model": "openrouter/inclusionai/ling-3.2-flash:free",
    "provider": "openrouter",
    "harness": "openai",
@@ -5621,7 +7296,41 @@
    }
   },
   {
-   "rank": 25,
+   "rank": 32,
+   "model": "openrouter/inclusionai/ling-3.2-flash:free",
+   "provider": "openrouter",
+   "harness": "openrouter",
+   "target": "openrouter@openrouter/inclusionai/ling-3.2-flash:free",
+   "mean_composite": 0.0,
+   "n_runs": 1,
+   "dnf": 1,
+   "dimensions": {
+    "output_quality": 0.0,
+    "instruction_following": 0.0,
+    "creativity": 0.0,
+    "animation_fidelity": 0.0,
+    "richness_detail": 0.0,
+    "composition_aesthetics": 0.0,
+    "technical_validity": 0.0
+   },
+   "per_task": {
+    "sloth-excavator": {
+     "composite": 0.0,
+     "scores": {
+      "output_quality": 0,
+      "instruction_following": 0,
+      "creativity": 0,
+      "animation_fidelity": 0,
+      "richness_detail": 0,
+      "composition_aesthetics": 0,
+      "technical_validity": 0
+     },
+     "dnf": true
+    }
+   }
+  },
+  {
+   "rank": 33,
    "model": "openrouter/liquid/lfm-3-1.7b:free",
    "provider": "openrouter",
    "harness": "openai",
@@ -5668,41 +7377,7 @@
    }
   },
   {
-   "rank": 26,
-   "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
-   "provider": "openrouter",
-   "harness": "openai",
-   "target": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
-   "mean_composite": 0.0,
-   "n_runs": 1,
-   "dnf": 1,
-   "dimensions": {
-    "output_quality": 0.0,
-    "instruction_following": 0.0,
-    "creativity": 0.0,
-    "animation_fidelity": 0.0,
-    "richness_detail": 0.0,
-    "composition_aesthetics": 0.0,
-    "technical_validity": 0.0
-   },
-   "per_task": {
-    "horse-racing": {
-     "composite": 0.0,
-     "scores": {
-      "output_quality": 0,
-      "instruction_following": 0,
-      "creativity": 0,
-      "animation_fidelity": 0,
-      "richness_detail": 0,
-      "composition_aesthetics": 0,
-      "technical_validity": 0
-     },
-     "dnf": true
-    }
-   }
-  },
-  {
-   "rank": 27,
+   "rank": 34,
    "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
    "provider": "openrouter",
    "harness": "openrouter",
@@ -5736,41 +7411,7 @@
    }
   },
   {
-   "rank": 28,
-   "model": "openrouter/nvidia/nemotron-3.5-lightning:free",
-   "provider": "openrouter",
-   "harness": "openai",
-   "target": "openrouter/nvidia/nemotron-3.5-lightning:free",
-   "mean_composite": 0.0,
-   "n_runs": 1,
-   "dnf": 1,
-   "dimensions": {
-    "output_quality": 0.0,
-    "instruction_following": 0.0,
-    "creativity": 0.0,
-    "animation_fidelity": 0.0,
-    "richness_detail": 0.0,
-    "composition_aesthetics": 0.0,
-    "technical_validity": 0.0
-   },
-   "per_task": {
-    "horse-racing": {
-     "composite": 0.0,
-     "scores": {
-      "output_quality": 0,
-      "instruction_following": 0,
-      "creativity": 0,
-      "animation_fidelity": 0,
-      "richness_detail": 0,
-      "composition_aesthetics": 0,
-      "technical_validity": 0
-     },
-     "dnf": true
-    }
-   }
-  },
-  {
-   "rank": 29,
+   "rank": 35,
    "model": "openrouter/nvidia/nemotron-3.5-lightning:free",
    "provider": "openrouter",
    "harness": "openrouter",
@@ -5804,48 +7445,14 @@
    }
   },
   {
-   "rank": 30,
-   "model": "openrouter/nvidia/nemotron-3.5-super-vl:free",
-   "provider": "openrouter",
-   "harness": "openai",
-   "target": "openrouter/nvidia/nemotron-3.5-super-vl:free",
-   "mean_composite": 0.0,
-   "n_runs": 1,
-   "dnf": 1,
-   "dimensions": {
-    "output_quality": 0.0,
-    "instruction_following": 0.0,
-    "creativity": 0.0,
-    "animation_fidelity": 0.0,
-    "richness_detail": 0.0,
-    "composition_aesthetics": 0.0,
-    "technical_validity": 0.0
-   },
-   "per_task": {
-    "horse-racing": {
-     "composite": 0.0,
-     "scores": {
-      "output_quality": 0,
-      "instruction_following": 0,
-      "creativity": 0,
-      "animation_fidelity": 0,
-      "richness_detail": 0,
-      "composition_aesthetics": 0,
-      "technical_validity": 0
-     },
-     "dnf": true
-    }
-   }
-  },
-  {
-   "rank": 31,
+   "rank": 36,
    "model": "openrouter/nvidia/nemotron-3.5-super-vl:free",
    "provider": "openrouter",
    "harness": "openrouter",
    "target": "openrouter@openrouter/nvidia/nemotron-3.5-super-vl:free",
    "mean_composite": 0.0,
-   "n_runs": 1,
-   "dnf": 1,
+   "n_runs": 2,
+   "dnf": 2,
    "dimensions": {
     "output_quality": 0.0,
     "instruction_following": 0.0,
@@ -5868,18 +7475,31 @@
       "technical_validity": 0
      },
      "dnf": true
+    },
+    "horse-racing": {
+     "composite": 0.0,
+     "scores": {
+      "output_quality": 0,
+      "instruction_following": 0,
+      "creativity": 0,
+      "animation_fidelity": 0,
+      "richness_detail": 0,
+      "composition_aesthetics": 0,
+      "technical_validity": 0
+     },
+     "dnf": true
     }
    }
   },
   {
-   "rank": 32,
-   "model": "openrouter/recursive/flint-v1.0:free",
+   "rank": 37,
+   "model": "openrouter/particle-ai/particle-1:free",
    "provider": "openrouter",
-   "harness": "openai",
-   "target": "openrouter/recursive/flint-v1.0:free",
+   "harness": "openrouter",
+   "target": "openrouter@openrouter/particle-ai/particle-1:free",
    "mean_composite": 0.0,
-   "n_runs": 2,
-   "dnf": 2,
+   "n_runs": 1,
+   "dnf": 1,
    "dimensions": {
     "output_quality": 0.0,
     "instruction_following": 0.0,
@@ -5902,7 +7522,28 @@
       "technical_validity": 0
      },
      "dnf": true
-    },
+    }
+   }
+  },
+  {
+   "rank": 38,
+   "model": "openrouter/recursive/flint-v1.0:free",
+   "provider": "openrouter",
+   "harness": "openrouter",
+   "target": "openrouter@openrouter/recursive/flint-v1.0:free",
+   "mean_composite": 0.0,
+   "n_runs": 1,
+   "dnf": 1,
+   "dimensions": {
+    "output_quality": 0.0,
+    "instruction_following": 0.0,
+    "creativity": 0.0,
+    "animation_fidelity": 0.0,
+    "richness_detail": 0.0,
+    "composition_aesthetics": 0.0,
+    "technical_validity": 0.0
+   },
+   "per_task": {
     "sloth-excavator": {
      "composite": 0.0,
      "scores": {

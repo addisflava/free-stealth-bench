@@ -1,0 +1,34 @@
+{
+  "benchmark": "free-stealth-bench",
+  "task": "horse-racing",
+  "provider": "openrouter",
+  "harness": "openai",
+  "target": "openrouter/dots-studio/dots-3-note-preview:free",
+  "model": "openrouter/dots-studio/dots-3-note-preview:free",
+  "model_id": "dots-studio/dots-3-note-preview:free",
+  "effort": "default",
+  "effort_requested": "default",
+  "effort_fallback": false,
+  "agent_version": "openai",
+  "date_utc": "2026-11-25T07:34:59+00:00",
+  "wall_seconds": 34,
+  "exit_code": 1,
+  "timed_out": false,
+  "collection_method": "missing",
+  "tokens": null,
+  "steps": null,
+  "session_id": null,
+  "events": 1,
+  "error_type": "http",
+  "error_message": "HTTP 404: {\"error\":{\"message\":\"dots-studio/dots-3-note-preview:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\":\"user_2fm9rHSOnMDmYyIkrOg0EdAVIT8\"}",
+  "effort_rejected": false,
+  "attempts": 2,
+  "retry_errors": [
+    {
+      "attempt": 1,
+      "error_type": "http",
+      "error_message": "HTTP 404: {\"error\":{\"message\":\"dots-studio/dots-3-note-preview:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\":\"user_2fm9rHSOnMDmYyIkrOg0EdAVIT8\"}",
+      "timed_out": false
+    }
+  ]
+}

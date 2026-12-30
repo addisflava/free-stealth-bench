@@ -7,10 +7,12 @@ to a recorded value so the runner can always write a sidecar.
 """
 import hashlib
 import json
+import os
 import re
 import shutil
 import subprocess
 import sys
+import tempfile
 import xml.etree.ElementTree as ET
 
 SVG_NS = '{http://www.w3.org/2000/svg}'
@@ -25,6 +27,72 @@ EXTERNAL_RE = re.compile(
 
 def local(tag):
     return tag.rsplit('}', 1)[-1] if '}' in tag else tag
+
+
+def check_render(path, raw, out):
+    """Best-effort rasterisation check — only if a tool is already installed.
+
+    Headless Chrome is preferred: it matches the judge's renderer and detects a
+    syntactically valid SVG that paints nothing visible (blank or uniform frame).
+    """
+    chrome = None
+    for name in ('google-chrome', 'google-chrome-stable', 'chromium', 'chromium-browser'):
+        chrome = shutil.which(name)
+        if chrome:
+            break
+    if chrome:
+        try:
+            from PIL import Image, ImageStat
+            with tempfile.TemporaryDirectory(prefix='svgbench-render-') as tmpdir:
+                png = os.path.join(tmpdir, 'frame.png')
+                uri = 'file://' + os.path.abspath(path).replace(os.sep, '/')
+                cmd = [chrome, '--headless', '--no-sandbox', '--disable-gpu',
+                       '--disable-dev-shm-usage', '--hide-scrollbars',
+                       f'--screenshot={png}', '--window-size=1200,800',
+                       '--virtual-time-budget=1500', uri]
+                p = subprocess.run(cmd, capture_output=True, timeout=60)
+                out['render_tool'] = 'chrome'
+                if p.returncode != 0 or not os.path.isfile(png):
+                    out['rendered'] = False
+                    out['render_error'] = (p.stderr or b'').decode('utf-8', 'replace')[:400] \
+                        or 'chrome produced no screenshot'
+                else:
+                    img = Image.open(png).convert('RGB')
+                    stddev = max(ImageStat.Stat(img).stddev)
+                    out['rendered'] = stddev > 3
+                    if not out['rendered']:
+                        out['render_error'] = f'rendered frame is blank (stddev {stddev:.1f})'
+        except Exception as e:  # noqa: BLE001 - record, don't crash
+            out['rendered'] = False
+            out['render_error'] = str(e)[:400]
+        return
+
+    for tool, cmd in (
+        ('rsvg-convert', ['rsvg-convert', '-o', '/dev/null', path]),
+        ('inkscape', ['inkscape', path, '--export-type=png', '--export-filename=/dev/null']),
+    ):
+        if shutil.which(tool):
+            try:
+                p = subprocess.run(cmd, capture_output=True, timeout=30)
+                out['rendered'] = (p.returncode == 0)
+                out['render_tool'] = tool
+                if p.returncode != 0:
+                    out['render_error'] = (p.stderr or b'').decode('utf-8', 'replace')[:400]
+            except Exception as e:  # noqa: BLE001 - record, don't crash
+                out['rendered'] = False
+                out['render_error'] = str(e)
+            return
+    try:
+        import cairosvg  # type: ignore
+        try:
+            cairosvg.svg2png(bytestring=raw, write_to='/dev/null')
+            out['rendered'] = True
+            out['render_tool'] = 'cairosvg'
+        except Exception as e:  # noqa: BLE001
+            out['rendered'] = False
+            out['render_error'] = str(e)[:400]
+    except ImportError:
+        out['rendered'] = None
 
 
 def main():
@@ -167,34 +235,7 @@ def main():
         out['root_transform_note'] = note
         break
 
-    # Best effort rasterisation check — only if a tool is already installed.
-    for tool, cmd in (
-        ('rsvg-convert', ['rsvg-convert', '-o', '/dev/null', path]),
-        ('inkscape', ['inkscape', path, '--export-type=png', '--export-filename=/dev/null']),
-    ):
-        if shutil.which(tool):
-            try:
-                p = subprocess.run(cmd, capture_output=True, timeout=30)
-                out['rendered'] = (p.returncode == 0)
-                out['render_tool'] = tool
-                if p.returncode != 0:
-                    out['render_error'] = (p.stderr or b'').decode('utf-8', 'replace')[:400]
-            except Exception as e:  # noqa: BLE001 - record, don't crash
-                out['rendered'] = False
-                out['render_error'] = str(e)
-            break
-    else:
-        try:
-            import cairosvg  # type: ignore
-            try:
-                cairosvg.svg2png(bytestring=raw, write_to='/dev/null')
-                out['rendered'] = True
-                out['render_tool'] = 'cairosvg'
-            except Exception as e:  # noqa: BLE001
-                out['rendered'] = False
-                out['render_error'] = str(e)[:400]
-        except ImportError:
-            out['rendered'] = None
+    check_render(path, raw, out)
 
     print(json.dumps(out, indent=2))
 

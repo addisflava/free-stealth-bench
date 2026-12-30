@@ -11,6 +11,7 @@
 #   - NO_PUBLISH=1                      -> do nothing (explicit opt-out)
 set -euo pipefail
 cd "$(dirname "$0")"
+ROOT="$PWD"
 
 if [ "${NO_PUBLISH:-0}" = 1 ]; then
   echo "publish: NO_PUBLISH=1 set, skipping"

@@ -1,0 +1,40 @@
+{
+  "benchmark": "free-stealth-bench",
+  "task": "horse-racing",
+  "provider": "opencode",
+  "harness": "opencode",
+  "target": "opencode/flint-v1.1-free",
+  "model": "opencode/flint-v1.1-free",
+  "model_id": "flint-v1.1-free",
+  "effort": "default",
+  "effort_requested": "default",
+  "effort_fallback": false,
+  "agent_version": "v2.0.26",
+  "date_utc": "2026-12-30T10:32:49+00:00",
+  "wall_seconds": 900,
+  "exit_code": 124,
+  "timed_out": true,
+  "collection_method": "missing",
+  "tokens": null,
+  "steps": null,
+  "session_id": "ses_d397dab72ffeMmK763J2Uf8h3m",
+  "events": 1,
+  "error_type": null,
+  "error_message": null,
+  "effort_rejected": false,
+  "attempts": 2,
+  "retry_errors": [
+    {
+      "attempt": 1,
+      "error_type": "provider.transport",
+      "error_message": "Connection lost while reading the response: ECONNRESET: The socket connection was closed unexpectedly. For more information, pass `verbose: true` in the second argument to fetch()",
+      "timed_out": true
+    },
+    {
+      "attempt": 2,
+      "error_type": null,
+      "error_message": "",
+      "timed_out": true
+    }
+  ]
+}

@@ -1,0 +1,251 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <!-- Sky and Sun -->
+  <rect x="0" y="0" width="1200" height="400" fill="#87CEEB"/>
+  <circle cx="800" cy="100" r="50" fill="#FFD700"/>
+  <!-- Clouds (drifting) -->
+  <circle cx="300" cy="80" r="40" fill="#FFFFFF">
+    <animateTransform attributeName="transform" type="translate" from="-200 0" to="200 0" dur="16s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="600" cy="80" r="50" fill="#FFFFFF">
+    <animateTransform attributeName="transform" type="translate" from="-200 0" to="200 0" dur="16s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="900" cy="80" r="30" fill="#FFFFFF">
+    <animateTransform attributeName="transform" type="translate" from="-200 0" to="200 0" dur="16s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Turf track and rails -->
+  <rect x="200" y="450" width="800" height="150" fill="#7CFC00"/>
+  <line x1="200" y1="450" x2="200" y2="480" stroke="white" stroke-width="4"/>
+  <line x1="1000" y1="450" x2="1000" y2="480" stroke="white" stroke-width="4"/>
+  <!-- Finish line -->
+  <line x1="1050" y1="450" x2="1050" y2="480" stroke="red" stroke-width="6"/>
+
+  <!-- Grass beyond rail -->
+  <rect x="0" y="350" width="1200" height="100" fill="#6B8E23"/>
+
+  <!-- Grandstand -->
+  <rect x="250" y="380" width="200" height="80" fill="#8B8C7A"/>
+  <polygon points="250,380 350,350 450,380" fill="#A9A9A9"/>
+
+  <!-- Crowd (waving) -->
+  <circle cx="260" cy="390" r="3" fill="#000">
+    <animateTransform attributeName="transform" type="rotate" from="-10" to="10" dur="2s" repeatCount="indefinite" begin="0s"/>
+  </circle>
+  <circle cx="280" cy="390" r="3" fill="#000">
+    <animateTransform attributeName="transform" type="rotate" from="-10" to="10" dur="2s" repeatCount="indefinite" begin="0.2s"/>
+  </circle>
+  <circle cx="300" cy="390" r="3" fill="#000">
+    <animateTransform attributeName="transform" type="rotate" from="-10" to="10" dur="2s" repeatCount="indefinite" begin="0.4s"/>
+  </circle>
+  <circle cx="320" cy="390" r="3" fill="#000">
+    <animateTransform attributeName="transform" type="rotate" from="-10" to="10" dur="2s" repeatCount="indefinite" begin="0.6s"/>
+  </circle>
+  <circle cx="340" cy="390" r="3" fill="#000">
+    <animateTransform attributeName="transform" type="rotate" from="-10" to="10" dur="2s" repeatCount="indefinite" begin="0.8s"/>
+  </circle>
+  <circle cx="360" cy="390" r="3" fill="#000">
+    <animateTransform attributeName="transform" type="rotate" from="-10" to="10" dur="2s" repeatCount="indefinite" begin="1.0s"/>
+  </circle>
+
+  <!-- Flags (waving) -->
+  <rect x="260" y="360" width="10" height="30" fill="#800080">
+    <animateTransform attributeName="transform" type="rotate" from="-30" to="30" dur="3s" repeatCount="indefinite" begin="0s"/>
+  </rect>
+  <rect x="380" y="360" width="10" height="30" fill="#0000FF">
+    <animateTransform attributeName="transform" type="rotate" from="-30" to="30" dur="3s" repeatCount="indefinite" begin="0.5s"/>
+  </rect>
+
+  <!-- Tote board -->
+  <rect x="900" y="460" width="150" height="50" fill="#F0F0F0" stroke="#000"/>
+  <text x="905" y="475" font-family="sans-serif" font-size="14" fill="#000">TOTE BOARD</text>
+  <text x="910" y="490" id="num1" font-family="sans-serif" font-size="20" fill="#000">1:2</text>
+    <animate attributeName="font-size" values="20;30;20" dur="6s" repeatCount="indefinite"/>
+  <text x="960" y="490" id="num2" font-family="sans-serif" font-size="20" fill="#000">3:4</text>
+    <animate attributeName="font-size" values="20;30;20" dur="6s" repeatCount="indefinite"/>
+
+  <!-- Photo‑finish flash -->
+  <rect x="1050" y="450" width="20" height="100" fill="#FF0000" opacity="0">
+    <animate attributeName="opacity" values="0;1;0" dur="2s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Horse 1 (brown, red jockey) -->
+  <g id="horse1" transform="translate(-200,460)">
+    <ellipse cx="0" cy="0" rx="30" ry="20" fill="#8B4513"/>
+    <circle cx="-10" cy="-15" r="8" fill="#8B4513"/>
+    <line x1="-10" y1="-15" x2="0" y2="0" stroke="#000" stroke-width="2"/>
+    <path d="M-10,-15 C-15,-20 -20,-10 -15,-5" fill="none" stroke="#000" stroke-width="4">
+      <animateTransform attributeName="transform" type="rotate" from="-20" to="20" dur="1.5s" repeatCount="indefinite"/>
+    </path>
+    <path d="M30,0 C40,5 50,10 55,0" fill="none" stroke="#000" stroke-width="4">
+      <animateTransform attributeName="transform" type="rotate" from="-20" to="20" dur="1.5s" repeatCount="indefinite"/>
+    </path>
+    <g transform="translate(0,-30)">
+      <circle cx="0" cy="-10" r="6" fill="#FF0000"/>
+      <rect x="-4" y="-4" width="8" height="12" fill="#FF0000"/>
+      <rect x="-2" y="-16" width="4" height="6" fill="#FF0000"/>
+    </g>
+    <!-- Hooves -->
+    <circle cx="15" cy="20" r="5" fill="#000">
+      <animate attributeName="cy" values="20;10;20" keyTimes="0;0.5;1" dur="1.2s" repeatCount="indefinite" begin="0s"/>
+    </circle>
+    <circle cx="35" cy="20" r="5" fill="#000">
+      <animate attributeName="cy" values="20;10;20" keyTimes="0.2;0.7;1" dur="1.2s" repeatCount="indefinite" begin="0.2s"/>
+    </circle>
+    <circle cx="-15" cy="20" r="5" fill="#000">
+      <animate attributeName="cy" values="20;10;20" keyTimes="0.4;0.9;1" dur="1.2s" repeatCount="indefinite" begin="0.4s"/>
+    </circle>
+    <circle cx="-35" cy="20" r="5" fill="#000">
+      <animate attributeName="cy" values="20;10;20" keyTimes="0.6;1.1;1" dur="1.2s" repeatCount="indefinite" begin="0.6s"/>
+    </circle>
+    <!-- Dust puffs -->
+    <circle cx="10" cy="25" r="6" fill="#D2B48C" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="1s" begin="0s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="30" cy="25" r="6" fill="#D2B48C" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="1s" begin="0.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="-5" cy="25" r="6" fill="#D2B48C" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="1s" begin="0.4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="-30" cy="25" r="6" fill="#D2B48C" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="1s" begin="0.6s" repeatCount="indefinite"/>
+    </circle>
+    <!-- Motion -->
+    <animateTransform attributeName="transform" type="translate" from="-200,460" to="1100,460" dur="12s" repeatCount="indefinite"/>
+  </g>
+
+  <!-- Horse 2 (black, blue jockey) -->
+  <g id="horse2" transform="translate(-150,460)">
+    <ellipse cx="0" cy="0" rx="30" ry="20" fill="#000000"/>
+    <circle cx="-10" cy="-15" r="8" fill="#000000"/>
+    <line x1="-10" y1="-15" x2="0" y2="0" stroke="#000" stroke-width="2"/>
+    <path d="M-10,-15 C-15,-20 -20,-10 -15,-5" fill="none" stroke="#000" stroke-width="4">
+      <animateTransform attributeName="transform" type="rotate" from="-20" to="20" dur="1.5s" repeatCount="indefinite"/>
+    </path>
+    <path d="M30,0 C40,5 50,10 55,0" fill="none" stroke="#000" stroke-width="4">
+      <animateTransform attributeName="transform" type="rotate" from="-20" to="20" dur="1.5s" repeatCount="indefinite"/>
+    </path>
+    <g transform="translate(0,-30)">
+      <circle cx="0" cy="-10" r="6" fill="#0000FF"/>
+      <rect x="-4" y="-4" width="8" height="12" fill="#0000FF"/>
+      <rect x="-2" y="-16" width="4" height="6" fill="#0000FF"/>
+    </g>
+    <circle cx="15" cy="20" r="5" fill="#000">
+      <animate attributeName="cy" values="20;10;20" keyTimes="0;0.5;1" dur="1.3s" repeatCount="indefinite" begin="0s"/>
+    </circle>
+    <circle cx="35" cy="20" r="5" fill="#000">
+      <animate attributeName="cy" values="20;10;20" keyTimes="0.2;0.7;1" dur="1.3s" repeatCount="indefinite" begin="0.2s"/>
+    </circle>
+    <circle cx="-15" cy="20" r="5" fill="#000">
+      <animate attributeName="cy" values="20;10;20" keyTimes="0.4;0.9;1" dur="1.3s" repeatCount="indefinite" begin="0.4s"/>
+    </circle>
+    <circle cx="-35" cy="20" r="5" fill="#000">
+      <animate attributeName="cy" values="20;10;20" keyTimes="0.6;1.1;1" dur="1.3s" repeatCount="indefinite" begin="0.6s"/>
+    </circle>
+    <!-- Dust puffs -->
+    <circle cx="10" cy="25" r="6" fill="#D2B48C" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="1s" begin="0s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="30" cy="25" r="6" fill="#D2B48C" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="1s" begin="0.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="-5" cy="25" r="6" fill="#D2B48C" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="1s" begin="0.4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="-30" cy="25" r="6" fill="#D2B48C" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="1s" begin="0.6s" repeatCount="indefinite"/>
+    </circle>
+    <!-- Motion -->
+    <animateTransform attributeName="transform" type="translate" from="-150,460" to="1100,460" dur="14s" repeatCount="indefinite"/>
+  </g>
+
+  <!-- Horse 3 (chestnut, yellow jockey) -->
+  <g id="horse3" transform="translate(-100,460)">
+    <ellipse cx="0" cy="0" rx="30" ry="20" fill="#CD5C5C"/>
+    <circle cx="-10" cy="-15" r="8" fill="#CD5C5C"/>
+    <line x1="-10" y1="-15" x2="0" y2="0" stroke="#000" stroke-width="2"/>
+    <path d="M-10,-15 C-15,-20 -20,-10 -15,-5" fill="none" stroke="#000" stroke-width="4">
+      <animateTransform attributeName="transform" type="rotate" from="-20" to="20" dur="1.2s" repeatCount="indefinite"/>
+    </path>
+    <path d="M30,0 C40,5 50,10 55,0" fill="none" stroke="#000" stroke-width="4">
+      <animateTransform attributeName="transform" type="rotate" from="-20" to="20" dur="1.2s" repeatCount="indefinite"/>
+    </path>
+    <g transform="translate(0,-30)">
+      <circle cx="0" cy="-10" r="6" fill="#FFD700"/>
+      <rect x="-4" y="-4" width="8" height="12" fill="#FFD700"/>
+      <rect x="-2" y="-16" width="4" height="6" fill="#FFD700"/>
+    </g>
+    <circle cx="15" cy="20" r="5" fill="#000">
+      <animate attributeName="cy" values="20;10;20" keyTimes="0;0.5;1" dur="1.0s" repeatCount="indefinite" begin="0s"/>
+    </circle>
+    <circle cx="35" cy="20" r="5" fill="#000">
+      <animate attributeName="cy" values="20;10;20" keyTimes="0.2;0.7;1" dur="1.0s" repeatCount="indefinite" begin="0.2s"/>
+    </circle>
+    <circle cx="-15" cy="20" r="5" fill="#000">
+      <animate attributeName="cy" values="20;10;20" keyTimes="0.4;0.9;1" dur="1.0s" repeatCount="indefinite" begin="0.4s"/>
+    </circle>
+    <circle cx="-35" cy="20" r="5" fill="#000">
+      <animate attributeName="cy" values="20;10;20" keyTimes="0.6;1.1;1" dur="1.0s" repeatCount="indefinite" begin="0.6s"/>
+    </circle>
+    <!-- Dust puffs -->
+    <circle cx="10" cy="25" r="6" fill="#D2B48C" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="1s" begin="0s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="30" cy="25" r="6" fill="#D2B48C" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="1s" begin="0.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="-5" cy="25" r="6" fill="#D2B48C" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="1s" begin="0.4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="-30" cy="25" r="6" fill="#D2B48C" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="1s" begin="0.6s" repeatCount="indefinite"/>
+    </circle>
+    <!-- Motion -->
+    <animateTransform attributeName="transform" type="translate" from="-100,460" to="1100,460" dur="10s" repeatCount="indefinite"/>
+  </g>
+
+  <!-- Horse 4 (gray, green jockey) -->
+  <g id="horse4" transform="translate(-50,460)">
+    <ellipse cx="0" cy="0" rx="30" ry="20" fill="#808080"/>
+    <circle cx="-10" cy="-15" r="8" fill="#808080"/>
+    <line x1="-10" y1="-15" x2="0" y2="0" stroke="#000" stroke-width="2"/>
+    <path d="M-10,-15 C-15,-20 -20,-10 -15,-5" fill="none" stroke="#000" stroke-width="4">
+      <animateTransform attributeName="transform" type="rotate" from="-20" to="20" dur="1.5s" repeatCount="indefinite"/>
+    </path>
+    <path d="M30,0 C40,5 50,10 55,0" fill="none" stroke="#000" stroke-width="4">
+      <animateTransform attributeName="transform" type="rotate" from="-20" to="20" dur="1.5s" repeatCount="indefinite"/>
+    </path>
+    <g transform="translate(0,-30)">
+      <circle cx="0" cy="-10" r="6" fill="#008000"/>
+      <rect x="-4" y="-4" width="8" height="12" fill="#008000"/>
+      <rect x="-2" y="-16" width="4" height="6" fill="#008000"/>
+    </g>
+    <circle cx="15" cy="20" r="5" fill="#000">
+      <animate attributeName="cy" values="20;10;20" keyTimes="0;0.5;1" dur="1.4s" repeatCount="indefinite" begin="0s"/>
+    </circle>
+    <circle cx="35" cy="20" r="5" fill="#000">
+      <animate attributeName="cy" values="20;10;20" keyTimes="0.2;0.7;1" dur="1.4s" repeatCount="indefinite" begin="0.2s"/>
+    </circle>
+    <circle cx="-15" cy="20" r="5" fill="#000">
+      <animate attributeName="cy" values="20;10;20" keyTimes="0.4;0.9;1" dur="1.4s" repeatCount="indefinite" begin="0.4s"/>
+    </circle>
+    <circle cx="-35" cy="20" r="5" fill="#000">
+      <animate attributeName="cy" values="20;10;20" keyTimes="0.6;1.1;1" dur="1.4s" repeatCount="indefinite" begin="0.6s"/>
+    </circle>
+    <!-- Dust puffs -->
+    <circle cx="10" cy="25" r="6" fill="#D2B48C" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="1s" begin="0s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="30" cy="25" r="6" fill="#D2B48C" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="1s" begin="0.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="-5" cy="25" r="6" fill="#D2B48C" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="1s" begin="0.4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="-30" cy="25" r="6" fill="#D2B48C" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="1s" begin="0.6s" repeatCount="indefinite"/>
+    </circle>
+    <!-- Motion -->
+    <animateTransform attributeName="transform" type="translate" from="-50,460" to="1100,460" dur="16s" repeatCount="indefinite"/>
+  </g>
+</svg>
