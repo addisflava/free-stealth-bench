@@ -1,0 +1,33 @@
+{
+  "benchmark": "free-stealth-bench",
+  "task": "sloth-excavator",
+  "provider": "opencode",
+  "harness": "opencode",
+  "target": "opencode/crux-alpha-free",
+  "model": "opencode/crux-alpha-free",
+  "model_id": "crux-alpha-free",
+  "effort": "high",
+  "effort_requested": "high",
+  "effort_fallback": false,
+  "agent_version": "v2.0.26",
+  "date_utc": "2027-01-02T01:42:32+00:00",
+  "wall_seconds": 900,
+  "exit_code": 124,
+  "timed_out": true,
+  "collection_method": "output.svg",
+  "tokens": {
+    "input": 266754,
+    "output": 21005,
+    "reasoning": 35658,
+    "cache_read": 559376,
+    "total": 287759
+  },
+  "steps": 17,
+  "session_id": "ses_d2bfdadacffedNqnqcFMNmBenb",
+  "events": 59,
+  "error_type": null,
+  "error_message": null,
+  "effort_rejected": false,
+  "attempts": 1,
+  "retry_errors": []
+}

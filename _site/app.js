@@ -649,9 +649,10 @@ function renderNewHighlight() {
   $('#new-highlight-sub').innerHTML =
     `${items.length} model${items.length === 1 ? '' : 's'} ·<br>new in the last 7 days`;
   $('#new-highlight-cards').innerHTML = items.map(({ run: r, judge, scoreRank, total }) => {
+    const status = (r.result_status || 'no output').replace('_', ' ');
     const art = r.svg_rel
       ? `<img class="thumb new-hl-thumb" src="${esc(r.svg_rel)}" alt="${esc(r.model_id)}" loading="lazy">`
-      : `<div class="new-hl-noart">✕</div>`;
+      : `<div class="new-hl-noart"><span class="noart-icon">✕</span><span class="noart-status">${esc(status)}</span></div>`;
     // Primary rank badge mirrors the matrix: #rank · total score. Judge score
     // and task stay in the tooltip to keep the strip compact.
     const rankBadge = (scoreRank != null && total != null)

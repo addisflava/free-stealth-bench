@@ -1,0 +1,33 @@
+{
+  "benchmark": "free-stealth-bench",
+  "task": "horse-racing",
+  "provider": "opencode",
+  "harness": "opencode",
+  "target": "opencode/crux-alpha-free",
+  "model": "opencode/crux-alpha-free",
+  "model_id": "crux-alpha-free",
+  "effort": "high",
+  "effort_requested": "high",
+  "effort_fallback": false,
+  "agent_version": "v2.0.26",
+  "date_utc": "2027-01-02T02:03:18+00:00",
+  "wall_seconds": 1245,
+  "exit_code": 124,
+  "timed_out": true,
+  "collection_method": "output.svg",
+  "tokens": {
+    "input": 275691,
+    "output": 14487,
+    "reasoning": 32110,
+    "cache_read": 372984,
+    "total": 290178
+  },
+  "steps": 11,
+  "session_id": "ses_d2befea0affezK83lg3o1A5mZ4",
+  "events": 40,
+  "error_type": "provider.invalid-output",
+  "error_message": "OpenAI Chat stream ended without finish_reason",
+  "effort_rejected": false,
+  "attempts": 1,
+  "retry_errors": []
+}
